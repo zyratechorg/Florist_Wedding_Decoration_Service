@@ -12,13 +12,11 @@ links_data = [
     ("home2.html", "Alternative Home"),
     ("services.html", "Services"),
     ("gallery.html", "Gallery"),
-    ("blog.html", "Blog"),
-    ("booking.html", "Booking")
+    ("blog.html", "Blog")
 ]
 
 # Regex to find the desktop nav links container
-# It looks for <div class="hidden md:flex space-x-8 items-center"> ... </div>
-nav_pattern = re.compile(r'(<div class="hidden md:flex space-x-8 items-center">)(.*?)(</div>\s*<!-- Trailing)', re.IGNORECASE | re.DOTALL)
+nav_pattern = re.compile(r'(<div class="hidden [^"]*flex[^"]*items-center">)(.*?)(?:</div>)?(\s*<!-- Trailing)', re.IGNORECASE | re.DOTALL)
 
 for filename in os.listdir(directory):
     if filename.endswith(".html"):
@@ -26,24 +24,20 @@ for filename in os.listdir(directory):
         with open(filepath, "r", encoding="utf-8") as f:
             content = f.read()
             
-        # Build the new nav HTML for this specific file
-        new_nav_html = "\n"
-        for href, text in links_data:
-            # If the link matches the current file, it's active. 
-            # Note: For home2.html we can let it match home2.html.
-            is_active = (href == filename)
-            cls = active_class if is_active else default_class
-            new_nav_html += f'    <a class="{cls}" href="{href}">{text}</a>\n'
-            
-        # Replace the contents of the nav div
-        # Using a replacement function to substitute the inner HTML
         def replace_nav(match):
-            return match.group(1) + new_nav_html + match.group(3)
+            new_nav_html = "\n"
+            for href, text in links_data:
+                is_active = (href == filename)
+                cls = active_class if is_active else default_class
+                new_nav_html += f'    <a class="{cls}" href="{href}">{text}</a>\n'
+            return match.group(1) + new_nav_html + '</div>\n<!-- Trailing'
             
         new_content = nav_pattern.sub(replace_nav, content)
         
         if new_content != content:
             with open(filepath, "w", encoding="utf-8") as f:
                 f.write(new_content)
+            print(f"Updated nav in {filename}")
 
 print("Menu highlights updated across all HTML pages.")
+

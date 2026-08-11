@@ -1,65 +1,71 @@
 <!DOCTYPE html>
-
-<html class="scroll-smooth" lang="en"><head>
-<meta charset="utf-8"/>
-<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title>Floréa - The Wildest Love</title>
-<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
-<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
-<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600&amp;family=Playfair+Display:wght@400;600;700&amp;display=swap" rel="stylesheet"/>
-<script id="tailwind-config">
+<html class="scroll-smooth" lang="en">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>Floréa | Alternative Home - Editorial Floral Architecture</title>
+    <!-- Material Symbols -->
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com" rel="preconnect"/>
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&amp;family=Playfair+Display:ital,wght@0,400..900;1,400..900&amp;display=swap" rel="stylesheet"/>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <!-- Tailwind Config -->
+    <script id="tailwind-config">
         tailwind.config = {
           darkMode: "class",
           theme: {
             extend: {
               "colors": {
-                      "surface-container-low": "#f5f3ee",
-                      "background": "#fbf9f4",
-                      "tertiary": "#4e6356",
-                      "surface-container-highest": "#e4e2dd",
-                      "surface-container": "#f0eee9",
-                      "secondary": "#4d6453",
-                      "surface-variant": "#e4e2dd",
-                      "inverse-primary": "#e9c349",
-                      "on-primary-fixed-variant": "#574500",
-                      "error": "#ba1a1a",
-                      "secondary-fixed": "#d0e9d4",
-                      "on-primary-container": "#554300",
-                      "tertiary-fixed": "#d1e8d7",
-                      "secondary-container": "#cde6d1",
-                      "surface-tint": "#735c00",
                       "on-secondary-fixed": "#0b2013",
-                      "tertiary-fixed-dim": "#b5ccbc",
-                      "primary-container": "#d4af37",
-                      "inverse-on-surface": "#f2f1ec",
-                      "tertiary-container": "#a1b8a8",
-                      "on-surface-variant": "#4d4635",
-                      "on-primary-fixed": "#241a00",
-                      "surface": "#fbf9f4",
-                      "on-secondary-container": "#516857",
-                      "outline-variant": "#d0c5af",
-                      "inverse-surface": "#30312e",
-                      "primary-fixed-dim": "#e9c349",
-                      "surface-bright": "#fbf9f4",
-                      "on-background": "#1b1c19",
-                      "primary": "#735c00",
-                      "secondary-fixed-dim": "#b4cdb8",
-                      "primary-fixed": "#ffe088",
-                      "surface-dim": "#dbdad5",
-                      "on-tertiary-fixed-variant": "#374b3f",
-                      "on-tertiary-fixed": "#0b1f15",
-                      "surface-container-lowest": "#ffffff",
                       "on-secondary": "#ffffff",
-                      "surface-container-high": "#eae8e3",
-                      "outline": "#7f7663",
-                      "on-tertiary": "#ffffff",
+                      "secondary-container": "#cde6d1",
+                      "on-tertiary-fixed-variant": "#374b3f",
+                      "on-secondary-container": "#516857",
+                      "secondary-fixed": "#d0e9d4",
+                      "tertiary": "#4e6356",
+                      "outline-variant": "#d0c5af",
+                      "surface-dim": "#dbdad5",
+                      "surface-container-low": "#f5f3ee",
+                      "primary-container": "#d4af37",
+                      "on-background": "#1b1c19",
                       "on-error": "#ffffff",
-                      "on-error-container": "#93000a",
-                      "on-surface": "#1b1c19",
-                      "on-secondary-fixed-variant": "#364c3c",
                       "on-primary": "#ffffff",
+                      "on-surface-variant": "#4d4635",
+                      "surface-bright": "#fbf9f4",
+                      "surface-container-highest": "#e4e2dd",
+                      "surface": "#fbf9f4",
+                      "background": "#fbf9f4",
+                      "on-primary-container": "#554300",
+                      "inverse-primary": "#e9c349",
+                      "secondary-fixed-dim": "#b4cdb8",
+                      "surface-container": "#f0eee9",
+                      "primary": "#735c00",
+                      "on-surface": "#1b1c19",
+                      "on-primary-fixed-variant": "#574500",
+                      "tertiary-fixed": "#d1e8d7",
+                      "tertiary-fixed-dim": "#b5ccbc",
+                      "on-tertiary-fixed": "#0b1f15",
+                      "on-error-container": "#93000a",
+                      "error": "#ba1a1a",
+                      "inverse-on-surface": "#f2f1ec",
+                      "on-primary-fixed": "#241a00",
+                      "secondary": "#4d6453",
+                      "outline": "#7f7663",
+                      "surface-container-high": "#eae8e3",
+                      "surface-container-lowest": "#ffffff",
+                      "on-tertiary-container": "#35493d",
+                      "surface-tint": "#735c00",
+                      "tertiary-container": "#a1b8a8",
+                      "primary-fixed": "#ffe088",
+                      "on-tertiary": "#ffffff",
+                      "on-secondary-fixed-variant": "#364c3c",
+                      "inverse-surface": "#30312e",
                       "error-container": "#ffdad6",
-                      "on-tertiary-container": "#35493d"
+                      "primary-fixed-dim": "#e9c349",
+                      "surface-variant": "#e4e2dd"
               },
               "borderRadius": {
                       "DEFAULT": "0.125rem",
@@ -69,256 +75,196 @@
               },
               "spacing": {
                       "margin-mobile": "20px",
-                      "container-max": "1440px",
-                      "margin-desktop": "80px",
                       "unit": "8px",
+                      "container-max": "1440px",
                       "gutter": "24px",
-                      "section-padding": "120px"
+                      "section-padding": "120px",
+                      "margin-desktop": "80px"
               },
               "fontFamily": {
-                      "headline-md": [
-                              "Playfair Display"
-                      ],
-                      "body-md": [
-                              "Montserrat"
-                      ],
-                      "headline-lg-mobile": [
-                              "Playfair Display"
-                      ],
-                      "body-lg": [
-                              "Montserrat"
-                      ],
-                      "display-lg": [
-                              "Playfair Display"
-                      ],
-                      "label-sm": [
-                              "Montserrat"
-                      ],
-                      "headline-lg": [
-                              "Playfair Display"
-                      ]
+                      "headline-md": ["Playfair Display"],
+                      "label-sm": ["Montserrat"],
+                      "body-md": ["Montserrat"],
+                      "body-lg": ["Montserrat"],
+                      "headline-lg": ["Playfair Display"],
+                      "headline-lg-mobile": ["Playfair Display"],
+                      "display-lg": ["Playfair Display"]
               },
               "fontSize": {
-                      "headline-md": [
-                              "32px",
-                              {
-                                      "lineHeight": "40px",
-                                      "fontWeight": "400"
-                              }
-                      ],
-                      "body-md": [
-                              "16px",
-                              {
-                                      "lineHeight": "24px",
-                                      "fontWeight": "400"
-                              }
-                      ],
-                      "headline-lg-mobile": [
-                              "32px",
-                              {
-                                      "lineHeight": "40px",
-                                      "fontWeight": "400"
-                              }
-                      ],
-                      "body-lg": [
-                              "18px",
-                              {
-                                      "lineHeight": "28px",
-                                      "letterSpacing": "0.01em",
-                                      "fontWeight": "300"
-                              }
-                      ],
-                      "display-lg": [
-                              "84px",
-                              {
-                                      "lineHeight": "92px",
-                                      "letterSpacing": "-0.02em",
-                                      "fontWeight": "400"
-                              }
-                      ],
-                      "label-sm": [
-                              "12px",
-                              {
-                                      "lineHeight": "16px",
-                                      "letterSpacing": "0.1em",
-                                      "fontWeight": "600"
-                              }
-                      ],
-                      "headline-lg": [
-                              "48px",
-                              {
-                                      "lineHeight": "56px",
-                                      "fontWeight": "400"
-                              }
-                      ]
+                      "headline-md": ["32px", {"lineHeight": "40px", "fontWeight": "400"}],
+                      "label-sm": ["12px", {"lineHeight": "16px", "letterSpacing": "0.1em", "fontWeight": "600"}],
+                      "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                      "body-lg": ["18px", {"lineHeight": "28px", "letterSpacing": "0.01em", "fontWeight": "300"}],
+                      "headline-lg": ["48px", {"lineHeight": "56px", "fontWeight": "400"}],
+                      "headline-lg-mobile": ["32px", {"lineHeight": "40px", "fontWeight": "400"}],
+                      "display-lg": ["84px", {"lineHeight": "92px", "letterSpacing": "-0.02em", "fontWeight": "400"}]
               }
-            }
-          }
+            },
+          },
         }
-      </script>
-<style>
-        .glass-panel {
-            background: rgba(255, 255, 255, 0.7);
-            backdrop-filter: blur(20px);
-            -webkit-backdrop-filter: blur(20px);
-            border-bottom: 1px solid rgba(212, 175, 55, 0.3);
+    </script>
+    <style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
         }
-        
-        .organic-shadow {
-            box-shadow: 0px 20px 50px rgba(27, 48, 34, 0.05);
-        }
-
-        .fade-in-up {
+        .reveal {
             opacity: 0;
             transform: translateY(30px);
-            transition: opacity 1s cubic-bezier(0.16, 1, 0.3, 1), transform 1s cubic-bezier(0.16, 1, 0.3, 1);
+            transition: all 1s cubic-bezier(0.5, 0, 0, 1);
         }
-
-        .fade-in-up.visible {
+        .reveal.active {
             opacity: 1;
             transform: translateY(0);
         }
-
-        .slide-in-left {
-            opacity: 0;
-            transform: translateX(-40px);
-            transition: opacity 1s cubic-bezier(0.16, 1, 0.3, 1), transform 1s cubic-bezier(0.16, 1, 0.3, 1);
+        
+        .delay-100 { transition-delay: 100ms; }
+        .delay-200 { transition-delay: 200ms; }
+        .delay-300 { transition-delay: 300ms; }
+        
+        .shadow-ambient {
+            box-shadow: 0px 20px 50px rgba(27, 48, 34, 0.08);
         }
         
-        .slide-in-right {
-            opacity: 0;
-            transform: translateX(40px);
-            transition: opacity 1s cubic-bezier(0.16, 1, 0.3, 1), transform 1s cubic-bezier(0.16, 1, 0.3, 1);
+        /* Custom scrollbar */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
         }
 
-        .slide-in-left.visible, .slide-in-right.visible {
-            opacity: 1;
-            transform: translateX(0);
+        /* Glassmorphism card */
+        .glass-dark {
+            background: rgba(11, 32, 19, 0.75);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid rgba(212, 175, 55, 0.25);
         }
 
-        .parallax-bg {
-            background-attachment: fixed;
-            background-position: center;
-            background-repeat: no-repeat;
-            background-size: cover;
+        .glass-light {
+            background: rgba(251, 249, 244, 0.85);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid rgba(115, 92, 0, 0.15);
         }
 
-        .reveal-overlay {
+        /* Before/After slider */
+        .ba-container {
+            position: relative;
+            overflow: hidden;
+        }
+        .ba-after {
             position: absolute;
             top: 0;
             left: 0;
-            width: 100%;
             height: 100%;
-            background-color: #fbf9f4; /* surface color */
-            transform-origin: left;
-            transition: transform 1.2s cubic-bezier(0.77, 0, 0.175, 1);
-            z-index: 10;
+            width: 50%;
+            overflow: hidden;
         }
-
-        .reveal-container.visible .reveal-overlay {
-            transform: scaleX(0);
-        }
-
-        .hover-lift {
-            transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.4s cubic-bezier(0.16, 1, 0.3, 1);
-        }
-        
-        .hover-lift:hover {
-            transform: translateY(-8px);
-            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+        .ba-handle {
+            position: absolute;
+            top: 0;
+            bottom: 0;
+            left: 50%;
+            width: 4px;
+            background: #d4af37;
+            cursor: ew-resize;
+            transform: translateX(-50%);
+            z-index: 20;
         }
     </style>
 
-<!-- Dark Mode CSS Overrides -->
-<style id="dark-theme-overrides">
-  html.dark body, html.dark .bg-background {
-    background-color: #1b1c19 !important;
-    color: #fbf9f4 !important;
-  }
-  html.dark .text-on-surface, html.dark .text-on-background {
-    color: #fbf9f4 !important;
-  }
-  html.dark .bg-surface-container, html.dark .bg-surface-container-low, html.dark .bg-surface-container-lowest, html.dark .bg-surface, html.dark .bg-white, html.dark .bg-surface-container-high, html.dark .bg-surface-container-highest, html.dark .bg-surface-dim, html.dark .bg-surface-bright {
-    background-color: #1a231e !important;
-    color: #fbf9f4 !important;
-  }
-  html.dark .bg-white\/70, html.dark .bg-surface-container-lowest\/90 {
-    background-color: rgba(26, 35, 30, 0.9) !important;
-  }
-  html.dark .text-secondary {
-    color: #d0e9d4 !important;
-  }
-  html.dark .text-on-surface-variant {
-    color: #b4cdb8 !important;
-  }
-  html.dark .border-primary\/30, html.dark .border-primary-container\/30 {
-    border-color: rgba(212, 175, 55, 0.2) !important;
-  }
-  html.dark .text-primary {
-    color: #e9c349 !important;
-  }
-  html.dark .border-primary {
-    border-color: #e9c349 !important;
-  }
-  html.dark .border-primary\/20 {
-    border-color: rgba(233, 195, 73, 0.2) !important;
-  }
-  html.dark .border-primary\/10 {
-    border-color: rgba(233, 195, 73, 0.1) !important;
-  }
-  html.dark .text-primary\/60 {
-    color: rgba(233, 195, 73, 0.6) !important;
-  }
-  html.dark .text-primary\/80 {
-    color: rgba(233, 195, 73, 0.8) !important;
-  }
-  html.dark .bg-primary {
-    background-color: #e9c349 !important;
-    color: #1b1c19 !important;
-  }
-  html.dark .bg-primary-container {
-    background-color: #4d3d00 !important;
-    color: #ffe088 !important;
-  }
-  html.dark .text-on-primary-container {
-    color: #ffe088 !important;
-  }
-  html.dark .hover\:text-primary:hover {
-    color: #e9c349 !important;
-  }
-  html.dark .hover\:bg-primary:hover {
-    background-color: #e9c349 !important;
-    color: #1b1c19 !important;
-  }
-  html.dark select {
-    background-color: #1a231e !important;
-    color: #fbf9f4 !important;
-    color-scheme: dark;
-  }
-  html.dark select option {
-    background-color: #1a231e !important;
-    color: #fbf9f4 !important;
-  }
-  html.dark input, html.dark textarea {
-    color-scheme: dark;
-  }
-  html.dark .organic-shadow {
-    box-shadow: 0 10px 40px -10px rgba(0,0,0,0.5);
-  }
-</style>
+    <!-- Dark Mode CSS Overrides -->
+    <style id="dark-theme-overrides">
+      html.dark body, html.dark .bg-background {
+        background-color: #1b1c19 !important;
+        color: #fbf9f4 !important;
+      }
+      html.dark .text-on-surface, html.dark .text-on-background {
+        color: #fbf9f4 !important;
+      }
+      html.dark .bg-surface-container, html.dark .bg-surface-container-low, html.dark .bg-surface-container-lowest, html.dark .bg-surface, html.dark .bg-white, html.dark .bg-surface-container-high, html.dark .bg-surface-container-highest, html.dark .bg-surface-dim, html.dark .bg-surface-bright {
+        background-color: #1a231e !important;
+        color: #fbf9f4 !important;
+      }
+      html.dark .bg-white\/70, html.dark .bg-surface-container-lowest\/90 {
+        background-color: rgba(26, 35, 30, 0.9) !important;
+      }
+      html.dark .text-secondary {
+        color: #d0e9d4 !important;
+      }
+      html.dark .text-on-surface-variant {
+        color: #b4cdb8 !important;
+      }
+      html.dark .border-primary\/30, html.dark .border-primary-container\/30 {
+        border-color: rgba(212, 175, 55, 0.2) !important;
+      }
+      html.dark .text-primary {
+        color: #e9c349 !important;
+      }
+      html.dark .border-primary {
+        border-color: #e9c349 !important;
+      }
+      html.dark .border-primary\/20 {
+        border-color: rgba(233, 195, 73, 0.2) !important;
+      }
+      html.dark .border-primary\/10 {
+        border-color: rgba(233, 195, 73, 0.1) !important;
+      }
+      html.dark .text-primary\/60 {
+        color: rgba(233, 195, 73, 0.6) !important;
+      }
+      html.dark .text-primary\/80 {
+        color: rgba(233, 195, 73, 0.8) !important;
+      }
+      html.dark .bg-primary {
+        background-color: #e9c349 !important;
+        color: #1b1c19 !important;
+      }
+      html.dark .bg-primary-container {
+        background-color: #4d3d00 !important;
+        color: #ffe088 !important;
+      }
+      html.dark .text-on-primary-container {
+        color: #ffe088 !important;
+      }
+      html.dark .hover\:text-primary:hover {
+        color: #e9c349 !important;
+      }
+      html.dark .hover\:bg-primary:hover {
+        background-color: #e9c349 !important;
+        color: #1b1c19 !important;
+      }
+      html.dark select {
+        background-color: #1a231e !important;
+        color: #fbf9f4 !important;
+        color-scheme: dark;
+      }
+      html.dark select option {
+        background-color: #1a231e !important;
+        color: #fbf9f4 !important;
+      }
+      html.dark input, html.dark textarea {
+        color-scheme: dark;
+      }
+      html.dark .organic-shadow {
+        box-shadow: 0 10px 40px -10px rgba(0,0,0,0.5);
+      }
+    </style>
 
-<link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
 </head>
-<body class="bg-background text-on-background font-body-md antialiased overflow-x-hidden selection:bg-primary/20 selection:text-primary">
-<!-- TopNavBar -->
-<nav class="bg-white/70 backdrop-blur-md dark:bg-black/70 font-label-sm text-label-sm border-b border-primary/30 shadow-sm top-0 sticky z-50 transition-all duration-300" id="main-nav">
-<div class="flex justify-between items-center w-full px-margin-mobile md:px-margin-desktop py-4 max-w-container-max mx-auto">
-<!-- Brand -->
-<a class="font-display-lg text-headline-md md:text-headline-md text-primary dark:text-primary-fixed tracking-widest uppercase no-underline hover:opacity-80 transition-opacity duration-300" href="#">
+<body class="bg-background text-on-surface font-body-md overflow-x-hidden">
+    <!-- TopNavBar -->
+    <nav class="bg-white/70 backdrop-blur-md dark:bg-black/70 font-label-sm text-label-sm border-b border-primary/30 shadow-sm top-0 sticky z-50 transition-all duration-300" id="main-nav">
+        <div class="flex justify-between items-center w-full px-margin-mobile md:px-margin-desktop py-4 max-w-container-max mx-auto">
+            <!-- Brand -->
+            <a class="font-display-lg text-headline-md md:text-headline-md text-primary dark:text-primary-fixed tracking-widest uppercase no-underline hover:opacity-80 transition-opacity duration-300" href="index.html">
                 Floréa
             </a>
-<!-- Nav Links (Desktop) -->
-<div class="hidden xl:flex gap-8 items-center">
+            <!-- Nav Links (Desktop) -->
+            <div class="hidden xl:flex gap-8 items-center">
     <a class="text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-colors hover:opacity-80 duration-300" href="index.html">Home</a>
     <a class="text-primary dark:text-primary-fixed border-b border-primary dark:border-primary-fixed pb-1 font-bold hover:opacity-80 transition-all duration-300 scale-95" href="home2.html">Alternative Home</a>
     <a class="text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-colors hover:opacity-80 duration-300" href="services.html">Services</a>
@@ -326,662 +272,681 @@
     <a class="text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-colors hover:opacity-80 duration-300" href="blog.html">Blog</a>
 </div>
 <!-- Trailing Actions & Toggles -->
-<div class="hidden xl:flex items-center gap-4">
-    <button id="theme-toggle" class="text-primary dark:text-primary-fixed hover:opacity-80 transition-opacity flex items-center justify-center w-10 h-10 rounded-full border border-primary/20" title="Toggle Dark/Light Mode">
-        <span class="material-symbols-outlined text-xl dark:hidden">dark_mode</span>
-        <span class="material-symbols-outlined text-xl hidden dark:block">light_mode</span>
-    </button>
-    <button id="rtl-toggle" class="text-primary dark:text-primary-fixed hover:opacity-80 transition-opacity font-label-sm uppercase tracking-widest flex items-center justify-center w-10 h-10 rounded-full border border-primary/20 text-[11px]" title="Toggle RTL/LTR">
-        RTL
-    </button>
-    <a class="hidden xl:inline-block border border-primary text-primary dark:border-primary-fixed dark:text-primary-fixed px-6 py-3 uppercase tracking-wider hover:bg-primary hover:text-on-primary dark:hover:bg-primary-fixed dark:hover:text-on-primary-fixed transition-colors duration-300" href="register.html">
-        Sign Up
-    </a>
-    <a class="hidden xl:inline-block bg-primary-container text-on-primary-container px-6 py-3 uppercase tracking-wider hover:bg-inverse-primary transition-colors duration-300" href="booking.html">
-        Enquire Now
-    </a>
-</div>
-<!-- Mobile & Tablet Menu Icon -->
-<button id="mobile-menu-btn" class="xl:hidden text-primary p-2 focus:outline-none hover:opacity-80 transition-opacity" aria-label="Toggle navigation menu">
-<span class="material-symbols-outlined text-3xl">menu</span>
-</button>
-</div>
-</nav>
-<!-- Hero Section - Split Screen Editorial -->
-<section class="relative min-h-screen flex overflow-hidden bg-background" id="home2-hero">
-  <!-- Left Panel: Content -->
-  <div class="relative z-10 flex flex-col justify-center w-full lg:w-1/2 px-margin-mobile md:px-16 lg:px-20 xl:px-24 py-24 pt-32">
-    <!-- Decorative vertical line -->
-    <div class="absolute left-0 top-1/2 -translate-y-1/2 h-48 w-px bg-primary/20 hidden xl:block"></div>
-    <!-- Issue number / kicker -->
-    <div class="flex items-center gap-4 mb-8 fade-in-up">
-      <div class="h-px w-12 bg-primary"></div>
-      <span class="font-label-sm text-xs text-primary uppercase tracking-[0.35em]">Refinement .03 — Floréa Studio</span>
-    </div>
-    <!-- Main headline -->
-    <h1 class="font-display-lg text-on-background mb-6 fade-in-up leading-[0.92] tracking-tight" style="font-size: clamp(3.5rem, 8vw, 7rem); transition-delay: 0.1s;">
-      Where<br/>
-      <span class="italic text-primary" style="font-size: clamp(4rem, 9vw, 8rem);">Bloom</span><br/>
-      Becomes<br/>
-      <em class="not-italic font-serif">Art</em>
-    </h1>
-    <!-- Subheadline -->
-    <p class="font-body-lg text-on-surface-variant max-w-sm mb-10 leading-relaxed fade-in-up" style="transition-delay: 0.2s;">
-      An editorial-first approach to floristry. We sculpt organic narratives that are felt as much as seen — for weddings, galas, and moments that deserve forever.
-    </p>
-    <!-- CTAs -->
-    <div class="flex flex-col sm:flex-row gap-4 mb-16 fade-in-up" style="transition-delay: 0.3s;">
-      <a href="gallery.html" class="group inline-flex items-center gap-3 bg-primary text-on-primary font-label-sm text-xs uppercase tracking-[0.2em] px-8 py-4 hover:bg-primary-container hover:text-on-primary-container transition-all duration-300">
-        View Our Work
-        <span class="material-symbols-outlined text-sm group-hover:translate-x-1 transition-transform">arrow_forward</span>
-      </a>
-      <a href="booking.html" class="inline-flex items-center gap-3 border border-primary/40 text-primary font-label-sm text-xs uppercase tracking-[0.2em] px-8 py-4 hover:bg-primary/5 transition-all duration-300">
-        Begin Consultation
-      </a>
-    </div>
-    <!-- Stats row -->
-    <div class="flex gap-8 pt-8 border-t border-primary/15 fade-in-up" style="transition-delay: 0.4s;">
-      <div>
-        <div class="font-display-lg text-3xl text-primary mb-1">12+</div>
-        <div class="font-label-sm text-xs text-on-surface-variant uppercase tracking-widest">Years Studio</div>
-      </div>
-      <div class="w-px bg-primary/15"></div>
-      <div>
-        <div class="font-display-lg text-3xl text-primary mb-1">400+</div>
-        <div class="font-label-sm text-xs text-on-surface-variant uppercase tracking-widest">Weddings</div>
-      </div>
-      <div class="w-px bg-primary/15"></div>
-      <div>
-        <div class="font-display-lg text-3xl text-primary mb-1">8</div>
-        <div class="font-label-sm text-xs text-on-surface-variant uppercase tracking-widest">Awards</div>
-      </div>
-    </div>
-  </div>
-  <!-- Right Panel: Image Composition -->
-  <div class="hidden lg:flex lg:w-1/2 relative overflow-hidden">
-    <!-- Background tint -->
-    <div class="absolute inset-0 bg-surface-container-low"></div>
-    <!-- Main large image -->
-    <div class="absolute inset-0 w-full h-full">
-      <img
-        src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?q=80&w=1800&auto=format&fit=crop"
-        alt="Grand wedding floral arch editorial"
-        class="w-full h-full object-cover"
-        style="object-position: center 30%;"
-      />
-      <!-- Subtle dark vignette on left edge for blend -->
-      <div class="absolute inset-0 bg-gradient-to-r from-background via-transparent to-transparent"></div>
-    </div>
-    <!-- Floating card overlay — bottom left -->
-    <div class="absolute bottom-10 left-8 z-20 bg-background/90 backdrop-blur-md border border-primary/20 px-6 py-5 max-w-[220px] shadow-xl">
-      <div class="font-label-sm text-xs text-primary uppercase tracking-widest mb-1">Currently Featured</div>
-      <div class="font-headline-md text-on-surface text-lg leading-tight">The Ophelia Collection</div>
-      <div class="h-px w-8 bg-primary mt-3"></div>
-    </div>
-    <!-- Floating accent image — top right -->
-    <div class="absolute top-10 right-10 z-20 w-32 h-40 overflow-hidden border-2 border-background shadow-2xl">
-      <img
-        src="https://lh3.googleusercontent.com/aida-public/AB6AXuAVT9pIYm8_tfBKV19VpJdwSKUZKtWnDFzUX1H_z9OL8vlDfS0Wjst6w7evE3XDpn5UAzLaLrH_rSDUFpHa73_CUhHu3ukYSrBBoZjeGCumMfzRg0pEY7ZVEBwsUAB5xjNVltn1am9q0RclhxPdBrPBSznk0s8TwIhbIpX1sOJhewHMc6GNmbdK6N4Ot84UjrYWc9Jwzue5Z-Yu7IM9CFKMglpRIXsChLepaXvp_UN6Z6ENCOzIjVMT"
-        alt="Intimate tablescape floral detail"
-        class="w-full h-full object-cover"
-      />
-    </div>
-    <!-- Vertical text label -->
-    <div class="absolute right-4 top-1/2 -translate-y-1/2 z-20 rotate-90 origin-center">
-      <span class="font-label-sm text-xs text-white/60 uppercase tracking-[0.4em]">Est. 2012 · New York</span>
-    </div>
-  </div>
-  <!-- Scroll indicator -->
-  <div class="absolute bottom-6 left-1/2 lg:left-[25%] -translate-x-1/2 z-30 flex flex-col items-center gap-2 animate-bounce">
-    <span class="font-label-sm text-xs text-on-surface-variant uppercase tracking-widest">Scroll</span>
-    <span class="material-symbols-outlined text-primary text-xl">expand_more</span>
-  </div>
-</section>
-
-<!-- Section 1: The Art of Floral Design -->
-<section class="py-section-padding px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto" id="explore">
-<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter items-center">
-<div class="md:col-span-5 md:col-start-2 fade-in-up">
-<span class="font-label-sm text-primary uppercase tracking-widest block mb-4">Our Philosophy</span>
-<h2 class="font-headline-lg-mobile md:font-headline-lg text-headline-lg-mobile md:text-headline-lg text-on-background mb-6">The Art of <br/><span class="text-primary italic">Floral Design</span></h2>
-<div class="w-12 h-[1px] bg-primary mb-8"></div>
-<p class="font-body-md text-body-md text-on-surface-variant mb-6 leading-relaxed">
-                        We believe that floristry is more than mere decoration; it is an editorial narrative told through the medium of nature. Our philosophy roots itself in the asymmetrical balance of the wild, bringing structured chaos and organic precision to every arrangement.
-                    </p>
-<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
-                        Drawing inspiration from heritage gardens and high-fashion aesthetics, we craft botanical experiences that are as fleeting as they are unforgettable.
-                    </p>
-</div>
-<div class="md:col-span-5 md:col-start-8 mt-12 md:mt-0 relative reveal-container">
-<div class="reveal-overlay"></div>
-<div class="aspect-[3/4] w-full relative">
-<img class="w-full h-full object-cover rounded-sm organic-shadow" data-alt="A close-up, highly detailed editorial photograph of a single, exquisite floral arrangement" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCTO9CHfdv0tcN00vPPTEOzap7YnE9Ml_-o__RArbgWHasBIymQyWjdTt_AZ8nX417C7HwHRBivvyvLCqY3p8zJ9IEDpgjCgLduEXYlKV_ajvF2LCujjXv79RPU3kHqlpgZGWY244jhCsK3IYqB3cQKEcGwE1IAytUwFEZx0BOTFEtpDq2l7lBQyve62TsqLHBXIFdVaA3SR2zO-SPU96WEPQYWbS_Gdl4F3GyicpDrHq5kO9C479ld"/>
-<div class="absolute -bottom-8 -left-8 w-32 h-32 bg-secondary-container/50 -z-10 rounded-full blur-2xl"></div>
-<div class="absolute -top-4 -right-4 w-24 h-24 bg-primary-container/30 -z-10 rounded-full blur-xl"></div>
-</div>
-</div>
-</div>
-</section>
-<!-- Section 2: Featured Bouquet Collections -->
-<section class="py-section-padding px-margin-mobile md:px-margin-desktop bg-surface-container-low border-y border-outline/10">
-<div class="max-w-container-max mx-auto">
-<div class="flex flex-col md:flex-row justify-between items-end mb-16 fade-in-up">
-<div class="max-w-2xl">
-<span class="font-label-sm text-primary uppercase tracking-widest block mb-4">Curated Selections</span>
-<h2 class="font-headline-lg-mobile md:font-headline-lg text-headline-lg-mobile md:text-headline-lg text-on-background">Featured Bouquet <span class="italic text-primary">Collections</span></h2>
-</div>
-<a class="hidden md:inline-flex items-center text-primary font-label-sm hover:opacity-70 transition-opacity uppercase tracking-widest" href="#">
-                    View All Collections <span class="material-symbols-outlined ml-2">arrow_forward</span>
-</a>
-</div>
-<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-<!-- Collection 1 -->
-<div class="group cursor-pointer fade-in-up" style="transition-delay: 100ms;">
-<div class="overflow-hidden rounded-sm relative aspect-[4/5] mb-6 reveal-container">
-<div class="reveal-overlay"></div>
-<img alt="The Heirloom Collection - Antique roses, hellebores, and trailing amaranthus" class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-110" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCqDUThU2299H3pgOm1jbvRMM1xn1jUujevU4Ue6XoCf3G67MrfXdYhSDdUOL5VOK-Kr_GItuBn6zWz-XKoBd8HBbHna7PmPv4_TMi0h-EZkuoszLQLhTVyD5fnH160Xxq5bFC7cWfpVdKegBaolwlAtrtxrrUM332-Xy_iRFTpC0iCPgMTL3BaAeCSP0cfuJ_NqmX3NJuyYcnshl4i_vYsSZuffIHwdNCOVlFCswee4I9wtQRHHiZf"/>
-<div class="absolute inset-0 bg-black/10 group-hover:bg-black/0 transition-colors duration-500"></div>
-</div>
-<h3 class="font-headline-md text-xl mb-2 group-hover:text-primary transition-colors">The Heirloom Collection</h3>
-<p class="font-body-md text-sm text-on-surface-variant">Antique roses, hellebores, and trailing amaranthus.</p>
-</div>
-<!-- Collection 2 -->
-<div class="group cursor-pointer fade-in-up" style="transition-delay: 200ms;">
-<div class="overflow-hidden rounded-sm relative aspect-[4/5] mb-6 reveal-container">
-<div class="reveal-overlay" style="transition-delay: 100ms;"></div>
-<img alt="The Coastal Wild - Ethereal dried grasses, sage eucalyptus, and wild white hydrangeas" class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-110" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDdVMeKt06gMUfGDmUHD1-XWljM4zPo6z8Cye7mFBe7cpW4Ze2gWHboCl0ZTS7Qao3_DmusBzNpAyRpgHBFobYFNLqYXyJd4uQNLBkCfIoOfN4xwiqGDTDx4bJ6bYRwNK4eXF9bP0lIdCKVRoLeHhUp-Bmi8g-ZNdSoYvbCZD3mbYNrfuHP7YDW_y7URTziO69EFRc1Z_0nNS-AxPywvqV0TsjOZrzgHGXE3i8a-42OIiPt8QOZDyZ2"/>
-<div class="absolute inset-0 bg-black/10 group-hover:bg-black/0 transition-colors duration-500"></div>
-</div>
-<h3 class="font-headline-md text-xl mb-2 group-hover:text-primary transition-colors">The Coastal Wild</h3>
-<p class="font-body-md text-sm text-on-surface-variant">Foraged textures, dried elements, and oceanic tones.</p>
-</div>
-<!-- Collection 3 -->
-<div class="group cursor-pointer fade-in-up" style="transition-delay: 300ms;">
-<div class="overflow-hidden rounded-sm relative aspect-[4/5] mb-6 reveal-container">
-<div class="reveal-overlay" style="transition-delay: 200ms;"></div>
-<img alt="The Modernist - Minimalist elegant white orchids and subtle structural greenery" class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-110" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAMVov_yKhJJwoz_e9q3adPMbwUIAPDitJwNHLDVLfmbN_KYD9spZhY9DfUz_ZJHCne1p2TFx7UfwE02u6tlAlyvMeEB4dfrmK7KJWd38rZsINzTQR9CP0E02BOZcsIV_hdJsjwJ_-kFQgbJtvqbSlHJ6QlADcFY0152yOyiTe8ABPD0oJ_ezRCE7GOPEy2Ta37pyPIVl0h0KoKUKrFEdP924vS1gpRE1wDMHITC_imPdjP9cIjEVC0"/>
-<div class="absolute inset-0 bg-black/10 group-hover:bg-black/0 transition-colors duration-500"></div>
-</div>
-<h3 class="font-headline-md text-xl mb-2 group-hover:text-primary transition-colors">The Modernist</h3>
-<p class="font-body-md text-sm text-on-surface-variant">Sculptural anthuriums, orchids, and stark minimalism.</p>
-</div>
-</div>
-<div class="mt-10 md:hidden text-center">
-<a class="inline-flex items-center text-primary font-label-sm hover:opacity-70 transition-opacity uppercase tracking-widest border-b border-primary pb-1" href="#">
-                    View All Collections
+            <div class="hidden xl:flex items-center gap-4">
+                <button id="theme-toggle" class="text-primary dark:text-primary-fixed hover:opacity-80 transition-opacity flex items-center justify-center w-10 h-10 rounded-full border border-primary/20" title="Toggle Dark/Light Mode">
+                    <span class="material-symbols-outlined text-xl dark:hidden">dark_mode</span>
+                    <span class="material-symbols-outlined text-xl hidden dark:block">light_mode</span>
+                </button>
+                <button id="rtl-toggle" class="text-primary dark:text-primary-fixed hover:opacity-80 transition-opacity font-label-sm uppercase tracking-widest flex items-center justify-center w-10 h-10 rounded-full border border-primary/20 text-[11px]" title="Toggle RTL/LTR">
+                    RTL
+                </button>
+                <a class="hidden xl:inline-flex items-center justify-center border border-primary text-primary dark:border-primary-fixed dark:text-primary-fixed px-6 py-3 uppercase tracking-wider hover:bg-primary hover:text-on-primary dark:hover:bg-primary-fixed dark:hover:text-on-primary-fixed transition-colors duration-300" href="register.html">
+                    Sign Up
                 </a>
-</div>
-</div>
-</section>
-<!-- Section 3: Wedding Decoration Experiences -->
-<section class="py-section-padding px-margin-mobile md:px-margin-desktop bg-background">
-<div class="max-w-container-max mx-auto">
-<div class="text-center mb-16 fade-in-up">
-<span class="font-label-sm text-primary uppercase tracking-widest block mb-4">Immersive Environments</span>
-<h2 class="font-headline-lg-mobile md:font-headline-lg text-headline-lg-mobile md:text-headline-lg text-on-background mb-4">Wedding <span class="italic text-primary">Experiences</span></h2>
-<p class="font-body-md text-on-surface-variant max-w-2xl mx-auto">Transforming spaces into breathtaking botanical landscapes tailored to your narrative.</p>
-</div>
-<div class="space-y-24">
-<!-- Experience 1 -->
-<div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
-<div class="order-2 md:order-1 slide-in-left">
-<h3 class="font-headline-md text-3xl mb-4">Estate &amp; Garden Romance</h3>
-<p class="font-body-md text-on-surface-variant mb-6">Embracing the classical beauty of heritage estates. We design sprawling floral runners, abundant ceremony urns, and delicate tablescapes that feel as though they grew naturally within the grounds.</p>
-<ul class="space-y-3 mb-8 font-label-sm text-sm text-secondary">
-<li class="flex items-center"><span class="material-symbols-outlined mr-2 text-primary">done</span> Abundant, trailing arrangements</li>
-<li class="flex items-center"><span class="material-symbols-outlined mr-2 text-primary">done</span> Soft, romantic color palettes</li>
-<li class="flex items-center"><span class="material-symbols-outlined mr-2 text-primary">done</span> Integration with existing architecture</li>
-</ul>
-<a class="text-primary font-label-sm uppercase tracking-widest border-b border-primary pb-1 hover:opacity-70 transition-opacity" href="#">Explore Style</a>
-</div>
-<div class="order-1 md:order-2 reveal-container aspect-[16/10] overflow-hidden rounded-sm organic-shadow">
-<div class="reveal-overlay"></div>
-<img alt="Estate Wedding" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB2LQ-7PDr1vF-xlzDKNIVGPZVajKG5fiGE2LtMIA7OMYXUfHNIAISFF7nV8-RImbVcHs3RwbeTzhzN3V5Pi2E2qNECevsNOM5e7rjuFjQDk4SwMMJuU3gSVSaqvqZMvcwL_By7fmp90T26g5exxUYY3dcr8ZcWYrz0Lbd8fS9s4DPOTHkmI6hxLEsRmx9vsyncdwshRmGEQZFNRKeDvMDBF-dvcioD2BFlYGxRfMKQckdlB8R9a3vn"/>
-</div>
-</div>
-<!-- Experience 2 -->
-<div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
-<div class="reveal-container aspect-[16/10] overflow-hidden rounded-sm organic-shadow">
-<div class="reveal-overlay"></div>
-<img alt="Wilderness Elopement" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC8vdMeJ8KxY8AhBESYu4hN6ZXlNHQ8uQDAhgDOlgdFObRi85sNyLsolREKu3ocTLmlnUXJK9gDtgCWf3EqdPTWrtGXKVk8zk2MfYTe8KWDnipN3iA7R3SFX_JT4ndpGub6P51mJ64RUIqcnlY_6koNQ7U2T7Yl8J8K0ttRkxE9wx6dkPdqUt17xurmfWa6JX6_fEU3_fbvLu1XqcqcmqkxytOnNLxO-QdvIveuf9nhq_10dGe__zgb"/>
-</div>
-<div class="slide-in-right">
-<h3 class="font-headline-md text-3xl mb-4">Wilderness Elopements</h3>
-<p class="font-body-md text-on-surface-variant mb-6">For the adventurous soul. Structural, dramatic installations designed to stand boldly against rugged landscapes, coastal cliffs, or deep forest settings.</p>
-<ul class="space-y-3 mb-8 font-label-sm text-sm text-secondary">
-<li class="flex items-center"><span class="material-symbols-outlined mr-2 text-primary">done</span> Ground-up, asymmetrical arches</li>
-<li class="flex items-center"><span class="material-symbols-outlined mr-2 text-primary">done</span> Wind-resistant, sturdy botanicals</li>
-<li class="flex items-center"><span class="material-symbols-outlined mr-2 text-primary">done</span> Earthy, muted, and deep tones</li>
-</ul>
-<a class="text-primary font-label-sm uppercase tracking-widest border-b border-primary pb-1 hover:opacity-70 transition-opacity" href="#">Explore Style</a>
-</div>
-</div>
-</div>
-</div>
-</section>
-<!-- Section 4: Flower Species & Seasonal Guide -->
-<section class="py-section-padding px-margin-mobile md:px-margin-desktop bg-stone-900 text-white relative overflow-hidden">
-<div class="max-w-container-max mx-auto relative z-10">
-<div class="text-center mb-16 fade-in-up">
-<span class="inline-block font-label-sm text-xs text-amber-200 uppercase tracking-[0.3em] px-4 py-1.5 rounded-full border border-amber-200/30 bg-amber-200/10 mb-4">Botanical Knowledge</span>
-<h2 class="font-headline-lg-mobile md:font-headline-lg text-4xl md:text-5xl text-white font-serif mb-4">Seasonal <span class="italic text-amber-300">Guide</span></h2>
-<p class="font-body-md text-white/80 max-w-2xl mx-auto text-base">Working in harmony with nature's natural blooming rhythms throughout the year.</p>
-</div>
+                <a class="hidden xl:inline-flex items-center justify-center border border-transparent bg-primary-container text-on-primary-container px-6 py-3 uppercase tracking-wider hover:bg-inverse-primary transition-colors duration-300" href="booking.html">
+                    Enquire Now
+                </a>
+            </div>
+            <!-- Mobile & Tablet Menu Icon -->
+            <button id="mobile-menu-btn" class="xl:hidden text-primary p-2 focus:outline-none hover:opacity-80 transition-opacity" aria-label="Toggle navigation menu">
+                <span class="material-symbols-outlined text-3xl">menu</span>
+            </button>
+        </div>
+    </nav>
 
-<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
-<!-- Spring Card -->
-<div class="group relative rounded-2xl overflow-hidden shadow-2xl transition-all duration-500 hover:-translate-y-2 border border-white/10 hover:border-amber-300/40 fade-in-up" style="transition-delay: 100ms;">
-<div class="aspect-[3/4] w-full bg-cover bg-center transition-transform duration-700 group-hover:scale-110" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDNOFxIrtfldShXCBkXuqNXRwjK5TiwY1m1rmYa_GddxuQVPGM1d3pJRJn_JtncI3X751RI8ZCaaqm1Od_8YycdLLCQbFug7O84pxv8mDUMcEaSnT_AnKZIQngNgVr4oFVKvMLIRtRSY6w0QO8JxiN58Ku0pmp7g1W0JrVC-rNsX6wxZHg5TFZkngHN3jxFV-bMIakHmwKMbQu-w3ol5Tn02l9Jg8PewvOS43cqAmPM0joBKFR_kVAK');"></div>
-<div class="absolute inset-0 bg-gradient-to-t from-black/95 via-black/60 to-black/30 p-6 flex flex-col justify-between">
-<div class="flex justify-between items-center">
-<span class="text-xs uppercase tracking-widest text-amber-200 font-semibold px-3 py-1 rounded-full bg-black/40 backdrop-blur-md border border-amber-200/30">March — May</span>
-<span class="text-xl">🌸</span>
-</div>
-<div>
-<h3 class="font-headline-md text-2xl font-serif text-white mb-3 group-hover:text-amber-300 transition-colors">Spring</h3>
-<p class="text-xs text-white/70 mb-4">Soft pastels, delicate petals, and fresh new growth.</p>
-<div class="flex flex-wrap gap-2">
-<span class="bg-white/15 backdrop-blur-md text-white text-xs px-3 py-1 rounded-full border border-white/10">Ranunculus</span>
-<span class="bg-white/15 backdrop-blur-md text-white text-xs px-3 py-1 rounded-full border border-white/10">Sweet Pea</span>
-<span class="bg-white/15 backdrop-blur-md text-white text-xs px-3 py-1 rounded-full border border-white/10">Hellebore</span>
-<span class="bg-white/15 backdrop-blur-md text-white text-xs px-3 py-1 rounded-full border border-white/10">Tulip</span>
-<span class="bg-white/15 backdrop-blur-md text-white text-xs px-3 py-1 rounded-full border border-white/10">Lilac</span>
-</div>
-</div>
-</div>
-</div>
+    <!-- Alternative Hero Section -->
+    <header class="relative w-full min-h-[90vh] flex items-center justify-center overflow-hidden py-16 bg-[#0b2013]">
+        <div class="absolute inset-0 z-0 opacity-40">
+            <div class="bg-cover bg-center w-full h-full" style="background-image: url('https://images.unsplash.com/photo-1519225421980-715cb0215aed?q=80&w=2560&auto=format&fit=crop')"></div>
+            <div class="absolute inset-0 bg-gradient-to-r from-[#0b2013] via-[#0b2013]/80 to-transparent"></div>
+        </div>
 
-<!-- Summer Card -->
-<div class="group relative rounded-2xl overflow-hidden shadow-2xl transition-all duration-500 hover:-translate-y-2 border border-white/10 hover:border-amber-300/40 fade-in-up" style="transition-delay: 200ms;">
-<div class="aspect-[3/4] w-full bg-cover bg-center transition-transform duration-700 group-hover:scale-110" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAU2b5InrDWBGadK0xsQVVvb6w4uPVHXiZJVWKtlf6uVPQM_H2RQMzDWjXZzCZc9K4HGvay1qS4OXmdYmnNTZVFysK2HuawKn2IHHREnu7_b1ycRidVmOAnH-2wt6tiUiQ0CI6OaXlzCJuSV3fVFiOw8kCZqEHrkXcDMMzVogM5ADmci1fxCxL38eIrQm8NJ19I4jWOawLlC8MNvjwZ_c83_GCaV42mghS9OG9XwtQ59J3FMgWC4pwl');"></div>
-<div class="absolute inset-0 bg-gradient-to-t from-black/95 via-black/60 to-black/30 p-6 flex flex-col justify-between">
-<div class="flex justify-between items-center">
-<span class="text-xs uppercase tracking-widest text-amber-200 font-semibold px-3 py-1 rounded-full bg-black/40 backdrop-blur-md border border-amber-200/30">June — August</span>
-<span class="text-xl">☀️</span>
-</div>
-<div>
-<h3 class="font-headline-md text-2xl font-serif text-white mb-3 group-hover:text-amber-300 transition-colors">Summer</h3>
-<p class="text-xs text-white/70 mb-4">Lush abundance, vibrant hues, and sun-kissed blooms.</p>
-<div class="flex flex-wrap gap-2">
-<span class="bg-white/15 backdrop-blur-md text-white text-xs px-3 py-1 rounded-full border border-white/10">Garden Rose</span>
-<span class="bg-white/15 backdrop-blur-md text-white text-xs px-3 py-1 rounded-full border border-white/10">Peony</span>
-<span class="bg-white/15 backdrop-blur-md text-white text-xs px-3 py-1 rounded-full border border-white/10">Scabiosa</span>
-<span class="bg-white/15 backdrop-blur-md text-white text-xs px-3 py-1 rounded-full border border-white/10">Cosmos</span>
-<span class="bg-white/15 backdrop-blur-md text-white text-xs px-3 py-1 rounded-full border border-white/10">Delphinium</span>
-</div>
-</div>
-</div>
-</div>
-
-<!-- Autumn Card -->
-<div class="group relative rounded-2xl overflow-hidden shadow-2xl transition-all duration-500 hover:-translate-y-2 border border-white/10 hover:border-amber-300/40 fade-in-up" style="transition-delay: 300ms;">
-<div class="aspect-[3/4] w-full bg-cover bg-center transition-transform duration-700 group-hover:scale-110" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBVKi23G8Tli-yDvLCreJbTo8CEA8UeLAgsQHvhOPOcfiZuuZajNUZiMg30ynj-E2VuckRA7uQlA7ztwtJ0vj3jkK1-QWNYfPlA40ko5LwqodjR_oUPsszYymod30WaOSSR6nko-cg-gcGBvmVrCdr6V02enRrs2HufDWrM_TG4AFcwbyVmiCbSfqtpPZzGvwQ_xBJzAb-AQFhYkkaGwvhnJd40Di3GViCuRQAyx-67f_goUFVsQCqr');"></div>
-<div class="absolute inset-0 bg-gradient-to-t from-black/95 via-black/60 to-black/30 p-6 flex flex-col justify-between">
-<div class="flex justify-between items-center">
-<span class="text-xs uppercase tracking-widest text-amber-200 font-semibold px-3 py-1 rounded-full bg-black/40 backdrop-blur-md border border-amber-200/30">Sept — Nov</span>
-<span class="text-xl">🍂</span>
-</div>
-<div>
-<h3 class="font-headline-md text-2xl font-serif text-white mb-3 group-hover:text-amber-300 transition-colors">Autumn</h3>
-<p class="text-xs text-white/70 mb-4">Deep jewel tones, rich textures, and foraged greenery.</p>
-<div class="flex flex-wrap gap-2">
-<span class="bg-white/15 backdrop-blur-md text-white text-xs px-3 py-1 rounded-full border border-white/10">Dahlia</span>
-<span class="bg-white/15 backdrop-blur-md text-white text-xs px-3 py-1 rounded-full border border-white/10">Amaranthus</span>
-<span class="bg-white/15 backdrop-blur-md text-white text-xs px-3 py-1 rounded-full border border-white/10">Snowberry</span>
-<span class="bg-white/15 backdrop-blur-md text-white text-xs px-3 py-1 rounded-full border border-white/10">Chrysanthemum</span>
-<span class="bg-white/15 backdrop-blur-md text-white text-xs px-3 py-1 rounded-full border border-white/10">Foliage</span>
-</div>
-</div>
-</div>
-</div>
-
-<!-- Winter Card -->
-<div class="group relative rounded-2xl overflow-hidden shadow-2xl transition-all duration-500 hover:-translate-y-2 border border-white/10 hover:border-amber-300/40 fade-in-up" style="transition-delay: 400ms;">
-<div class="aspect-[3/4] w-full bg-cover bg-center transition-transform duration-700 group-hover:scale-110" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCVL8npnoHOYeNCVYNBeoh3jBj_9cdg9mLMefTwIB-n_HxwxpCcRwAFDiInb0bTuBTBdm201N-rZwC3LJGzkfQpzhkWnnwRAHWH7_qX3BlSX96DBwMohFmudYsJFz4YVXsa_21SHF9IPwMqpxLreiFJkflplCxDUMMcpZhWslXErYKq5D2T0OTs2vBTk0bcU7mSK8mrzOai4kX92DU3ril6t-X9odpfwHEY8rWRSRuqkUtNdCLYpFm1');"></div>
-<div class="absolute inset-0 bg-gradient-to-t from-black/95 via-black/60 to-black/30 p-6 flex flex-col justify-between">
-<div class="flex justify-between items-center">
-<span class="text-xs uppercase tracking-widest text-amber-200 font-semibold px-3 py-1 rounded-full bg-black/40 backdrop-blur-md border border-amber-200/30">Dec — Feb</span>
-<span class="text-xl">❄️</span>
-</div>
-<div>
-<h3 class="font-headline-md text-2xl font-serif text-white mb-3 group-hover:text-amber-300 transition-colors">Winter</h3>
-<p class="text-xs text-white/70 mb-4">Sculptural silhouettes, crisp whites, and architectural foliage.</p>
-<div class="flex flex-wrap gap-2">
-<span class="bg-white/15 backdrop-blur-md text-white text-xs px-3 py-1 rounded-full border border-white/10">Anemone</span>
-<span class="bg-white/15 backdrop-blur-md text-white text-xs px-3 py-1 rounded-full border border-white/10">Amaryllis</span>
-<span class="bg-white/15 backdrop-blur-md text-white text-xs px-3 py-1 rounded-full border border-white/10">Paperwhite</span>
-<span class="bg-white/15 backdrop-blur-md text-white text-xs px-3 py-1 rounded-full border border-white/10">Protea</span>
-<span class="bg-white/15 backdrop-blur-md text-white text-xs px-3 py-1 rounded-full border border-white/10">Evergreens</span>
-</div>
-</div>
-</div>
-</div>
-</div>
-</div>
-</section>
-<!-- Section 5: Our Signature Styling -->
-<section class="py-section-padding px-margin-mobile md:px-margin-desktop bg-surface-container-low">
-<div class="max-w-container-max mx-auto text-center">
-<div class="max-w-3xl mx-auto fade-in-up">
-<span class="material-symbols-outlined text-4xl text-primary mb-6">spa</span>
-<h2 class="font-headline-lg-mobile md:font-headline-lg text-headline-lg-mobile md:text-headline-lg text-on-background mb-8">Our Signature <span class="italic text-primary">Styling</span></h2>
-<p class="font-body-lg text-on-surface-variant leading-relaxed">
-                    We eschew the conventional, leaning into designs that feel grown, not made. Our signature lies in the juxtaposition of textures—pairing velvety petals with harsh, dried structures, and allowing blooms to sit naturally, as they would in the wild. It is a study in refined untamedness.
+        <div class="relative z-10 max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+            <div class="lg:col-span-7 flex flex-col items-start reveal">
+                <div class="inline-flex items-center space-x-3 px-4 py-1.5 rounded-full border border-[#d4af37]/40 bg-[#d4af37]/10 text-[#d4af37] text-xs font-label-sm uppercase tracking-widest mb-6">
+                    <span class="w-2 h-2 rounded-full bg-[#d4af37] animate-pulse"></span>
+                    <span>2026 Editorial Collection • Atelier Release</span>
+                </div>
+                <h1 class="font-display-lg text-4xl sm:text-6xl lg:text-7xl text-white mb-6 leading-tight drop-shadow-md">
+                    Living Floral Architecture <br/><span class="italic text-[#d4af37] font-serif">&amp; Spatial Romance</span>
+                </h1>
+                <p class="font-body-lg text-base sm:text-xl text-[#b4cdb8] max-w-2xl mb-8 leading-relaxed font-light">
+                    Transforming historic estates, modern galleries, and luxury private venues with foam-free, high-fashion botanical sculptures tailored to your unique love story.
                 </p>
-</div>
-</div>
-</section>
-<!-- Section 6: Animated Experience Counters -->
-<section class="py-20 px-margin-mobile md:px-margin-desktop bg-background border-y border-outline/10">
-<div class="max-w-container-max mx-auto">
-<div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center divide-x divide-outline/20">
-<div class="fade-in-up" style="transition-delay: 100ms;">
-<div class="font-display-lg text-4xl md:text-6xl text-primary mb-2"><span class="counter" data-target="150">0</span>+</div>
-<div class="font-label-sm text-xs text-on-surface-variant uppercase tracking-widest">Weddings Curated</div>
-</div>
-<div class="fade-in-up" style="transition-delay: 200ms;">
-<div class="font-display-lg text-4xl md:text-6xl text-primary mb-2"><span class="counter" data-target="300">0</span>+</div>
-<div class="font-label-sm text-xs text-on-surface-variant uppercase tracking-widest">Bouquets</div>
-</div>
-<div class="fade-in-up" style="transition-delay: 300ms;">
-<div class="font-display-lg text-4xl md:text-6xl text-primary mb-2"><span class="counter" data-target="45">0</span>+</div>
-<div class="font-label-sm text-xs text-on-surface-variant uppercase tracking-widest">Editorials</div>
-</div>
-<div class="fade-in-up" style="transition-delay: 400ms;">
-<div class="font-display-lg text-4xl md:text-6xl text-primary mb-2">100%</div>
-<div class="font-label-sm text-xs text-on-surface-variant uppercase tracking-widest">Client Devotion</div>
-</div>
-</div>
-</div>
-</section>
-<!-- Section 7: How Our Consultation Works -->
-<section class="py-section-padding px-margin-mobile md:px-margin-desktop bg-surface-container-low">
-<div class="max-w-container-max mx-auto">
-<div class="text-center mb-16 fade-in-up">
-<span class="font-label-sm text-primary uppercase tracking-widest block mb-4">The Process</span>
-<h2 class="font-headline-lg-mobile md:font-headline-lg text-headline-lg-mobile md:text-headline-lg text-on-background">Journey to <span class="italic text-primary">Creation</span></h2>
-</div>
-<div class="relative">
-<!-- Timeline Line -->
-<div class="hidden md:block absolute left-1/2 transform -translate-x-1/2 h-full w-px bg-primary/30"></div>
-<div class="space-y-16">
-<!-- Step 1 -->
-<div class="relative flex flex-col md:flex-row items-center justify-between w-full fade-in-up">
-<div class="md:w-5/12 text-center md:text-right mb-6 md:mb-0">
-<h3 class="font-headline-md text-2xl text-primary mb-2">01. Discovery</h3>
-<p class="font-body-md text-on-surface-variant text-sm">An initial consultation to understand your vision, aesthetic preferences, and the atmosphere you wish to evoke.</p>
-</div>
-<div class="absolute left-1/2 transform -translate-x-1/2 w-4 h-4 rounded-full bg-primary z-10 hidden md:block outline outline-4 outline-surface-container-low"></div>
-<div class="md:w-5/12"></div>
-</div>
-<!-- Step 2 -->
-<div class="relative flex flex-col md:flex-row items-center justify-between w-full fade-in-up">
-<div class="md:w-5/12"></div>
-<div class="absolute left-1/2 transform -translate-x-1/2 w-4 h-4 rounded-full bg-primary z-10 hidden md:block outline outline-4 outline-surface-container-low"></div>
-<div class="md:w-5/12 text-center md:text-left mt-6 md:mt-0">
-<h3 class="font-headline-md text-2xl text-primary mb-2">02. The Proposal</h3>
-<p class="font-body-md text-on-surface-variant text-sm">We present a bespoke visual deck featuring color palettes, botanical selections, and conceptual installation sketches.</p>
-</div>
-</div>
-<!-- Step 3 -->
-<div class="relative flex flex-col md:flex-row items-center justify-between w-full fade-in-up">
-<div class="md:w-5/12 text-center md:text-right mb-6 md:mb-0">
-<h3 class="font-headline-md text-2xl text-primary mb-2">03. Refinement</h3>
-<p class="font-body-md text-on-surface-variant text-sm">Collaborative adjustments to ensure every detail aligns perfectly with your overall design narrative.</p>
-</div>
-<div class="absolute left-1/2 transform -translate-x-1/2 w-4 h-4 rounded-full bg-primary z-10 hidden md:block outline outline-4 outline-surface-container-low"></div>
-<div class="md:w-5/12"></div>
-</div>
-<!-- Step 4 -->
-<div class="relative flex flex-col md:flex-row items-center justify-between w-full fade-in-up">
-<div class="md:w-5/12"></div>
-<div class="absolute left-1/2 transform -translate-x-1/2 w-4 h-4 rounded-full bg-primary z-10 hidden md:block outline outline-4 outline-surface-container-low"></div>
-<div class="md:w-5/12 text-center md:text-left mt-6 md:mt-0">
-<h3 class="font-headline-md text-2xl text-primary mb-2">04. Execution</h3>
-<p class="font-body-md text-on-surface-variant text-sm">Flawless on-site installation by our team, transforming your venue with artistry and precision.</p>
-</div>
-</div>
-</div>
-</div>
-</div>
-</section>
-<!-- Section 8: Featured Wedding Gallery (Bento Grid) -->
-<section class="py-section-padding px-margin-mobile md:px-margin-desktop bg-background">
-<div class="max-w-container-max mx-auto">
-<div class="text-center mb-16 fade-in-up">
-<h2 class="font-headline-lg-mobile md:font-headline-lg text-headline-lg-mobile md:text-headline-lg text-primary mb-4">Featured Wedding Gallery</h2>
-<p class="font-body-md text-body-md text-on-surface-variant max-w-2xl mx-auto">A curated selection of our most recent editorial love stories.</p>
-</div>
-<div class="grid grid-cols-1 md:grid-cols-3 gap-6 md:gap-8 auto-rows-[300px] md:auto-rows-[400px]">
-<!-- Large Feature -->
-<div class="md:col-span-2 md:row-span-2 relative group overflow-hidden fade-in-up reveal-container">
-<div class="reveal-overlay"></div>
-<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A wide, sweeping shot of an opulent wedding reception set in a historic European villa garden." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAiI_R_Qk98stUAn8iwbWWSDq18Hc2CFG2use5v91sjssalVDh-NmcJTk9FIEBn0tRZQURhKKxNnlYvZbMD5hB_hMIa8_Cdg3vs_1ERYMt192CQKzkXCg6hSPZ2PtRSDYxRnUFt_lha1pM3uIz3MQZCNmS1BmgqPkA5GD7ZrAPGgxmkOyMTFT_Hx3lSGPE3WpyakDmFKqcHW_F1lcv6MjkGLk9wxVjYwFHLWcX_r_6FPOhOpfIRHkSV"/>
-<div class="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent opacity-80"></div>
-<div class="absolute bottom-0 left-0 p-8">
-<span class="font-label-sm text-label-sm text-primary-fixed uppercase tracking-widest block mb-2">Tuscany, Italy</span>
-<h3 class="font-headline-md text-headline-md text-on-primary">Villa Cetinale Elegance</h3>
-</div>
-</div>
-<!-- Standard Item -->
-<div class="relative group overflow-hidden fade-in-up reveal-container" style="transition-delay: 100ms;">
-<div class="reveal-overlay" style="transition-delay: 100ms;"></div>
-<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A stunning, dramatic bridal bouquet held by hands delicately draped in vintage lace." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCqDUThU2299H3pgOm1jbvRMM1xn1jUujevU4Ue6XoCf3G67MrfXdYhSDdUOL5VOK-Kr_GItuBn6zWz-XKoBd8HBbHna7PmPv4_TMi0h-EZkuoszLQLhTVyD5fnH160Xxq5bFC7cWfpVdKegBaolwlAtrtxrrUM332-Xy_iRFTpC0iCPgMTL3BaAeCSP0cfuJ_NqmX3NJuyYcnshl4i_vYsSZuffIHwdNCOVlFCswee4I9wtQRHHiZf"/>
-<div class="absolute inset-0 bg-black/20 group-hover:bg-black/40 transition-colors duration-500"></div>
-</div>
-<!-- Standard Item -->
-<div class="relative group overflow-hidden fade-in-up reveal-container" style="transition-delay: 200ms;">
-<div class="reveal-overlay" style="transition-delay: 200ms;"></div>
-<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="An ethereal ceremony arch crafted entirely from wild, untamed foliage and delicate white blossoms" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCjYZgAkEW6X79U9oZEfLxMzuU5B60JwXwXuC5801bPAJP9La3R0IXL7yJ1NmnM_eoZl3lWpB47hjzVsKNbRUxhCek2LRVvZ3TE0EHYAFhhHdMpQYl68kH6Twk4RpEUw88KE0IVmXTel4pCWuhmEEzK5D0zlFJGGNSma5sTpHhpIfY7iyGGd_FpFmA4eBDj6sb5RoyaleHte6oXqFKZ0b0HgDY49xdejFaM_JOkmrZuQFu7P3q0xBnP"/>
-<div class="absolute inset-0 bg-black/20 group-hover:bg-black/40 transition-colors duration-500"></div>
-</div>
-</div>
-<div class="mt-12 text-center">
-<a class="inline-flex items-center justify-center px-6 py-3 border border-outline text-on-surface font-label-sm text-label-sm uppercase tracking-widest hover:border-primary hover:text-primary transition-colors duration-300" href="#">
-                        View Full Portfolio
+                
+                <div class="flex flex-col sm:flex-row gap-4 sm:items-center w-full sm:w-auto">
+                    <a href="#curated-styles" class="w-full sm:w-auto inline-flex items-center justify-center text-center bg-[#d4af37] border-2 border-[#d4af37] text-[#0b2013] px-4 sm:px-8 py-4 uppercase font-label-sm text-[10px] sm:text-xs tracking-wider hover:bg-white hover:border-white transition-all duration-300 font-semibold shadow-lg rounded-sm">
+                        Explore Aesthetic Themes
                     </a>
-</div>
-</div>
-</section>
-<!-- Section 9: Client Love (Testimonials) -->
-<section class="py-section-padding px-margin-mobile md:px-margin-desktop bg-tertiary text-on-primary">
-<div class="max-w-container-max mx-auto">
-<div class="text-center mb-16 fade-in-up">
-<span class="font-label-sm text-primary-fixed uppercase tracking-widest block mb-4">Words of Devotion</span>
-<h2 class="font-headline-lg-mobile md:font-headline-lg text-headline-lg-mobile md:text-headline-lg text-on-primary">Client <span class="italic text-primary-fixed">Love</span></h2>
-</div>
-<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-<!-- Testimonial 1 -->
-<div class="bg-secondary p-8 rounded-sm fade-in-up flex flex-col justify-between h-full hover-lift" style="transition-delay: 100ms;">
-<div>
-<span class="material-symbols-outlined text-primary-fixed mb-4 text-3xl">format_quote</span>
-<p class="font-body-md text-sm mb-6 leading-relaxed opacity-90">"Floréa didn't just provide flowers; they created an entire atmosphere. The wild, untamed aesthetic was exactly what we envisioned for our coastal elopement. Absolute artists."</p>
-</div>
-<div class="font-label-sm uppercase tracking-widest text-xs text-primary-fixed pt-4 border-t border-primary/20 mt-auto">- E &amp; J, Big Sur</div>
-</div>
-<!-- Testimonial 2 -->
-<div class="bg-secondary p-8 rounded-sm fade-in-up flex flex-col justify-between h-full hover-lift" style="transition-delay: 200ms;">
-<div>
-<span class="material-symbols-outlined text-primary-fixed mb-4 text-3xl">format_quote</span>
-<p class="font-body-md text-sm mb-6 leading-relaxed opacity-90">"The way they blend structured elegance with wild forage is breathtaking. Our estate wedding felt incredibly high-end yet deeply personal and connected to nature."</p>
-</div>
-<div class="font-label-sm uppercase tracking-widest text-xs text-primary-fixed pt-4 border-t border-primary/20 mt-auto">- S &amp; M, Tuscany</div>
-</div>
-<!-- Testimonial 3 -->
-<div class="bg-secondary p-8 rounded-sm fade-in-up flex flex-col justify-between h-full hover-lift" style="transition-delay: 300ms;">
-<div>
-<span class="material-symbols-outlined text-primary-fixed mb-4 text-3xl">format_quote</span>
-<p class="font-body-md text-sm mb-6 leading-relaxed opacity-90">"Professional, visionary, and incredibly talented. They took our vague ideas and translated them into a floral narrative that left our guests speechless."</p>
-</div>
-<div class="font-label-sm uppercase tracking-widest text-xs text-primary-fixed pt-4 border-t border-primary/20 mt-auto">- A &amp; D, London</div>
-</div>
-</div>
-</div>
-</section>
-</main>
-<!-- Footer -->
-<footer class="relative w-full overflow-hidden">
-    <!-- Background Image with Overlay -->
-    <div class="absolute inset-0 z-0">
-        <div class="w-full h-full bg-cover bg-center bg-fixed" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAESXC4SMK2VFhKELf6SmkJiZU4ZJ_yjgDjLZlA34N84BxSn99_luzZltUUTWlrxFH8jRJTwdR4A-mabLU017uZUXg4EEhejxfnPeK_XFEfxSokTLiKVZ3pt3hFfiA9-Gi2cM32Zb8FfaVNBo6tsRe2vLPwU4yKAjw0Cp3FHqOYwTQIdz9NTvJMdKOa1kdk7WuDLSyiR8MQ_K1LDLKm9Z-76QiHw5M_Lzt76exSzpwLgeSYdJchZnIL');"></div>
-        <div class="absolute inset-0 bg-gradient-to-t from-[#0b2013] via-[#0b2013]/95 to-[#0b2013]/70 mix-blend-multiply"></div>
-        <!-- Extra dark gradient for readability -->
-        <div class="absolute inset-0 bg-[#0b2013]/80"></div>
-    </div>
-    
-    <div class="relative z-10 max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop pt-20 pb-12">
+                    <a href="#floral-estimator" class="w-full sm:w-auto inline-flex items-center justify-center text-center border-2 border-[#d4af37]/60 text-[#d4af37] px-4 sm:px-8 py-4 uppercase font-label-sm text-[10px] sm:text-xs tracking-wider hover:bg-[#d4af37] hover:text-[#0b2013] hover:border-[#d4af37] transition-all duration-300 font-medium rounded-sm">
+                        Calculate Investment
+                    </a>
+                </div>
 
-        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10 lg:gap-12 mb-16">
-            <!-- Brand Section -->
-            <div class="lg:col-span-4 flex flex-col items-start">
-                <a href="index.html" class="font-display-lg text-[42px] sm:text-[48px] text-[#d4af37] mb-4 sm:mb-6 hover:opacity-80 transition-opacity leading-none">Floréa</a>
-                <p class="font-body-sm text-[#b4cdb8] max-w-xs font-light leading-relaxed">
-                    A boutique floral design studio specializing in editorial, romantically undone aesthetics for weddings of distinction.
-                </p>
-            </div>
-            
-            <!-- Quick Links -->
-            <div class="lg:col-span-2 flex flex-col">
-                <h4 class="font-label-sm text-[11px] text-[#fbf9f4] uppercase tracking-[0.25em] mb-6 sm:mb-8">Navigation</h4>
-                <div class="flex flex-col space-y-4 sm:space-y-5">
-                    <a href="index.html" class="font-label-sm text-[12px] text-[#b4cdb8] hover:text-[#d4af37] hover:translate-x-2 transition-all duration-300 uppercase tracking-widest w-fit">Home</a>
-                    <a href="services.html" class="font-label-sm text-[12px] text-[#b4cdb8] hover:text-[#d4af37] hover:translate-x-2 transition-all duration-300 uppercase tracking-widest w-fit">Services</a>
-                    <a href="gallery.html" class="font-label-sm text-[12px] text-[#b4cdb8] hover:text-[#d4af37] hover:translate-x-2 transition-all duration-300 uppercase tracking-widest w-fit">Gallery</a>
-                    <a href="blog.html" class="font-label-sm text-[12px] text-[#b4cdb8] hover:text-[#d4af37] hover:translate-x-2 transition-all duration-300 uppercase tracking-widest w-fit">Journal</a>
+                <!-- Stats Ticker -->
+                <div class="grid grid-cols-3 gap-6 sm:gap-10 border-t border-[#d4af37]/20 pt-8 mt-10 w-full">
+                    <div>
+                        <span class="block font-display-lg text-2xl sm:text-4xl text-[#d4af37]">450+</span>
+                        <span class="font-label-sm text-[11px] text-[#b4cdb8] uppercase tracking-widest">Luxury Weddings</span>
+                    </div>
+                    <div>
+                        <span class="block font-display-lg text-2xl sm:text-4xl text-[#d4af37]">100%</span>
+                        <span class="font-label-sm text-[11px] text-[#b4cdb8] uppercase tracking-widest">Foam-Free Eco</span>
+                    </div>
+                    <div>
+                        <span class="block font-display-lg text-2xl sm:text-4xl text-[#d4af37]">18</span>
+                        <span class="font-label-sm text-[11px] text-[#b4cdb8] uppercase tracking-widest">Atelier Awards</span>
+                    </div>
                 </div>
             </div>
-            
-            <!-- Studio Details -->
-            <div class="lg:col-span-3 flex flex-col">
-                <h4 class="font-label-sm text-[11px] text-[#fbf9f4] uppercase tracking-[0.25em] mb-6 sm:mb-8">The Studio</h4>
-                <div class="font-body-md text-[#b4cdb8] space-y-5 font-light">
-                    <p>
-                        <span class="block text-[#fbf9f4] font-medium mb-1 text-sm">Location</span>
-                        128 Floral Avenue, Suite 4<br/>
-                        Botanica District, NY 10012
+
+            <!-- Hero Floating Visual Glass Card -->
+            <div class="lg:col-span-5 relative reveal delay-200">
+                <div class="relative z-10 rounded-lg overflow-hidden shadow-2xl border border-[#d4af37]/30 group">
+                    <img src="https://images.unsplash.com/photo-1561181286-d3fee7d55364?q=80&w=1200&auto=format&fit=crop" alt="Floral Masterpiece" class="w-full aspect-[4/5] object-cover group-hover:scale-105 transition-transform duration-700"/>
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent"></div>
+                    <div class="absolute bottom-6 left-6 right-6 glass-dark p-6 rounded-md">
+                        <span class="text-[10px] text-[#d4af37] font-label-sm uppercase tracking-widest block mb-1">Featured Design Concept</span>
+                        <h3 class="font-headline-md text-xl text-white mb-1">The Solstice Archway</h3>
+                        <p class="text-xs text-[#b4cdb8] font-light">Layered white Gardenia, French Ranunculus, and cascading Italian Smilax vines.</p>
+                    </div>
+                </div>
+                <!-- Decorative Gold Backdrop Box -->
+                <div class="absolute -bottom-6 -right-6 w-full h-full border-2 border-[#d4af37]/30 rounded-lg z-0 hidden sm:block"></div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Section 1: Interactive Aesthetic Curator Tab Switcher -->
+    <section class="py-section-padding px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto" id="curated-styles">
+        <div class="text-center mb-12 reveal">
+            <span class="font-label-sm text-primary uppercase tracking-[0.2em] mb-2 block">Bespoke Design Direction</span>
+            <h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-primary mb-4">Curated Floral Aesthetics</h2>
+            <div class="w-16 h-px bg-primary/30 mx-auto mb-6"></div>
+            <p class="font-body-md text-on-surface-variant max-w-2xl mx-auto">Explore our distinct botanical sensibilities designed to match your venue vision and color palette.</p>
+        </div>
+
+        <!-- Aesthetic Selector Tabs -->
+        <div class="flex flex-wrap justify-center gap-3 mb-10 reveal">
+            <button onclick="switchTab('monochrome')" id="tab-monochrome" class="tab-btn active px-6 py-3 font-label-sm text-xs uppercase tracking-widest rounded-full border border-primary text-white bg-primary transition-all duration-300">
+                Monochrome Ivory
+            </button>
+            <button onclick="switchTab('midnight')" id="tab-midnight" class="tab-btn px-6 py-3 font-label-sm text-xs uppercase tracking-widest rounded-full border border-primary/30 text-on-surface-variant hover:border-primary transition-all duration-300">
+                Wild Midnight
+            </button>
+            <button onclick="switchTab('tuscan')" id="tab-tuscan" class="tab-btn px-6 py-3 font-label-sm text-xs uppercase tracking-widest rounded-full border border-primary/30 text-on-surface-variant hover:border-primary transition-all duration-300">
+                Sun-Drenched Tuscan
+            </button>
+            <button onclick="switchTab('verdant')" id="tab-verdant" class="tab-btn px-6 py-3 font-label-sm text-xs uppercase tracking-widest rounded-full border border-primary/30 text-on-surface-variant hover:border-primary transition-all duration-300">
+                Verdant Sanctuary
+            </button>
+        </div>
+
+        <!-- Tab Content Showcase Card -->
+        <div class="bg-surface-container-low border border-primary/20 p-6 md:p-10 reveal shadow-ambient">
+            <!-- Content Panel 1: Monochrome -->
+            <div id="content-monochrome" class="tab-content grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                <div class="lg:col-span-7 overflow-hidden aspect-[16/10] bg-cover bg-center rounded-sm" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDsrxIKcp93_j5hWTn9AcWZMZzFSUU-w8-Qf0Me878BDalBLSU2dl3Z-zlClZDmm7B_Jarx9bMqOJMBk6QQwcL9eD5Rps1DgSTWudri4wHcxUAW7zYTczKBSMwDoWMDkWbhTos8kwqyYB-2gY4DgqB4hucGQ8Tixji2jeaE-HO3_AkL-jwY2jXVj6CyxsKscEDHRna_Vhar_JufNqGLE9HafiTae5XASv1HXk-wJUkEaZsIDay5H975');"></div>
+                <div class="lg:col-span-5 flex flex-col justify-center space-y-4">
+                    <span class="font-label-sm text-xs text-primary uppercase tracking-widest">Aesthetic Profile #01</span>
+                    <h3 class="font-headline-md text-3xl text-primary font-serif">Monochrome Ivory</h3>
+                    <p class="text-on-surface-variant text-sm leading-relaxed">
+                        Pure alabaster blooms, sculptural calla lilies, and cloud-like peony clusters. Modern, high-fashion restraint crafted for contemporary art galleries and minimalist glasshouses.
                     </p>
-                    <p>
-                        <span class="block text-[#fbf9f4] font-medium mb-1 text-sm">Hours</span>
-                        Tuesday – Saturday<br/>
-                        10:00 AM – 6:00 PM<br/>
-                        <span class="text-[11px] italic text-[#d4af37] mt-1 block">By appointment only</span>
-                    </p>
+                    <div class="pt-2">
+                        <span class="block font-label-sm text-[11px] uppercase tracking-wider text-on-surface-variant mb-2">Key Stem Elements:</span>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="px-3 py-1 bg-surface-container text-xs rounded-full border border-primary/10">White Peonies</span>
+                            <span class="px-3 py-1 bg-surface-container text-xs rounded-full border border-primary/10">Structured Calla Lilies</span>
+                            <span class="px-3 py-1 bg-surface-container text-xs rounded-full border border-primary/10">Sweet Peas</span>
+                            <span class="px-3 py-1 bg-surface-container text-xs rounded-full border border-primary/10">White Orchid Trails</span>
+                        </div>
+                    </div>
+                    <div class="pt-4 flex items-center justify-between border-t border-primary/10">
+                        <div>
+                            <span class="block text-[10px] uppercase font-label-sm text-on-surface-variant">Recommended Venues</span>
+                            <span class="text-xs font-medium text-primary">Urban Studios • Minimalist Museums</span>
+                        </div>
+                        <a href="booking.html" class="inline-flex items-center text-xs font-label-sm text-primary uppercase tracking-widest hover:text-inverse-primary">
+                            Inquire Theme <span class="material-symbols-outlined ml-1 text-sm">arrow_forward</span>
+                        </a>
+                    </div>
                 </div>
             </div>
-            
-            <!-- Contact & Social -->
-            <div class="lg:col-span-3 flex flex-col">
-                <h4 class="font-label-sm text-[11px] text-[#fbf9f4] uppercase tracking-[0.25em] mb-6 sm:mb-8">Connect</h4>
-                <div class="font-body-md text-[#b4cdb8] space-y-4 sm:space-y-5 font-light mb-6 sm:mb-8">
-                    <p class="break-all sm:break-normal">
-                        <a href="mailto:hello@aureliafloral.com" class="hover:text-[#d4af37] transition-colors border-b border-[#b4cdb8]/30 pb-1">hello@aureliafloral.com</a>
+
+            <!-- Content Panel 2: Wild Midnight -->
+            <div id="content-midnight" class="tab-content hidden grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                <div class="lg:col-span-7 overflow-hidden aspect-[16/10] bg-cover bg-center rounded-sm" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCXuws5SQZ5hF2kcIJVtX99GB4ifQnwfBryiAn44xQzTaj6nDAKt-Q2yMo6sKsCpmubA4W3yNy-4W4YzdiEehompdXkI0YWgO3FvfXYDIo_8dm_eC1vryi9wD9dDaN138q-j6EIw33wCJIn192Qt1_NQPcY_nh_rJToSJOwlU4QopQKQJNyQ6jlSoS_xc2H_DnhAKpMd-VZGBdggLoBxs4VqMI0sRRpYFzahR8GnI-7Zg317cUeNSJY');"></div>
+                <div class="lg:col-span-5 flex flex-col justify-center space-y-4">
+                    <span class="font-label-sm text-xs text-primary uppercase tracking-widest">Aesthetic Profile #02</span>
+                    <h3 class="font-headline-md text-3xl text-primary font-serif">Wild Midnight</h3>
+                    <p class="text-on-surface-variant text-sm leading-relaxed">
+                        Deep burgundy ranunculus, black-centered anemones, and unexpected metallic accents. Moody, theatrical, and deeply romantic for candlelit evening ceremonies.
                     </p>
-                    <p>
-                        <a href="tel:+12125550198" class="hover:text-[#d4af37] transition-colors">212.555.0198</a>
+                    <div class="pt-2">
+                        <span class="block font-label-sm text-[11px] uppercase tracking-wider text-on-surface-variant mb-2">Key Stem Elements:</span>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="px-3 py-1 bg-surface-container text-xs rounded-full border border-primary/10">Black Baccara Roses</span>
+                            <span class="px-3 py-1 bg-surface-container text-xs rounded-full border border-primary/10">Dark Anemones</span>
+                            <span class="px-3 py-1 bg-surface-container text-xs rounded-full border border-primary/10">Plum Hellebores</span>
+                            <span class="px-3 py-1 bg-surface-container text-xs rounded-full border border-primary/10">Rust Orchids</span>
+                        </div>
+                    </div>
+                    <div class="pt-4 flex items-center justify-between border-t border-primary/10">
+                        <div>
+                            <span class="block text-[10px] uppercase font-label-sm text-on-surface-variant">Recommended Venues</span>
+                            <span class="text-xs font-medium text-primary">Cathedral Spaces • Historic Vaults</span>
+                        </div>
+                        <a href="booking.html" class="inline-flex items-center text-xs font-label-sm text-primary uppercase tracking-widest hover:text-inverse-primary">
+                            Inquire Theme <span class="material-symbols-outlined ml-1 text-sm">arrow_forward</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Content Panel 3: Tuscan -->
+            <div id="content-tuscan" class="tab-content hidden grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                <div class="lg:col-span-7 overflow-hidden aspect-[16/10] bg-cover bg-center rounded-sm" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAFSbKctvgLlhZnfIR45an5euku7sxBzQZTS4EuIgkwWTvkEnorHcxYwIyzKSEBOB88FN69fZB3IypumEjW1L91wa4CCwoVC3Uyf2A1FYUV20gAWSAAVAimfFZobPl4FZXG6XszHit5XPS9Izv-TEVc7H5HPe8fzYqB3wOsvkv4sSHMB83rPXkzTx0wQHt61fRs50vwA0t8akz1JAEGpC6v4exFUIBFtlwr9XJgIJG4LxUwI1kcJi6R');"></div>
+                <div class="lg:col-span-5 flex flex-col justify-center space-y-4">
+                    <span class="font-label-sm text-xs text-primary uppercase tracking-widest">Aesthetic Profile #03</span>
+                    <h3 class="font-headline-md text-3xl text-primary font-serif">Sun-Drenched Tuscan</h3>
+                    <p class="text-on-surface-variant text-sm leading-relaxed">
+                        Warm terracotta hues, golden garden roses, trailing olive branches, and textured citrus accents. Radiates Mediterranean warmth and organic abundance.
+                    </p>
+                    <div class="pt-2">
+                        <span class="block font-label-sm text-[11px] uppercase tracking-wider text-on-surface-variant mb-2">Key Stem Elements:</span>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="px-3 py-1 bg-surface-container text-xs rounded-full border border-primary/10">Café au Lait Dahlias</span>
+                            <span class="px-3 py-1 bg-surface-container text-xs rounded-full border border-primary/10">Honey Garden Roses</span>
+                            <span class="px-3 py-1 bg-surface-container text-xs rounded-full border border-primary/10">Olive Foliage</span>
+                            <span class="px-3 py-1 bg-surface-container text-xs rounded-full border border-primary/10">Eucalyptus Trails</span>
+                        </div>
+                    </div>
+                    <div class="pt-4 flex items-center justify-between border-t border-primary/10">
+                        <div>
+                            <span class="block text-[10px] uppercase font-label-sm text-on-surface-variant">Recommended Venues</span>
+                            <span class="text-xs font-medium text-primary">Outdoor Vineyards • Private Villas</span>
+                        </div>
+                        <a href="booking.html" class="inline-flex items-center text-xs font-label-sm text-primary uppercase tracking-widest hover:text-inverse-primary">
+                            Inquire Theme <span class="material-symbols-outlined ml-1 text-sm">arrow_forward</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Content Panel 4: Verdant -->
+            <div id="content-verdant" class="tab-content hidden grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                <div class="lg:col-span-7 overflow-hidden aspect-[16/10] bg-cover bg-center rounded-sm" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAaVEd9mTGvsM0HdUAtX_4kOzYKvo0MrMINt_MvZyUwFqq7raPbhwvCkuogNCOsa8k3eu_8lcYS7rAMuPSM63MsGd32m8ho2rgvP0mGEp0ghI4riPKuk1BYXxJ3DT8Qe99qnB6xWNvrm88dkwyccJszGJHJ47a1GsFI99TYrOjrQKrxoTrg0hbBLGLv4NEEVjF3tr_84cMbXP0xFtKTXCjtiREuP8SpGPo3wE5NdVOnuZbPDIRZvECo');"></div>
+                <div class="lg:col-span-5 flex flex-col justify-center space-y-4">
+                    <span class="font-label-sm text-xs text-primary uppercase tracking-widest">Aesthetic Profile #04</span>
+                    <h3 class="font-headline-md text-3xl text-primary font-serif">Verdant Sanctuary</h3>
+                    <p class="text-on-surface-variant text-sm leading-relaxed">
+                        Lush emerald canopy installations, wild botanical arches, moss beds, and towering white delphiniums that transport guests to an enchanted natural haven.
+                    </p>
+                    <div class="pt-2">
+                        <span class="block font-label-sm text-[11px] uppercase tracking-wider text-on-surface-variant mb-2">Key Stem Elements:</span>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="px-3 py-1 bg-surface-container text-xs rounded-full border border-primary/10">Tall White Delphinium</span>
+                            <span class="px-3 py-1 bg-surface-container text-xs rounded-full border border-primary/10">Wild Ferns</span>
+                            <span class="px-3 py-1 bg-surface-container text-xs rounded-full border border-primary/10">Cymbidium Orchids</span>
+                            <span class="px-3 py-1 bg-surface-container text-xs rounded-full border border-primary/10">Cascading Moss</span>
+                        </div>
+                    </div>
+                    <div class="pt-4 flex items-center justify-between border-t border-primary/10">
+                        <div>
+                            <span class="block text-[10px] uppercase font-label-sm text-on-surface-variant">Recommended Venues</span>
+                            <span class="text-xs font-medium text-primary">Botanical Orangeries • Garden Marquees</span>
+                        </div>
+                        <a href="booking.html" class="inline-flex items-center text-xs font-label-sm text-primary uppercase tracking-widest hover:text-inverse-primary">
+                            Inquire Theme <span class="material-symbols-outlined ml-1 text-sm">arrow_forward</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 2: Signature Installations & Quick View Modal Grid -->
+    <section class="py-section-padding bg-surface-container-low px-margin-mobile md:px-margin-desktop">
+        <div class="max-w-container-max mx-auto">
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 reveal">
+                <div>
+                    <span class="font-label-sm text-primary uppercase tracking-[0.2em] mb-2 block">Portfolio Exclusives</span>
+                    <h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-primary">Signature Installations</h2>
+                </div>
+                <p class="text-on-surface-variant text-sm max-w-md mt-4 md:mt-0">Click any installation below for instant stem breakdown &amp; spatial specifications.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Card 1 -->
+                <div class="group bg-surface p-4 border border-primary/20 hover:border-primary transition-all duration-300 cursor-pointer reveal" onclick="openModal('archway')">
+                    <div class="overflow-hidden aspect-[4/5] relative mb-4">
+                        <img src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?q=80&w=800&auto=format&fit=crop" alt="The Celestial Archway" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"/>
+                        <span class="absolute top-3 right-3 bg-black/60 backdrop-blur-md text-white px-3 py-1 font-label-sm text-[10px] uppercase tracking-widest">Ceremony Arch</span>
+                    </div>
+                    <h3 class="font-headline-md text-xl text-primary mb-1">The Celestial Archway</h3>
+                    <p class="text-xs text-on-surface-variant mb-3">Freestanding 10ft curved floral arch with ivory garden roses and smilax.</p>
+                    <span class="text-xs font-label-sm text-primary uppercase tracking-widest group-hover:underline inline-flex items-center">
+                        Quick View Details <span class="material-symbols-outlined ml-1 text-sm">visibility</span>
+                    </span>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="group bg-surface p-4 border border-primary/20 hover:border-primary transition-all duration-300 cursor-pointer reveal delay-100" onclick="openModal('canopy')">
+                    <div class="overflow-hidden aspect-[4/5] relative mb-4">
+                        <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuBs_aevYE1AyAcM9vk48ZhUhMLmOoXS2AGmrm2X5Ez4l4krT38mhQpJx-RD15JvxAAT7egnHqddl5hlPSujgkGNBG6Q_Ms-Wr3dzadmx-kacj4E9YAVj4E1PfvD8Qy9sdviFZyhyok0myTH_06PgpyA1Nzq2ajN1rdu0uBSrKhidnhltOWaHdRJKWK8GhPIIjxUQigeyR3EFZRtdbqje6CQ4wlDSPremhADGCXwid4SLkXkXSF2NKbQ" alt="Suspended Ceiling Meadow" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"/>
+                        <span class="absolute top-3 right-3 bg-black/60 backdrop-blur-md text-white px-3 py-1 font-label-sm text-[10px] uppercase tracking-widest">Overhead</span>
+                    </div>
+                    <h3 class="font-headline-md text-xl text-primary mb-1">Suspended Ceiling Canopy</h3>
+                    <p class="text-xs text-on-surface-variant mb-3">Floating floral clouds suspended above reception dining tables.</p>
+                    <span class="text-xs font-label-sm text-primary uppercase tracking-widest group-hover:underline inline-flex items-center">
+                        Quick View Details <span class="material-symbols-outlined ml-1 text-sm">visibility</span>
+                    </span>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="group bg-surface p-4 border border-primary/20 hover:border-primary transition-all duration-300 cursor-pointer reveal delay-200" onclick="openModal('bouquet')">
+                    <div class="overflow-hidden aspect-[4/5] relative mb-4">
+                        <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuDsrxIKcp93_j5hWTn9AcWZMZzFSUU-w8-Qf0Me878BDalBLSU2dl3Z-zlClZDmm7B_Jarx9bMqOJMBk6QQwcL9eD5Rps1DgSTWudri4wHcxUAW7zYTczKBSMwDoWMDkWbhTos8kwqyYB-2gY4DgqB4hucGQ8Tixji2jeaE-HO3_AkL-jwY2jXVj6CyxsKscEDHRna_Vhar_JufNqGLE9HafiTae5XASv1HXk-wJUkEaZsIDay5H975" alt="Couture Bridal Bouquet" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"/>
+                        <span class="absolute top-3 right-3 bg-black/60 backdrop-blur-md text-white px-3 py-1 font-label-sm text-[10px] uppercase tracking-widest">Bridal</span>
+                    </div>
+                    <h3 class="font-headline-md text-xl text-primary mb-1">The Solstice Bridal Bouquet</h3>
+                    <p class="text-xs text-on-surface-variant mb-3">Hand-bound organic bouquet with silk ribbon finish.</p>
+                    <span class="text-xs font-label-sm text-primary uppercase tracking-widest group-hover:underline inline-flex items-center">
+                        Quick View Details <span class="material-symbols-outlined ml-1 text-sm">visibility</span>
+                    </span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Installation Modal -->
+    <div id="installation-modal" class="fixed inset-0 z-[150] bg-black/80 backdrop-blur-md hidden flex items-center justify-center p-4">
+        <div class="bg-surface max-w-2xl w-full p-6 md:p-8 rounded-sm relative border border-primary/30 max-h-[90vh] overflow-y-auto">
+            <button onclick="closeModal()" class="absolute top-4 right-4 text-primary hover:text-secondary p-1">
+                <span class="material-symbols-outlined text-2xl">close</span>
+            </button>
+            <div id="modal-content">
+                <!-- Dynamically filled by JS -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Section 3: Before & After Venue Transformation Showcase -->
+    <section class="py-section-padding px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+        <div class="text-center mb-12 reveal">
+            <span class="font-label-sm text-primary uppercase tracking-[0.2em] mb-2 block">Spatial Metamorphosis</span>
+            <h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-primary mb-4">Venue Transformation</h2>
+            <div class="w-16 h-px bg-primary/30 mx-auto mb-6"></div>
+            <p class="font-body-md text-on-surface-variant max-w-2xl mx-auto">Drag the slider horizontally to view how we turn blank canvas venues into immersive living wonderlands.</p>
+        </div>
+
+        <!-- Before/After Slider Component -->
+        <div class="ba-container aspect-[16/9] w-full max-w-4xl mx-auto border border-primary/30 rounded-sm shadow-2xl relative select-none reveal" id="ba-slider">
+            <!-- Before Image (Base layer) -->
+            <img src="https://images.unsplash.com/photo-1519167758481-83f550bb49b3?q=80&w=1600&auto=format&fit=crop" alt="Blank Venue Space" class="w-full h-full object-cover"/>
+            <span class="absolute top-4 left-4 bg-black/60 text-white px-3 py-1 font-label-sm text-[10px] uppercase tracking-widest z-10">Before • Raw Venue Space</span>
+
+            <!-- After Image (Overlay clipped) -->
+            <div class="ba-after" id="ba-after">
+                <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuBs_aevYE1AyAcM9vk48ZhUhMLmOoXS2AGmrm2X5Ez4l4krT38mhQpJx-RD15JvxAAT7egnHqddl5hlPSujgkGNBG6Q_Ms-Wr3dzadmx-kacj4E9YAVj4E1PfvD8Qy9sdviFZyhyok0myTH_06PgpyA1Nzq2ajN1rdu0uBSrKhidnhltOWaHdRJKWK8GhPIIjxUQigeyR3EFZRtdbqje6CQ4wlDSPremhADGCXwid4SLkXkXSF2NKbQ" alt="Transformed Floral Venue" class="w-full h-full object-cover" style="width: 1000px; max-width: none;"/>
+                <span class="absolute top-4 left-4 bg-[#d4af37] text-[#0b2013] px-3 py-1 font-label-sm text-[10px] uppercase tracking-widest font-bold z-10">After • Floréa Metamorphosis</span>
+            </div>
+
+            <!-- Slider Handle -->
+            <div class="ba-handle" id="ba-handle">
+                <div class="w-8 h-8 rounded-full bg-[#d4af37] text-[#0b2013] absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 flex items-center justify-center shadow-lg border border-white">
+                    <span class="material-symbols-outlined text-sm font-bold">unfold_more</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 4: Interactive Wedding Floral Investment Estimator Widget -->
+    <section class="py-section-padding bg-[#0b2013] text-white px-margin-mobile md:px-margin-desktop relative overflow-hidden" id="floral-estimator">
+        <div class="max-w-container-max mx-auto relative z-10">
+            <div class="text-center mb-12 reveal">
+                <span class="font-label-sm text-[#d4af37] uppercase tracking-[0.2em] mb-2 block">Interactive Planning Tool</span>
+                <h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-white mb-4">Floral Investment Estimator</h2>
+                <div class="w-16 h-px bg-[#d4af37]/40 mx-auto mb-6"></div>
+                <p class="font-body-md text-[#b4cdb8] max-w-2xl mx-auto font-light">Customize your wedding parameters below to generate an instant estimated budget range for bespoke floral architecture.</p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start max-w-5xl mx-auto">
+                <!-- Controls Column -->
+                <div class="lg:col-span-7 space-y-6 glass-dark p-6 sm:p-8 rounded-sm border border-[#d4af37]/30 reveal">
+                    <!-- Guest Count Slider -->
+                    <div>
+                        <div class="flex justify-between items-center mb-2">
+                            <label for="guest-count" class="font-label-sm text-xs text-[#d4af37] uppercase tracking-wider">Guest Count &amp; Table Scale</label>
+                            <span id="guest-val" class="font-display-lg text-lg text-white">100 Guests (10 Tables)</span>
+                        </div>
+                        <input type="range" id="guest-count" min="20" max="300" step="10" value="100" class="w-full accent-[#d4af37] cursor-pointer" oninput="calculateEstimate()"/>
+                    </div>
+
+                    <!-- Ceremony Feature Select -->
+                    <div>
+                        <label for="ceremony-type" class="font-label-sm text-xs text-[#d4af37] uppercase tracking-wider block mb-2">Ceremony Feature Installation</label>
+                        <select id="ceremony-type" class="w-full bg-[#06120b] border border-[#d4af37]/40 text-white py-3 px-4 rounded-sm text-sm focus:outline-none focus:border-[#d4af37]" onchange="calculateEstimate()">
+                            <option value="1500">Freestanding Curved Floral Archway (Lush)</option>
+                            <option value="2500">Ground Meadow Aisle &amp; Altar Canopy</option>
+                            <option value="3800">Grand Architectural Wall &amp; Overhead Floral Monolith</option>
+                            <option value="800">Minimalist Twin Pillar Floral Focal Points</option>
+                        </select>
+                    </div>
+
+                    <!-- Reception Style Select -->
+                    <div>
+                        <label for="reception-type" class="font-label-sm text-xs text-[#d4af37] uppercase tracking-wider block mb-2">Reception Tablescape Arrangement</label>
+                        <select id="reception-type" class="w-full bg-[#06120b] border border-[#d4af37]/40 text-white py-3 px-4 rounded-sm text-sm focus:outline-none focus:border-[#d4af37]" onchange="calculateEstimate()">
+                            <option value="180">Low Compote Floral Centerpieces (Per Table)</option>
+                            <option value="320">Elevated Glass Pedestal Floral Chandeliers (Per Table)</option>
+                            <option value="250">Continuous Garland Tablescape &amp; Candle Meadow (Per Table)</option>
+                        </select>
+                    </div>
+
+                    <!-- Stem Exclusivity -->
+                    <div>
+                        <label for="exclusivity-tier" class="font-label-sm text-xs text-[#d4af37] uppercase tracking-wider block mb-2">Stem Rarity &amp; Imported Exclusivity</label>
+                        <select id="exclusivity-tier" class="w-full bg-[#06120b] border border-[#d4af37]/40 text-white py-3 px-4 rounded-sm text-sm focus:outline-none focus:border-[#d4af37]" onchange="calculateEstimate()">
+                            <option value="1.0">Curated Local &amp; Premium Seasonal Blooms</option>
+                            <option value="1.25">Rare Dutch Garden Peonies &amp; Japanese Ranunculus (+25%)</option>
+                            <option value="1.45">Exclusive International Exotic Flora &amp; Orchids (+45%)</option>
+                        </select>
+                    </div>
+                </div>
+
+                <!-- Display Result Column -->
+                <div class="lg:col-span-5 glass-dark p-6 sm:p-8 rounded-sm border border-[#d4af37]/50 flex flex-col justify-between h-full reveal delay-100">
+                    <div>
+                        <span class="font-label-sm text-xs text-[#d4af37] uppercase tracking-widest block mb-2">Estimated Investment Range</span>
+                        <div id="estimate-price" class="font-display-lg text-4xl sm:text-5xl text-white mb-6 font-serif">
+                            $4,800 – $6,200
+                        </div>
+                        <div class="border-t border-[#d4af37]/20 pt-4 mb-6 space-y-3">
+                            <span class="block font-label-sm text-[10px] text-[#b4cdb8] uppercase tracking-wider">Package Highlights Included:</span>
+                            <ul class="text-xs text-white/90 space-y-2 font-light">
+                                <li class="flex items-center"><span class="material-symbols-outlined text-[#d4af37] text-sm mr-2">check</span> Full Personal Flowers (Bouquets &amp; Boutonnieres)</li>
+                                <li class="flex items-center"><span class="material-symbols-outlined text-[#d4af37] text-sm mr-2">check</span> Selected Ceremony Arch / Wall Architecture</li>
+                                <li class="flex items-center"><span class="material-symbols-outlined text-[#d4af37] text-sm mr-2">check</span> Guest Table Centerpiece Styling</li>
+                                <li class="flex items-center"><span class="material-symbols-outlined text-[#d4af37] text-sm mr-2">check</span> On-site Delivery, White-glove Setup &amp; Midnight Takedown</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <a id="book-estimate-link" href="booking.html?est=5500" class="flex w-full items-center justify-center text-center bg-[#d4af37] text-[#0b2013] px-4 py-4 uppercase font-label-sm text-[10px] sm:text-xs tracking-wider font-semibold hover:bg-white transition-colors duration-300 rounded-sm leading-snug">
+                        Reserve Consultation With This Estimate
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 5: Press Recognition & Client Praise -->
+    <section class="py-section-padding px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+        <div class="text-center mb-12 reveal">
+            <span class="font-label-sm text-primary uppercase tracking-[0.2em] mb-2 block">Editorial Features</span>
+            <h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-primary mb-4">Press &amp; Recognition</h2>
+            <div class="w-16 h-px bg-primary/30 mx-auto mb-6"></div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-center reveal">
+            <div class="p-8 border border-primary/15 bg-surface hover:shadow-ambient transition-shadow">
+                <span class="font-display-lg text-2xl text-primary block mb-3 font-serif">VOGUE Weddings</span>
+                <p class="text-xs text-on-surface-variant italic mb-4">"Floréa has single-handedly elevated spatial floral design into fine art status across Europe and America."</p>
+                <span class="font-label-sm text-[10px] text-primary uppercase tracking-widest">— Autumn Edition</span>
+            </div>
+            <div class="p-8 border border-primary/15 bg-surface hover:shadow-ambient transition-shadow">
+                <span class="font-display-lg text-2xl text-primary block mb-3 font-serif">Architectural Digest</span>
+                <p class="text-xs text-on-surface-variant italic mb-4">"Breathtaking living installations that transform historic stone venues into ethereal botanical wonderlands."</p>
+                <span class="font-label-sm text-[10px] text-primary uppercase tracking-widest">— Style Feature</span>
+            </div>
+            <div class="p-8 border border-primary/15 bg-surface hover:shadow-ambient transition-shadow">
+                <span class="font-display-lg text-2xl text-primary block mb-3 font-serif">Harper's BAZAAR Bride</span>
+                <p class="text-xs text-on-surface-variant italic mb-4">"The gold standard for couples seeking sustainable, foam-free, high-fashion floral design."</p>
+                <span class="font-label-sm text-[10px] text-primary uppercase tracking-widest">— Top 10 Florists</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Consultation Callout Banner -->
+    <section class="relative py-[120px] flex items-center justify-center overflow-hidden bg-surface-container-high">
+        <div class="relative z-10 text-center px-4 max-w-3xl mx-auto reveal bg-surface/90 backdrop-blur-md p-10 md:p-14 border border-primary/30 shadow-2xl">
+            <h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-primary mb-4">Commission Your Narrative</h2>
+            <p class="text-on-surface-variant mb-8 font-body-lg text-base">We take on a limited number of commissions each season to ensure unparalleled craftsmanship and personal dedication.</p>
+            <a class="inline-block bg-primary text-white px-10 py-4 uppercase tracking-wider font-label-sm hover:bg-inverse-primary hover:text-black transition-all duration-300" href="booking.html">Request Studio Consultation</a>
+        </div>
+    </section>
+
+    <!-- Grand Dark Footer -->
+    <footer class="relative w-full overflow-hidden">
+        <div class="absolute inset-0 z-0">
+            <div class="w-full h-full bg-cover bg-center bg-fixed" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAESXC4SMK2VFhKELf6SmkJiZU4ZJ_yjgDjLZlA34N84BxSn99_luzZltUUTWlrxFH8jRJTwdR4A-mabLU017uZUXg4EEhejxfnPeK_XFEfxSokTLiKVZ3pt3hFfiA9-Gi2cM32Zb8FfaVNBo6tsRe2vLPwU4yKAjw0Cp3FHqOYwTQIdz9NTvJMdKOa1kdk7WuDLSyiR8MQ_K1LDLKm9Z-76QiHw5M_Lzt76exSzpwLgeSYdJchZnIL');"></div>
+            <div class="absolute inset-0 bg-gradient-to-t from-[#0b2013] via-[#0b2013]/95 to-[#0b2013]/70 mix-blend-multiply"></div>
+            <div class="absolute inset-0 bg-[#0b2013]/80"></div>
+        </div>
+        
+        <div class="relative z-10 max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop pt-20 pb-12">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10 lg:gap-12 mb-16">
+                <!-- Brand Section -->
+                <div class="lg:col-span-4 flex flex-col items-start">
+                    <a href="index.html" class="font-display-lg text-[42px] sm:text-[48px] text-[#d4af37] mb-4 sm:mb-6 hover:opacity-80 transition-opacity leading-none">Floréa</a>
+                    <p class="font-body-sm text-[#b4cdb8] max-w-xs font-light leading-relaxed text-sm">
+                        A boutique floral design studio specializing in editorial, romantically undone aesthetics for weddings of distinction.
                     </p>
                 </div>
                 
-                <div class="flex gap-4">
-                    <a href="#" class="w-10 h-10 rounded-full border border-[#d4af37]/30 flex items-center justify-center text-[#d4af37] hover:bg-[#d4af37] hover:text-[#0b2013] transition-all duration-300" aria-label="Instagram">
-                        <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-                            <path fill-rule="evenodd" d="M12.315 2c2.43 0 2.784.013 3.808.06 1.064.049 1.791.218 2.427.465a4.902 4.902 0 011.772 1.153 4.902 4.902 0 011.153 1.772c.247.636.416 1.363.465 2.427.048 1.067.06 1.407.06 4.123v.08c0 2.643-.012 2.987-.06 4.043-.049 1.064-.218 1.791-.465 2.427a4.902 4.902 0 01-1.153 1.772 4.902 4.902 0 01-1.772 1.153c-.636.247-1.363.416-2.427.465-1.067.048-1.407.06-4.123.06h-.08c-2.643 0-2.987-.012-4.043-.06-1.064-.049-1.791-.218-2.427-.465a4.902 4.902 0 01-1.772-1.153 4.902 4.902 0 01-1.153-1.772c-.247-.636-.416-1.363-.465-2.427-.047-1.024-.06-1.379-.06-3.808v-.63c0-2.43.013-2.784.06-3.808.049-1.064.218-1.791.465-2.427a4.902 4.902 0 011.153-1.772A4.902 4.902 0 015.45 2.525c.636-.247 1.363-.416 2.427-.465C8.901 2.013 9.256 2 11.685 2h.63zm-.081 1.802h-.468c-2.456 0-2.784.011-3.807.058-.975.045-1.504.207-1.857.344-.467.182-.8.398-1.15.748-.35.35-.566.683-.748 1.15-.137.353-.3.882-.344 1.857-.047 1.023-.058 1.351-.058 3.807v.468c0 2.456.011 2.784.058 3.807.045.975.207 1.504.344 1.857.182.466.399.8.748 1.15.35.35.683.566 1.15.748.353.137.882.3 1.857.344 1.054.048 1.37.058 4.041.058h.08c2.597 0 2.917-.01 3.96-.058.976-.045 1.505-.207 1.858-.344.466-.182.8-.398 1.15-.748.35-.35.566-.683.748-1.15.137-.353.3-.882.344-1.857.048-1.055.058-1.37.058-4.041v-.08c0-2.597-.01-2.917-.058-3.96-.045-.976-.207-1.505-.344-1.858a3.097 3.097 0 00-.748-1.15 3.098 3.098 0 00-1.15-.748c-.353-.137-.882-.3-1.857-.344-1.023-.047-1.351-.058-3.807-.058zM12 6.865a5.135 5.135 0 110 10.27 5.135 5.135 0 010-10.27zm0 1.802a3.333 3.333 0 100 6.666 3.333 3.333 0 000-6.666zm5.338-3.205a1.2 1.2 0 110 2.4 1.2 1.2 0 010-2.4z" clip-rule="evenodd" />
-                        </svg>
-                    </a>
-                    <a href="#" class="w-10 h-10 rounded-full border border-[#d4af37]/30 flex items-center justify-center text-[#d4af37] hover:bg-[#d4af37] hover:text-[#0b2013] transition-all duration-300" aria-label="Pinterest">
-                        <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-                            <path fill-rule="evenodd" d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10c5.51 0 10-4.48 10-10S17.51 2 12 2zm6.605 4.61a8.502 8.502 0 011.93 5.314c-.281-.054-3.101-.629-5.943-.271-.065-.141-.12-.293-.184-.445a25.416 25.416 0 00-.564-1.236c3.145-1.28 4.577-3.124 4.761-3.362zM12 3.475c2.17 0 4.154.813 5.662 2.148-.152.216-1.443 1.941-4.48 3.08-1.399-2.57-2.95-4.675-3.189-5A8.687 8.687 0 0112 3.475zm-3.633.803a53.896 53.896 0 013.167 4.935c-3.992 1.063-7.517 1.04-7.896 1.04a8.581 8.581 0 014.729-5.975zM3.453 12.01v-.26c.37.01 4.512.065 8.775-1.215.166.329.332.682.479 1.05-4.092 1.439-8.563 2.15-8.98 2.22-.057-.597-.09-1.201-.09-1.815a8.59 8.59 0 01.077-1.025zM12 20.518c-2.22 0-4.22-.857-5.733-2.261.428-.088 4.397-.935 8.016-2.613a26.046 26.046 0 01-1.353 3.966c-.302.046-.61.083-.92.115a8.487 8.487 0 01-1.357.108zm2.63-1.745c.08-.226.155-.453.226-.684.81-2.628 1.107-4.887 1.144-5.201 3.232.88 5.485 2.122 5.568 2.17A8.528 8.528 0 0114.63 18.773z" clip-rule="evenodd" />
-                        </svg>
-                    </a>
+                <!-- Quick Links -->
+                <div class="lg:col-span-2 flex flex-col">
+                    <h4 class="font-label-sm text-[11px] text-[#fbf9f4] uppercase tracking-[0.25em] mb-6 sm:mb-8">Navigation</h4>
+                    <div class="flex flex-col space-y-4 sm:space-y-5">
+                        <a href="index.html" class="font-label-sm text-[12px] text-[#b4cdb8] hover:text-[#d4af37] hover:translate-x-2 transition-all duration-300 uppercase tracking-widest w-fit">Home</a>
+                        <a href="home2.html" class="font-label-sm text-[12px] text-[#d4af37] hover:translate-x-2 transition-all duration-300 uppercase tracking-widest w-fit font-bold">Alternative Home</a>
+                        <a href="services.html" class="font-label-sm text-[12px] text-[#b4cdb8] hover:text-[#d4af37] hover:translate-x-2 transition-all duration-300 uppercase tracking-widest w-fit">Services</a>
+                        <a href="gallery.html" class="font-label-sm text-[12px] text-[#b4cdb8] hover:text-[#d4af37] hover:translate-x-2 transition-all duration-300 uppercase tracking-widest w-fit">Gallery</a>
+                        <a href="blog.html" class="font-label-sm text-[12px] text-[#b4cdb8] hover:text-[#d4af37] hover:translate-x-2 transition-all duration-300 uppercase tracking-widest w-fit">Journal</a>
+                    </div>
+                </div>
+                
+                <!-- Studio Details -->
+                <div class="lg:col-span-3 flex flex-col">
+                    <h4 class="font-label-sm text-[11px] text-[#fbf9f4] uppercase tracking-[0.25em] mb-6 sm:mb-8">The Studio</h4>
+                    <div class="font-body-md text-[#b4cdb8] space-y-5 font-light text-sm">
+                        <p>
+                            <span class="block text-[#fbf9f4] font-medium mb-1">Location</span>
+                            128 Floral Avenue, Suite 4<br/>
+                            Botanica District, NY 10012
+                        </p>
+                        <p>
+                            <span class="block text-[#fbf9f4] font-medium mb-1">Hours</span>
+                            Tuesday – Saturday<br/>
+                            10:00 AM – 6:00 PM<br/>
+                            <span class="text-[11px] italic text-[#d4af37] mt-1 block">By appointment only</span>
+                        </p>
+                    </div>
+                </div>
+                
+                <!-- Contact & Social -->
+                <div class="lg:col-span-3 flex flex-col">
+                    <h4 class="font-label-sm text-[11px] text-[#fbf9f4] uppercase tracking-[0.25em] mb-6 sm:mb-8">Connect</h4>
+                    <div class="font-body-md text-[#b4cdb8] space-y-4 sm:space-y-5 font-light mb-6 sm:mb-8 text-sm">
+                        <p class="break-all sm:break-normal">
+                            <a href="mailto:hello@aureliafloral.com" class="hover:text-[#d4af37] transition-colors border-b border-[#b4cdb8]/30 pb-1">hello@aureliafloral.com</a>
+                        </p>
+                        <p>
+                            <a href="tel:+12125550198" class="hover:text-[#d4af37] transition-colors">212.555.0198</a>
+                        </p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="flex flex-col lg:flex-row justify-between items-center border-t border-[#d4af37]/20 pt-8 mt-8 gap-4 text-center lg:text-left">
+                <p class="font-label-sm text-[10px] text-[#b4cdb8]/60 tracking-[0.2em] uppercase">
+                    &copy; 2026 Floréa. All rights reserved.
+                </p>
+                <div class="flex flex-wrap justify-center gap-4 sm:gap-6 text-[10px] text-[#b4cdb8]/60 tracking-[0.2em] uppercase font-label-sm">
+                    <a href="#" class="hover:text-[#d4af37] transition-colors">Privacy Policy</a>
+                    <a href="#" class="hover:text-[#d4af37] transition-colors">Terms of Service</a>
                 </div>
             </div>
         </div>
-        
-        <!-- Bottom Bar -->
-        <div class="flex flex-col lg:flex-row justify-between items-center border-t border-[#d4af37]/20 pt-8 mt-8 gap-4 text-center lg:text-left">
-            <p class="font-label-sm text-[10px] text-[#b4cdb8]/60 tracking-[0.2em] uppercase">
-                &copy; 2026 Floréa. All rights reserved.
-            </p>
-            <div class="flex flex-wrap justify-center gap-4 sm:gap-6 text-[10px] text-[#b4cdb8]/60 tracking-[0.2em] uppercase font-label-sm">
-                <a href="#" class="hover:text-[#d4af37] transition-colors">Privacy Policy</a>
-                <a href="#" class="hover:text-[#d4af37] transition-colors">Terms of Service</a>
-                <span>Designed with Elegance</span>
-            </div>
-        </div>
-    </div>
-</footer>
-<script>
-        // Simple Intersection Observer for scroll animations
-        const observerOptions = {
-            root: null,
-            rootMargin: '0px',
-            threshold: 0.15
-        };
+    </footer>
 
-        const observer = new IntersectionObserver((entries, observer) => {
-            entries.forEach(entry => {
-                if (entry.isIntersecting) {
-                    entry.target.classList.add('visible');
-                    // Optional: stop observing once animated to keep it visible
-                    // observer.unobserve(entry.target);
-                    
-                    // Counter animation logic
-                    if(entry.target.classList.contains('fade-in-up')) {
-                         const counters = entry.target.querySelectorAll('.counter');
-                         counters.forEach(counter => {
-                            const target = +counter.getAttribute('data-target');
-                            const duration = 2000; // ms
-                            const increment = target / (duration / 16); // 60fps
-                            let current = 0;
-                            
-                            const updateCounter = () => {
-                                current += increment;
-                                if(current < target) {
-                                    counter.innerText = Math.ceil(current);
-                                    requestAnimationFrame(updateCounter);
-                                } else {
-                                    counter.innerText = target;
-                                }
-                            };
-                            
-                            // only run once
-                            if(counter.innerText === "0") {
-                                updateCounter();
-                            }
-                         });
+    <!-- Interactive Page Scripts -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // Intersection Observer for scroll animations
+            const reveals = document.querySelectorAll('.reveal');
+            const revealObserver = new IntersectionObserver((entries, observer) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('active');
+                        observer.unobserve(entry.target);
                     }
-                }
-            });
-        }, observerOptions);
+                });
+            }, { threshold: 0.15, rootMargin: "0px 0px -50px 0px" });
+            reveals.forEach(r => revealObserver.observe(r));
 
-        const animElements = document.querySelectorAll('.fade-in-up, .slide-in-left, .slide-in-right, .reveal-container');
-        animElements.forEach((el) => {
-            observer.observe(el);
+            // Initial calculation for Estimator
+            calculateEstimate();
+
+            // Initialize Before/After Slider
+            initBASlider();
         });
 
-        // Trigger immediate visibility for elements already in viewport
-        const checkViewportVisibility = () => {
-            animElements.forEach((el) => {
-                const rect = el.getBoundingClientRect();
-                if (rect.top < window.innerHeight) {
-                    el.classList.add('visible');
-                }
+        // Aesthetic Curator Tab Switcher Logic
+        function switchTab(tabKey) {
+            document.querySelectorAll('.tab-btn').forEach(btn => {
+                btn.classList.remove('active', 'bg-primary', 'text-white');
+                btn.classList.add('text-on-surface-variant', 'border-primary/30');
             });
-        };
-        checkViewportVisibility();
-        window.addEventListener('load', checkViewportVisibility);
-        setTimeout(checkViewportVisibility, 150);
-
-        // Header scroll effect
-        const header = document.getElementById('main-header');
-        window.addEventListener('scroll', () => {
-            if (window.scrollY > 50) {
-                header.classList.add('shadow-md');
-                header.classList.replace('bg-white/70', 'bg-white/90');
-            } else {
-                header.classList.remove('shadow-md');
-                header.classList.replace('bg-white/90', 'bg-white/70');
+            const activeBtn = document.getElementById(`tab-${tabKey}`);
+            if (activeBtn) {
+                activeBtn.classList.add('active', 'bg-primary', 'text-white');
+                activeBtn.classList.remove('text-on-surface-variant', 'border-primary/30');
             }
-        });
+
+            document.querySelectorAll('.tab-content').forEach(content => {
+                content.classList.add('hidden');
+            });
+            const activeContent = document.getElementById(`content-${tabKey}`);
+            if (activeContent) {
+                activeContent.classList.remove('hidden');
+            }
+        }
+
+        // Quick View Modal Data & Logic
+        const modalData = {
+            archway: {
+                title: "The Celestial Archway",
+                category: "Ceremony Installation",
+                img: "https://images.unsplash.com/photo-1519225421980-715cb0215aed?q=80&w=800&auto=format&fit=crop",
+                stems: ["French Gardenia", "Ivory Garden Roses", "Trailing Smilax", "Bleached Ruscus"],
+                timeline: "3.5 Hours On-site Construction",
+                dimensions: "10ft Height x 8ft Width x 3ft Depth",
+                desc: "A freestanding sculptural floral arch built using sustainable, foam-free mechanics. Offers a lush 360-degree framing effect for wedding ceremony vows."
+            },
+            canopy: {
+                title: "Suspended Ceiling Canopy",
+                category: "Overhead Architecture",
+                img: "https://lh3.googleusercontent.com/aida-public/AB6AXuBs_aevYE1AyAcM9vk48ZhUhMLmOoXS2AGmrm2X5Ez4l4krT38mhQpJx-RD15JvxAAT7egnHqddl5hlPSujgkGNBG6Q_Ms-Wr3dzadmx-kacj4E9YAVj4E1PfvD8Qy9sdviFZyhyok0myTH_06PgpyA1Nzq2ajN1rdu0uBSrKhidnhltOWaHdRJKWK8GhPIIjxUQigeyR3EFZRtdbqje6CQ4wlDSPremhADGCXwid4SLkXkXSF2NKbQ",
+                stems: ["White Delphinium", "Cascading Ivy", "Cymbidium Orchids", "Wisteria Stems"],
+                timeline: "5 Hours Aerial Rigging & Floral Placement",
+                dimensions: "Custom Span up to 30ft Ceiling Rig",
+                desc: "Dramatic hanging floral meadows floating over head table and guest dining areas, illuminated by hidden warm ambient accent lighting."
+            },
+            bouquet: {
+                title: "The Solstice Bridal Bouquet",
+                category: "Bridal Personal Flowers",
+                img: "https://lh3.googleusercontent.com/aida-public/AB6AXuDsrxIKcp93_j5hWTn9AcWZMZzFSUU-w8-Qf0Me878BDalBLSU2dl3Z-zlClZDmm7B_Jarx9bMqOJMBk6QQwcL9eD5Rps1DgSTWudri4wHcxUAW7zYTczKBSMwDoWMDkWbhTos8kwqyYB-2gY4DgqB4hucGQ8Tixji2jeaE-HO3_AkL-jwY2jXVj6CyxsKscEDHRna_Vhar_JufNqGLE9HafiTae5XASv1HXk-wJUkEaZsIDay5H975",
+                stems: ["White Peonies", "Calla Lilies", "Sweet Peas", "Silk Ribbon"],
+                timeline: "Hand-crafted Morning of Event",
+                dimensions: "16in Diameter Loose Organic Silhouette",
+                desc: "An organic, asymmetrical bridal bouquet bound with raw-edge hand-dyed silk ribbon. Designed to complement high-fashion bridal silhouettes."
+            }
+        };
+
+        function openModal(key) {
+            const data = modalData[key];
+            if (!data) return;
+            const contentContainer = document.getElementById('modal-content');
+            contentContainer.innerHTML = `
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6 items-center">
+                    <img src="${data.img}" alt="${data.title}" class="w-full aspect-[4/5] object-cover rounded-sm border border-primary/20"/>
+                    <div>
+                        <span class="text-[10px] font-label-sm text-primary uppercase tracking-widest block mb-1">${data.category}</span>
+                        <h3 class="font-headline-md text-2xl text-primary mb-3">${data.title}</h3>
+                        <p class="text-xs text-on-surface-variant mb-4 leading-relaxed">${data.desc}</p>
+                        
+                        <div class="space-y-2 mb-6">
+                            <span class="block text-[11px] font-label-sm uppercase tracking-wider text-primary">Stem Composition:</span>
+                            <div class="flex flex-wrap gap-1.5">
+                                ${data.stems.map(s => `<span class="px-2.5 py-0.5 bg-surface-container text-[11px] rounded-full border border-primary/10">${s}</span>`).join('')}
+                            </div>
+                        </div>
+
+                        <div class="border-t border-primary/10 pt-3 text-xs text-on-surface-variant space-y-1">
+                            <p><strong>Required Setup Time:</strong> ${data.timeline}</p>
+                            <p><strong>Installation Scale:</strong> ${data.dimensions}</p>
+                        </div>
+                    </div>
+                </div>
+            `;
+            document.getElementById('installation-modal').classList.remove('hidden');
+        }
+
+        function closeModal() {
+            document.getElementById('installation-modal').classList.add('hidden');
+        }
+
+        // Before & After Interactive Slider Drag Logic
+        function initBASlider() {
+            const container = document.getElementById('ba-slider');
+            const after = document.getElementById('ba-after');
+            const handle = document.getElementById('ba-handle');
+            if (!container || !after || !handle) return;
+
+            let isDragging = false;
+            const move = (x) => {
+                const rect = container.getBoundingClientRect();
+                let posX = x - rect.left;
+                if (posX < 0) posX = 0;
+                if (posX > rect.width) posX = rect.width;
+                const percentage = (posX / rect.width) * 100;
+                after.style.width = percentage + '%';
+                handle.style.left = percentage + '%';
+            };
+
+            container.addEventListener('mousedown', (e) => { isDragging = true; move(e.clientX); });
+            window.addEventListener('mouseup', () => { isDragging = false; });
+            window.addEventListener('mousemove', (e) => { if (isDragging) move(e.clientX); });
+
+            container.addEventListener('touchstart', (e) => { isDragging = true; move(e.touches[0].clientX); });
+            window.addEventListener('touchend', () => { isDragging = false; });
+            window.addEventListener('touchmove', (e) => { if (isDragging) move(e.touches[0].clientX); });
+        }
+
+        // Investment Estimator Calculation Logic
+        function calculateEstimate() {
+            const guests = parseInt(document.getElementById('guest-count').value, 10);
+            const tables = Math.ceil(guests / 10);
+            document.getElementById('guest-val').innerText = `${guests} Guests (${tables} Tables)`;
+
+            const ceremonyCost = parseFloat(document.getElementById('ceremony-type').value);
+            const receptionCostPerTable = parseFloat(document.getElementById('reception-type').value);
+            const tierMultiplier = parseFloat(document.getElementById('exclusivity-tier').value);
+
+            const personalFlowersBase = 1200; // Bouquets, boutonnieres, attendant flowers
+            const receptionTotal = tables * receptionCostPerTable;
+            const subtotal = (personalFlowersBase + ceremonyCost + receptionTotal) * tierMultiplier;
+
+            const lowEst = Math.round(subtotal * 0.9 / 100) * 100;
+            const highEst = Math.round(subtotal * 1.15 / 100) * 100;
+
+            document.getElementById('estimate-price').innerText = `$${lowEst.toLocaleString()} – $${highEst.toLocaleString()}`;
+            document.getElementById('book-estimate-link').href = `booking.html?guests=${guests}&estLow=${lowEst}&estHigh=${highEst}`;
+        }
     </script>
-<script src="theme-toggles.js"></script>
-</body></html>
+    <script src="theme-toggles.js"></script>
+</body>
+</html>
