@@ -203,84 +203,236 @@
 
 <!-- Dark Mode CSS Overrides -->
 <style id="dark-theme-overrides">
-  html.dark body, html.dark .bg-background {
-    background-color: #1b1c19 !important;
+  /* Base Dark Theme background & default text color */
+  html.dark,
+  html.dark body,
+  html.dark main,
+  html.dark .bg-background {
+    background-color: #121815 !important;
     color: #fbf9f4 !important;
   }
-  html.dark .text-on-surface, html.dark .text-on-background {
+
+  /* Headings & Major Titles in Dark Mode */
+  html.dark h1,
+  html.dark h2,
+  html.dark h3,
+  html.dark h4,
+  html.dark h5,
+  html.dark h6,
+  html.dark .text-on-surface,
+  html.dark .text-on-background,
+  html.dark .text-secondary,
+  html.dark [class~="text-[#0b2013]"],
+  html.dark [class~="text-[#1b1c19]"] {
     color: #fbf9f4 !important;
   }
-  html.dark .bg-surface-container, html.dark .bg-surface-container-low, html.dark .bg-surface-container-lowest, html.dark .bg-surface, html.dark .bg-white, html.dark .bg-surface-container-high, html.dark .bg-surface-container-highest, html.dark .bg-surface-dim, html.dark .bg-surface-bright {
-    background-color: #1a231e !important;
+
+  /* Gold Accents & Primary Brand Colors in Dark Mode */
+  html.dark .text-primary,
+  html.dark .text-primary-fixed,
+  html.dark [class~="text-[#735c00]"] {
+    color: #e9c349 !important;
+  }
+
+  /* Elevated Surface & Card Backgrounds */
+  html.dark .bg-surface-container,
+  html.dark .bg-surface-container-low,
+  html.dark .bg-surface-container-lowest,
+  html.dark .bg-surface,
+  html.dark .bg-white,
+  html.dark .bg-surface-container-high,
+  html.dark .bg-surface-container-highest,
+  html.dark .bg-surface-dim,
+  html.dark .bg-surface-bright {
+    background-color: #1c2620 !important;
     color: #fbf9f4 !important;
   }
-  html.dark .bg-white\/70, html.dark .bg-surface-container-lowest\/90 {
-    background-color: rgba(26, 35, 30, 0.9) !important;
+
+  html.dark [class*="bg-white/70"],
+  html.dark [class*="bg-surface-container-lowest/90"],
+  html.dark [class*="bg-surface/90"],
+  html.dark [class*="bg-surface/50"],
+  html.dark [class*="bg-surface-container-low/90"] {
+    background-color: rgba(28, 38, 32, 0.93) !important;
   }
-  html.dark .text-secondary {
-    color: #d0e9d4 !important;
-  }
-    html.dark .text-on-tertiary-fixed-variant,
+
+  /* Body Paragraphs, Subtitles, Descriptions & Form Labels - CRISP LIGHT SLATE/CREAM */
+  html.dark p,
+  html.dark li,
+  html.dark label,
+  html.dark dt,
+  html.dark dd,
+  html.dark figcaption,
+  html.dark td,
+  html.dark th,
+  html.dark .text-on-tertiary-fixed-variant,
   html.dark .text-on-secondary-container,
   html.dark .text-on-surface-variant,
   html.dark .text-tertiary,
   html.dark .text-outline,
-  html.dark p:not(.text-white):not(.text-[#0b2013]) {
-    color: #b4cdb8 !important;
+  html.dark [class~="text-[#4d4635]"],
+  html.dark [class~="text-[#35493d]"],
+  html.dark [class~="text-[#374b3f]"],
+  html.dark [class~="text-[#516857]"],
+  html.dark [class*="text-on-surface-variant"],
+  html.dark [class*="text-secondary"] {
+    color: #e2e8f0 !important;
   }
-  html.dark .border-primary\/30, html.dark .border-primary-container\/30 {
-    border-color: rgba(212, 175, 55, 0.2) !important;
+
+  /* Exceptions for white text & gold text inside paragraphs/lists */
+  html.dark p[class*="text-white"],
+  html.dark li[class*="text-white"],
+  html.dark p[class*="text-amber-200"],
+  html.dark p[class~="text-[#d4af37]"],
+  html.dark p[class~="text-[#e9c349]"],
+  html.dark [class*="text-white/90"],
+  html.dark [class*="text-white/95"],
+  html.dark [class*="text-white/80"] {
+    color: #fbf9f4 !important;
   }
-  html.dark .text-primary {
+
+  html.dark p[class*="text-primary"],
+  html.dark li[class*="text-primary"] {
     color: #e9c349 !important;
   }
-  html.dark .border-primary {
+
+  /* Small Text, Metadata, Captions, Dates, Sub-items */
+  html.dark small,
+  html.dark span,
+  html.dark [class*="text-slate-600"],
+  html.dark [class*="text-slate-700"],
+  html.dark [class*="text-gray-600"],
+  html.dark [class*="text-gray-700"],
+  html.dark [class*="text-stone-600"],
+  html.dark [class*="text-neutral-600"],
+  html.dark [class*="text-outline-variant"] {
+    color: #cbd5e1 !important;
+  }
+
+  /* Material Symbols Icons & Special Spans */
+  html.dark .material-symbols-outlined {
+    color: inherit !important;
+  }
+
+  html.dark span[class*="text-primary"],
+  html.dark span[class~="text-[#d4af37]"],
+  html.dark span[class~="text-[#e9c349]"] {
+    color: #e9c349 !important;
+  }
+
+  html.dark span[class*="text-white"] {
+    color: #ffffff !important;
+  }
+
+  html.dark span[class*="bg-primary"],
+  html.dark span[class~="bg-[#d4af37]"] {
+    color: #0b2013 !important;
+  }
+
+  /* Border Overrides in Dark Mode */
+  html.dark [class*="border-primary"],
+  html.dark [class*="border-primary-container"],
+  html.dark [class*="border-secondary"],
+  html.dark [class*="border-brand"],
+  html.dark .border-luxury {
+    border-color: rgba(233, 195, 73, 0.4) !important;
+  }
+
+  /* Links & Navigation in Dark Mode */
+  html.dark a {
+    color: #e2e8f0;
+  }
+
+  html.dark a[class*="text-primary"]:not(.bg-primary):not([class~="bg-[#d4af37]"]),
+  html.dark a[class~="text-[#d4af37]"]:not([class~="bg-[#d4af37]"]),
+  html.dark a[class~="text-[#e9c349]"]:not([class~="bg-[#d4af37]"]),
+  html.dark a[class*="text-primary-fixed"]:not(.bg-primary) {
+    color: #e9c349 !important;
+  }
+
+  html.dark a[class*="text-white"] {
+    color: #ffffff !important;
+  }
+
+  html.dark a:not([class~="bg-[#d4af37]"]):not(.bg-primary):hover {
+    color: #f3e5ab !important;
+  }
+
+  /* Solid Primary & Accent Buttons in Dark Mode */
+  html.dark button[class~="bg-[#d4af37]"],
+  html.dark a[class~="bg-[#d4af37]"],
+  html.dark button[class~="bg-[#735c00]"],
+  html.dark a[class~="bg-[#735c00]"],
+  html.dark .bg-primary,
+  html.dark .bg-primary-container,
+  html.dark .bg-secondary {
+    background-color: #e9c349 !important;
+    color: #0b2013 !important;
     border-color: #e9c349 !important;
+    font-weight: 600 !important;
   }
-  html.dark .border-primary\/20 {
-    border-color: rgba(233, 195, 73, 0.2) !important;
+
+  /* Ensure text inside solid buttons is crisp dark green/black */
+  html.dark button[class~="bg-[#d4af37]"] *,
+  html.dark a[class~="bg-[#d4af37]"] *,
+  html.dark button[class~="bg-[#735c00]"] *,
+  html.dark a[class~="bg-[#735c00]"] *,
+  html.dark .bg-primary *,
+  html.dark .bg-primary-container * {
+    color: #0b2013 !important;
   }
-  html.dark .border-primary\/10 {
-    border-color: rgba(233, 195, 73, 0.1) !important;
-  }
-  html.dark .text-primary\/60 {
-    color: rgba(233, 195, 73, 0.6) !important;
-  }
-  html.dark .text-primary\/80 {
-    color: rgba(233, 195, 73, 0.8) !important;
-  }
-  html.dark .bg-primary {
+
+  /* Outline / Secondary Button Hover States */
+  html.dark a[class*="hover:bg-[#d4af37]"]:hover,
+  html.dark button[class*="hover:bg-[#d4af37]"]:hover,
+  html.dark a[class*="hover:bg-primary"]:hover,
+  html.dark button[class*="hover:bg-primary"]:hover {
     background-color: #e9c349 !important;
-    color: #1b1c19 !important;
+    color: #0b2013 !important;
   }
-  html.dark .bg-primary-container {
-    background-color: #4d3d00 !important;
-    color: #ffe088 !important;
-  }
-  html.dark .text-on-primary-container {
-    color: #ffe088 !important;
-  }
-  html.dark .hover\:text-primary:hover {
-    color: #e9c349 !important;
-  }
-  html.dark .hover\:bg-primary:hover {
-    background-color: #e9c349 !important;
-    color: #1b1c19 !important;
-  }
-  html.dark select {
-    background-color: #1a231e !important;
+
+  /* Form Controls (Inputs, Selects, Textareas) */
+  html.dark select,
+  html.dark input,
+  html.dark textarea {
+    background-color: #1c2620 !important;
     color: #fbf9f4 !important;
+    border-color: rgba(233, 195, 73, 0.3) !important;
     color-scheme: dark;
   }
+
   html.dark select option {
-    background-color: #1a231e !important;
+    background-color: #1c2620 !important;
     color: #fbf9f4 !important;
   }
-  html.dark input, html.dark textarea {
-    color-scheme: dark;
+
+  html.dark input::placeholder,
+  html.dark textarea::placeholder {
+    color: #9ca3af !important;
   }
-  html.dark .organic-shadow {
-    box-shadow: 0 10px 40px -10px rgba(0,0,0,0.5);
+
+  /* Glass Panels in Dark Mode */
+  html.dark .glass-panel,
+  html.dark .glass-light,
+  html.dark .glass-dark {
+    background: rgba(28, 38, 32, 0.95) !important;
+    border-color: rgba(233, 195, 73, 0.3) !important;
+  }
+
+  html.dark .glass-panel p,
+  html.dark .glass-panel label,
+  html.dark .glass-light p,
+  html.dark .glass-light label,
+  html.dark .glass-dark p,
+  html.dark .glass-dark label {
+    color: #e2e8f0 !important;
+  }
+
+  /* Shadow & Glow Utilities */
+  html.dark .organic-shadow,
+  html.dark .shadow-ambient,
+  html.dark .soft-shadow {
+    box-shadow: 0 10px 40px -10px rgba(0, 0, 0, 0.6) !important;
   }
 </style>
 
