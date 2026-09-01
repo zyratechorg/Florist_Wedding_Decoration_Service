@@ -224,7 +224,12 @@
   html.dark .text-secondary {
     color: #d0e9d4 !important;
   }
-  html.dark .text-on-surface-variant {
+    html.dark .text-on-tertiary-fixed-variant,
+  html.dark .text-on-secondary-container,
+  html.dark .text-on-surface-variant,
+  html.dark .text-tertiary,
+  html.dark .text-outline,
+  html.dark p:not(.text-white):not(.text-[#0b2013]) {
     color: #b4cdb8 !important;
   }
   html.dark .border-primary\/30, html.dark .border-primary-container\/30 {
@@ -287,19 +292,56 @@
 </head>
 <body class="bg-background text-on-background font-body-md antialiased overflow-x-hidden selection:bg-primary-container selection:text-on-primary-container">
 <!-- TopNavBar -->
-<nav class="bg-white/70 backdrop-blur-md dark:bg-black/70 font-label-sm text-label-sm border-b border-primary/30 shadow-sm top-0 sticky z-50 transition-all duration-300" id="main-nav">
+<nav class="bg-white/70 backdrop-blur-md dark:bg-black/70 font-body-md border-b border-primary/30 shadow-sm top-0 sticky z-50 transition-all duration-300" id="main-nav">
 <div class="flex justify-between items-center w-full px-margin-mobile md:px-margin-desktop py-4 max-w-container-max mx-auto">
 <!-- Brand -->
-<a class="font-display-lg text-headline-md md:text-headline-md text-primary dark:text-primary-fixed tracking-widest uppercase no-underline hover:opacity-80 transition-opacity duration-300" href="index.html">
-                Floréa
-            </a>
+<a class="inline-flex items-center gap-3 font-display-lg text-headline-md md:text-headline-md text-primary dark:text-primary-fixed tracking-widest uppercase no-underline hover:opacity-85 transition-opacity duration-300 group" href="index.html">
+    <svg class="w-8 h-8 md:w-9 md:h-9 shrink-0 transition-transform duration-500 group-hover:rotate-45" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+            <linearGradient id="floreaGoldNav" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#F3E5AB" />
+                <stop offset="30%" stop-color="#D4AF37" />
+                <stop offset="70%" stop-color="#AA7C11" />
+                <stop offset="100%" stop-color="#735C00" />
+            </linearGradient>
+            <linearGradient id="floreaGoldLightNav" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#FFF3C4" />
+                <stop offset="50%" stop-color="#E9C349" />
+                <stop offset="100%" stop-color="#D4AF37" />
+            </linearGradient>
+        </defs>
+        <circle cx="50" cy="50" r="46" stroke="url(#floreaGoldNav)" stroke-width="1.5" stroke-dasharray="4 2" opacity="0.6"/>
+        <circle cx="50" cy="50" r="42" stroke="url(#floreaGoldNav)" stroke-width="1"/>
+        <g transform="translate(50, 50)">
+            <path d="M 0 0 C -12 -18 -16 -34 0 -40 C 16 -34 12 -18 0 0 Z" fill="url(#floreaGoldNav)" opacity="0.9"/>
+            <path d="M 0 0 C -12 -18 -16 -34 0 -40 C 16 -34 12 -18 0 0 Z" fill="url(#floreaGoldNav)" opacity="0.9" transform="rotate(45)"/>
+            <path d="M 0 0 C -12 -18 -16 -34 0 -40 C 16 -34 12 -18 0 0 Z" fill="url(#floreaGoldNav)" opacity="0.9" transform="rotate(90)"/>
+            <path d="M 0 0 C -12 -18 -16 -34 0 -40 C 16 -34 12 -18 0 0 Z" fill="url(#floreaGoldNav)" opacity="0.9" transform="rotate(135)"/>
+            <path d="M 0 0 C -12 -18 -16 -34 0 -40 C 16 -34 12 -18 0 0 Z" fill="url(#floreaGoldNav)" opacity="0.9" transform="rotate(180)"/>
+            <path d="M 0 0 C -12 -18 -16 -34 0 -40 C 16 -34 12 -18 0 0 Z" fill="url(#floreaGoldNav)" opacity="0.9" transform="rotate(225)"/>
+            <path d="M 0 0 C -12 -18 -16 -34 0 -40 C 16 -34 12 -18 0 0 Z" fill="url(#floreaGoldNav)" opacity="0.9" transform="rotate(270)"/>
+            <path d="M 0 0 C -12 -18 -16 -34 0 -40 C 16 -34 12 -18 0 0 Z" fill="url(#floreaGoldNav)" opacity="0.9" transform="rotate(315)"/>
+            <path d="M 0 0 C -8 -12 -10 -24 0 -28 C 10 -24 8 -12 0 0 Z" fill="url(#floreaGoldLightNav)" opacity="0.95" transform="rotate(22.5)"/>
+            <path d="M 0 0 C -8 -12 -10 -24 0 -28 C 10 -24 8 -12 0 0 Z" fill="url(#floreaGoldLightNav)" opacity="0.95" transform="rotate(67.5)"/>
+            <path d="M 0 0 C -8 -12 -10 -24 0 -28 C 10 -24 8 -12 0 0 Z" fill="url(#floreaGoldLightNav)" opacity="0.95" transform="rotate(112.5)"/>
+            <path d="M 0 0 C -8 -12 -10 -24 0 -28 C 10 -24 8 -12 0 0 Z" fill="url(#floreaGoldLightNav)" opacity="0.95" transform="rotate(157.5)"/>
+            <path d="M 0 0 C -8 -12 -10 -24 0 -28 C 10 -24 8 -12 0 0 Z" fill="url(#floreaGoldLightNav)" opacity="0.95" transform="rotate(202.5)"/>
+            <path d="M 0 0 C -8 -12 -10 -24 0 -28 C 10 -24 8 -12 0 0 Z" fill="url(#floreaGoldLightNav)" opacity="0.95" transform="rotate(247.5)"/>
+            <path d="M 0 0 C -8 -12 -10 -24 0 -28 C 10 -24 8 -12 0 0 Z" fill="url(#floreaGoldLightNav)" opacity="0.95" transform="rotate(292.5)"/>
+            <path d="M 0 0 C -8 -12 -10 -24 0 -28 C 10 -24 8 -12 0 0 Z" fill="url(#floreaGoldLightNav)" opacity="0.95" transform="rotate(337.5)"/>
+            <circle cx="0" cy="0" r="7" fill="#0B2013" stroke="url(#floreaGoldNav)" stroke-width="1.5"/>
+            <circle cx="0" cy="0" r="3.5" fill="url(#floreaGoldNav)"/>
+        </g>
+    </svg>
+    <span>Floréa</span>
+</a>
 <!-- Nav Links (Desktop) -->
 <div class="hidden xl:flex gap-8 items-center">
-    <a class="text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-colors hover:opacity-80 duration-300" href="index.html">Home</a>
-    <a class="text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-colors hover:opacity-80 duration-300" href="home2.html">Alternative Home</a>
-    <a class="text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-colors hover:opacity-80 duration-300" href="services.html">Services</a>
-    <a class="text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-colors hover:opacity-80 duration-300" href="gallery.html">Gallery</a>
-    <a class="text-primary dark:text-primary-fixed border-b border-primary dark:border-primary-fixed pb-1 font-bold hover:opacity-80 transition-all duration-300 scale-95" href="blog.html">Blog</a>
+    <a class="text-[15px] xl:text-[16px] font-medium text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed tracking-wide transition-colors hover:opacity-80 duration-300" href="index.html">Home</a>
+    <a class="text-[15px] xl:text-[16px] font-medium text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed tracking-wide transition-colors hover:opacity-80 duration-300" href="home2.html">Alternative Home</a>
+    <a class="text-[15px] xl:text-[16px] font-medium text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed tracking-wide transition-colors hover:opacity-80 duration-300" href="services.html">Services</a>
+    <a class="text-[15px] xl:text-[16px] font-medium text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed tracking-wide transition-colors hover:opacity-80 duration-300" href="gallery.html">Gallery</a>
+    <a class="text-[15px] xl:text-[16px] font-bold text-primary dark:text-primary-fixed border-b-2 border-primary dark:border-primary-fixed pb-1 tracking-wide hover:opacity-80 transition-all duration-300" href="blog.html">Blog</a>
 </div>
 <!-- Trailing Actions & Toggles -->
 <div class="hidden xl:flex items-center gap-4">
@@ -324,20 +366,20 @@
 </div>
 </nav>
 <!-- Hero: Floral Journal -->
-<section class="relative min-h-[819px] flex items-center justify-center pt-24 px-margin-mobile md:px-margin-desktop overflow-hidden bg-black">
+<section class="relative min-h-[80vh] md:min-h-[85vh] flex items-center justify-center py-24 md:py-32 px-margin-mobile md:px-margin-desktop overflow-hidden bg-black">
 <div class="absolute inset-0 z-0">
 <div class="w-full h-full bg-cover bg-center opacity-70" data-alt="A 4K high-end editorial photograph of a romantic botanical floral arrangement." style="background-image: url('https://images.unsplash.com/photo-1465495976277-4387d4b0b4c6?q=80&w=2560&auto=format&fit=crop')"></div>
 <!-- High contrast dark gradient overlay -->
 <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/60 to-black/65"></div>
 </div>
-<div class="relative z-10 max-w-4xl mx-auto text-center reveal-up">
-<span class="inline-block font-label-sm text-xs md:text-sm text-amber-200 uppercase tracking-[0.3em] px-4 py-1.5 rounded-full border border-amber-200/30 bg-black/40 backdrop-blur-md mb-6">Editorial Insights</span>
+<div class="relative z-10 max-w-4xl mx-auto text-center px-4 reveal-up">
+<span class="inline-block font-label-sm text-xs sm:text-sm text-[#d4af37] uppercase tracking-[0.25em] px-4 py-1.5 rounded-full border border-[#d4af37]/30 bg-black/50 backdrop-blur-md mb-6 font-semibold">Editorial Journal</span>
 <h1 class="font-display-lg text-4xl sm:text-6xl md:text-7xl lg:text-8xl text-white font-serif mb-6 drop-shadow-2xl leading-tight">Floral Journal</h1>
-<p class="font-body-lg text-lg md:text-2xl text-white/95 max-w-2xl mx-auto mb-10 drop-shadow-lg font-medium leading-relaxed">
-                    A curated collection of thoughts, trends, and inspirations for the modern romantic. Discover the artistry behind bespoke floral design.
-                </p>
-<a href="#featured" class="inline-block border-b-2 border-amber-300 pb-1 cursor-pointer hover:text-amber-200 transition-colors">
-<span class="font-label-sm text-sm uppercase tracking-widest text-white font-semibold drop-shadow">Read Featured Story &rarr;</span>
+<p class="font-body-lg text-lg sm:text-xl md:text-2xl text-white/95 max-w-2xl mx-auto mb-8 drop-shadow-lg font-light leading-relaxed">
+    A curated collection of thoughts, trends, and inspirations for the modern romantic. Discover the artistry behind bespoke floral design.
+</p>
+<a href="#featured" class="inline-flex items-center gap-2 border-b border-[#d4af37] pb-1 cursor-pointer hover:text-[#d4af37] transition-colors">
+<span class="font-label-sm text-xs sm:text-sm uppercase tracking-widest text-white font-semibold drop-shadow">Read Featured Story &rarr;</span>
 </a>
 </div>
 </section>
@@ -346,7 +388,7 @@
 <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter items-center">
 <div class="md:col-span-7 reveal-up relative">
 <div class="aspect-[4/3] w-full bg-surface-container overflow-hidden">
-<img alt="Featured Story Image" class="w-full h-full object-cover hover:scale-105 transition-transform duration-700" data-alt="A close-up, highly detailed editorial shot of a bride holding a delicate, asymmetric bouquet of white anemones, trailing jasmine, and dusty miller leaves. The bride wears a sleek, modern minimalist gown. The lighting is soft and diffused, emphasizing the texture of the petals and the fabric. The overall mood is sophisticated, intimate, and organic, utilizing a muted palette of soft whites, gentle greens, and subtle grey tones." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC3O63BYd1yxIv2SiZovNEwOCrXGSRlWwVuCDgZvvT9zthcbwCqSDsEnXdnFyevXJ_W4Vm4isPA-tllU1fb4X5BqGlWlUDud24-fpHZhpVCsRBON-5T0DPKcxMguMZ9nkO-ZGhKe6xyxnfYThg1BkR3WmNJdf4lm-PporBiwaWlfqH1DNNN-JVGCEsVZxpNNXd-ilwmiC8YV9RrLLN1uJWQ-m4kMyfGyLSFATh5dYSSbwZnD1vy7QRi"/>
+<img alt="Featured Story Image" class="w-full h-full object-cover hover:scale-105 transition-transform duration-700" data-alt="A close-up, highly detailed editorial shot of a bride holding a delicate, asymmetric bouquet of white anemones, trailing jasmine, and dusty miller leaves. The bride wears a sleek, modern minimalist gown. The lighting is soft and diffused, emphasizing the texture of the petals and the fabric. The overall mood is sophisticated, intimate, and organic, utilizing a muted palette of soft whites, gentle greens, and subtle grey tones." src="https://images.unsplash.com/photo-1535254973040-607b474cb50d?q=80&w=1600&auto=format&fit=crop"/>
 </div>
 <!-- Abstract overlay element -->
 <div class="absolute -bottom-10 -right-10 w-32 h-32 border border-brand bg-surface/50 backdrop-blur-sm hidden md:block z-10"></div>
@@ -392,7 +434,7 @@
 <!-- Card 1 -->
 <article class="group reveal-up hover-lift cursor-pointer bg-surface p-4 border border-brand/30 flex flex-col h-full">
 <div class="aspect-[3/4] overflow-hidden mb-6 bg-surface-container relative">
-<img alt="Tablescape Inspiration" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAVT9pIYm8_tfBKV19VpJdwSKUZKtWnDFzUX1H_z9OL8vlDfS0Wjst6w7evE3XDpn5UAzLaLrH_rSDUFpHa73_CUhHu3ukYSrBBoZjeGCumMfzRg0pEY7ZVEBwsUAB5xjNVltn1am9q0RclhxPdBrPBSznk0s8TwIhbIpX1sOJhewHMc6GNmbdK6N4Ot84UjrYWc9Jwzue5Z-Yu7IM9CFKMglpRIXsChLepaXvp_UN6Z6ENCOzIjVMT"/>
+<img alt="Tablescape Inspiration" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" src="https://images.unsplash.com/photo-1507504031003-b417219a0fde?q=80&w=1600&auto=format&fit=crop"/>
 </div>
 <div class="font-label-sm text-label-sm text-primary uppercase tracking-widest mb-2">Styling</div>
 <h4 class="font-headline-md text-[24px] leading-[32px] text-on-surface mb-3">Creating Intimate Tablescapes</h4>
@@ -404,7 +446,7 @@
 <!-- Card 2 -->
 <article class="group reveal-up hover-lift cursor-pointer bg-surface p-4 border border-brand/30 flex flex-col h-full" style="transition-delay: 0.1s;">
 <div class="aspect-[3/4] overflow-hidden mb-6 bg-surface-container relative">
-<img alt="Ceremony Arch" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDEm-5Pw1VwlCmhMiIu_i7F1rbkUDM3fuNpvEDSniwOIQj21eVqNQhikC0Q4TKcsPNuUnBz7XlxpH0vOq21ERRTO0wj78OuqsMYOSkKAMlIl4_TGsooordLtjgHDT0Ip2aKbH1m10IZ2vV44mMPHi83H5FWu3fou20OPeUiP9K5m-SLIMAF2gzsZqOVUesKFBLtOzjASLfPecnGDiSHKJ7pG1pupzhDkVyt1vmzJFGwMg9-4kUychyk"/>
+<img alt="Ceremony Arch" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" src="https://images.unsplash.com/photo-1519741497674-611481863552?q=80&w=1600&auto=format&fit=crop"/>
 </div>
 <div class="font-label-sm text-label-sm text-primary uppercase tracking-widest mb-2">Venues</div>
 <h4 class="font-headline-md text-[24px] leading-[32px] text-on-surface mb-3">Architectural Ceremony Arches</h4>
@@ -416,7 +458,7 @@
 <!-- Card 3 -->
 <article class="group reveal-up hover-lift cursor-pointer bg-surface p-4 border border-brand/30 flex flex-col h-full" style="transition-delay: 0.2s;">
 <div class="aspect-[3/4] overflow-hidden mb-6 bg-surface-container relative">
-<img alt="Details and Boutonnieres" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD62nbz5GW8YC6q7zyRvZQTrNF1l5So8tl5qd_-qvh8MivOcycaI8ySfCZFKSYCqnieORdzXWXGLSkZC-tQOrGHrFFEcMWops858gFzczW27HWaDZ_-B1CyUW2Uby4h4P-V1Zs1_GzYWk7m9jzdEDtl8U0CpYsCm34OsW3ZqmNlWeRpZXCFogi_gJg3uORpyGus0aNITH0vA1DxymI31mOjoZY8e3oEdLmNcqQ2nXMXPYPtiCSrPLVn"/>
+<img alt="Details and Boutonnieres" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" src="https://images.unsplash.com/photo-1525310072745-f49212b5ac6d?q=80&w=1600&auto=format&fit=crop"/>
 </div>
 <div class="font-label-sm text-label-sm text-primary uppercase tracking-widest mb-2">Details</div>
 <h4 class="font-headline-md text-[24px] leading-[32px] text-on-surface mb-3">The Art of the Boutonnière</h4>
@@ -436,7 +478,7 @@
 <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter">
 <article class="group reveal-up hover-lift cursor-pointer bg-surface p-4 border border-brand/30 flex flex-col h-full">
 <div class="aspect-[16/9] overflow-hidden mb-6 bg-surface-container relative">
-<img alt="Wildflower Bouquets" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDu8h5TwwK_CSpK_4x32hbZALM3ue6OAxuzAWLs1wmwUhKL5zmkxCoBB8No29FmT-hen7BxnjtYU7Pdzt3ec17ez61RtjV1VThdgUV0SAoY1gjrv16_j_qDfDgMeG0FdXeGCNIWbQKCwNLBYa7KxDNwhnlCjMuKTW7CydBy0XTZ0VuljD3ZSNbiBOujkukFRoVxQfc9TIfgWs4fplqAMmabFm2-D9l43jBpOn3qhfJ63moDfty_PkW-"/>
+<img alt="Wildflower Bouquets" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" src="https://images.unsplash.com/photo-1519741497674-611481863552?q=80&w=1600&auto=format&fit=crop"/>
 </div>
 <div class="font-label-sm text-label-sm text-primary uppercase tracking-widest mb-2">Bouquets</div>
 <h4 class="font-headline-md text-[24px] leading-[32px] text-on-surface mb-3">Embracing Wildflowers</h4>
@@ -447,7 +489,7 @@
 </article>
 <article class="group reveal-up hover-lift cursor-pointer bg-surface p-4 border border-brand/30 flex flex-col h-full" style="transition-delay: 0.1s;">
 <div class="aspect-[16/9] overflow-hidden mb-6 bg-surface-container relative">
-<img alt="Classic Roses" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA7k4EB5hXPMAdMJc-sJIztq7s-CQSS_Zn36ODgF9ZcuwXPzjWUlLCn0YJq5YnGLR_bnmiJtfTQKEtySjBrdIsZdPkAuIfp6HW5iGk8CVT6qDXGMIahikoxbAsXDcnih2bmRCtfgg4bI9lPkyS7Nx0WTGatqCV50AjOCnOFIoa55WLIO5y7zpkEFwdCCg658tCBaqxmGz_YST2f0DIcAW84C3TzJOH5Oub1UsBlpjIlpaARLerKMivD"/>
+<img alt="Classic Roses" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?q=80&w=1600&auto=format&fit=crop"/>
 </div>
 <div class="font-label-sm text-label-sm text-primary uppercase tracking-widest mb-2">Bouquets</div>
 <h4 class="font-headline-md text-[24px] leading-[32px] text-on-surface mb-3">The Timeless Rose</h4>
@@ -467,7 +509,7 @@
 <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
 <article class="group reveal-up hover-lift cursor-pointer bg-surface p-4 border border-brand/30 flex flex-col h-full">
 <div class="aspect-[3/4] overflow-hidden mb-6 bg-surface-container relative">
-<img alt="Hanging Installations" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCxFloqgaZt36sqh_4n43YPehb2eBVyPn1se_mZ3Nr1gcbwMwDYEQRdklSyM3UjBBJ4QJRE6YNH3GhTYCikgeTkAk6D5IkNXN-oq1Tihe2bxxrzz2RorfwQkzjRJaCwyfQtksgSFOf30tV8mGKEvVkaF6JkTmLwBxVQklyl718DNtrmFHCV8vqsw5VU1jpcNSIxxQO9Ynz-X1CK2_sTReujAfp1A6y9haToOypVI1-FaDiNmCC8Yo6x"/>
+<img alt="Hanging Installations" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" src="https://images.unsplash.com/photo-1508610048659-a06b669e3321?q=80&w=1600&auto=format&fit=crop"/>
 </div>
 <div class="font-label-sm text-label-sm text-primary uppercase tracking-widest mb-2">Decor</div>
 <h4 class="font-headline-md text-[24px] leading-[32px] text-on-surface mb-3">Hanging Floral Installations</h4>
@@ -478,7 +520,7 @@
 </article>
 <article class="group reveal-up hover-lift cursor-pointer bg-surface p-4 border border-brand/30 flex flex-col h-full" style="transition-delay: 0.1s;">
 <div class="aspect-[3/4] overflow-hidden mb-6 bg-surface-container relative">
-<img alt="Aisle Runners" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDkbw4vUNGazznRnfOU0Y83MqU9e3KeCXDTtZQla0lexlerpQKt76FBzGXOFMbrufh3-LiITNESAakZykYMeQhUxvKENhlTogtS4IADmouNHiqU1XnKEo3Xv-QUlAQeOzZWiq6OjnbvhqdX1q4p9H94OWa3UHnDzoUogM_-gncCZe-kyH5Rat43Qomf-WfQY4awnyvWhgKLESVhQZvb5Lrnx_3B3UKu3PVEVrRCOXJ5EwRUMIoLToOv"/>
+<img alt="Aisle Runners" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" src="https://images.unsplash.com/photo-1561181286-d3fee7d55364?q=80&w=1600&auto=format&fit=crop"/>
 </div>
 <div class="font-label-sm text-label-sm text-primary uppercase tracking-widest mb-2">Ceremony</div>
 <h4 class="font-headline-md text-[24px] leading-[32px] text-on-surface mb-3">Lush Aisle Runners</h4>
@@ -489,7 +531,7 @@
 </article>
 <article class="group reveal-up hover-lift cursor-pointer bg-surface p-4 border border-brand/30 flex flex-col h-full" style="transition-delay: 0.2s;">
 <div class="aspect-[3/4] overflow-hidden mb-6 bg-surface-container relative">
-<img alt="Welcome Signs" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCWhXa4FRGWnPfTe_REF_Xn1IW4qFiyP8YjT9HfNsnJONgPl9iSC5LIWVBvSjxSupiPCbhTqvAc6qxWYjWyWfe93zBmEsXxY9-SY3MzBbC9nkJskeW-FFGNz3f3YzzAO2JceM3QXdJz_hmEEOQFJ-EgLNlEMFKip6yfMNqYAvOiS9Zd4XRXNtWpTDaYfY1h5fWN9MIQoNOA6wzWb-QPNSR3gK4mQ8NKA-9BhZipEEEHh6hV6oBYxK9j"/>
+<img alt="Welcome Signs" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" src="https://images.unsplash.com/photo-1591886960571-74d43a9d4166?q=80&w=1600&auto=format&fit=crop"/>
 </div>
 <div class="font-label-sm text-label-sm text-primary uppercase tracking-widest mb-2">Details</div>
 <h4 class="font-headline-md text-[24px] leading-[32px] text-on-surface mb-3">Adorning Signage</h4>
@@ -509,7 +551,7 @@
 <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter">
 <article class="group reveal-up hover-lift cursor-pointer bg-surface p-4 border border-brand/30 flex flex-col h-full">
 <div class="aspect-[16/9] overflow-hidden mb-6 bg-surface-container relative">
-<img alt="Spring Blooms" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBEtkro6zPwHLBcz8ytaMeBO14is5uFBKkUfbY_EAO1-bdeZYeN8FMVgXO5q_L_HXg-M94r0Oczv81lg0sdyA3qgfyXaDTEz79DxFaCqARA7PhKRuSOvinX0PmxodFD8u5rOC5TuWcz37PCmj_9PmzwMm81z2IEwpYDQX3-iIC6HkadQacfTMuoOj3_pWPNLuOnpGeX2fNnkIApZzEU0ew6ECI3V2SSDq_8vhGCJCJnIJMAe3niSekD"/>
+<img alt="Spring Blooms" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" src="https://images.unsplash.com/photo-1526047932273-341f2a7631f9?q=80&w=1600&auto=format&fit=crop"/>
 </div>
 <div class="font-label-sm text-label-sm text-primary uppercase tracking-widest mb-2">Spring</div>
 <h4 class="font-headline-md text-[24px] leading-[32px] text-on-surface mb-3">Spring Wedding Flowers</h4>
@@ -520,7 +562,7 @@
 </article>
 <article class="group reveal-up hover-lift cursor-pointer bg-surface p-4 border border-brand/30 flex flex-col h-full" style="transition-delay: 0.1s;">
 <div class="aspect-[16/9] overflow-hidden mb-6 bg-surface-container relative">
-<img alt="Autumn Tones" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDtyz-CtelljAuOv9juIzcqLlEMR4p60I7P7r9AymZZri_Cy_dZ8kmUV5W_lujCI8EQ-rOSNQiWQAH8MfH0wQlwomV_sfJWvumn9IXyIYTdLetFvIdXMMp0UwpnQ-X5r3eQFFTlJStslz8iVS-SwBgK6bFZy_chFtnTaL7pFJCf_F8phPLsaNAxHl73V8_4b5EXxsb3E6En0dyArP8bbBEA82wmYfEnE5iwtXmpHgRnLue0gnpa6ths"/>
+<img alt="Autumn Tones" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" src="https://images.unsplash.com/photo-1518895949257-7621c3c786d7?q=80&w=1600&auto=format&fit=crop"/>
 </div>
 <div class="font-label-sm text-label-sm text-primary uppercase tracking-widest mb-2">Autumn</div>
 <h4 class="font-headline-md text-[24px] leading-[32px] text-on-surface mb-3">Rich Autumn Palettes</h4>
@@ -540,7 +582,7 @@
 <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
 <article class="group reveal-up hover-lift cursor-pointer bg-surface p-4 border border-brand/30 flex flex-col h-full">
 <div class="aspect-[3/4] overflow-hidden mb-6 bg-surface-container relative">
-<img alt="Consultation" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC-4YMxf2UwSVNhaT0NC8LBE8HYr6usNbRQkziWuekgxlNKKSQTEf1E55biAteJuWbEneMNJqlRV331kn6HG7o188GZ6OsU8BA_cWsYUlzfhVcEvPwiT1c7T6DmVpgwhv6Yib-5yDdoigKKKWFYk47w7AquaaJ0DqIHrSFoOg-Zei2dKOSqv2PIAbxbYEcUvFhmsgg2JOKM0jQZSZph5rEHfbqwhrdUwG2Io7UTlXyYhsWxDFjubQOY"/>
+<img alt="Consultation" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" src="https://images.unsplash.com/photo-1563241527-3004b7be0ffd?q=80&w=1600&auto=format&fit=crop"/>
 </div>
 <div class="font-label-sm text-label-sm text-primary uppercase tracking-widest mb-2">Advice</div>
 <h4 class="font-headline-md text-[24px] leading-[32px] text-on-surface mb-3">Preparing for Your Floral Consultation</h4>
@@ -551,7 +593,7 @@
 </article>
 <article class="group reveal-up hover-lift cursor-pointer bg-surface p-4 border border-brand/30 flex flex-col h-full" style="transition-delay: 0.1s;">
 <div class="aspect-[3/4] overflow-hidden mb-6 bg-surface-container relative">
-<img alt="Budgeting" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDBqS0IQ180Xwx9d00CZqYrwozookLgXS6Bsle7zrUaLLRFHchiwOBdexRyyjRGBJjo7yJtNgwPU7bBNu4MTRohcr_J9rF7dPFNf7XgpLkFCOxd5YC1ThKjt7rUwUla8jCqkbUANxmlOSe2lvhIkXNi7vMm4kx6-D-pjNdTPcpW7l0RxUX3FW-0itUkvKwIBWGaNJjPUmUJSrOYeh5YJsl2uvqEITanASfDTwjgF1RLsTfBdkCXw1ZY"/>
+<img alt="Budgeting" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" src="https://images.unsplash.com/photo-1544816155-12df9643f363?q=80&w=1600&auto=format&fit=crop"/>
 </div>
 <div class="font-label-sm text-label-sm text-primary uppercase tracking-widest mb-2">Budget</div>
 <h4 class="font-headline-md text-[24px] leading-[32px] text-on-surface mb-3">Maximizing Your Floral Budget</h4>
@@ -562,7 +604,7 @@
 </article>
 <article class="group reveal-up hover-lift cursor-pointer bg-surface p-4 border border-brand/30 flex flex-col h-full" style="transition-delay: 0.2s;">
 <div class="aspect-[3/4] overflow-hidden mb-6 bg-surface-container relative">
-<img alt="Repurposing" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBXYRYx1oesb18YsQ0yWq4bbAczviTGnFLuSrKo5qPwrtORHuydtwwz2Jo_STDOzvbFxSf1-CKUYaGcsQLOyxpRuMj-U7flqZOSaC6lNv8DOW3K6FofSFumxepmJO_mAhS44KtB2tlFvmc7eUyhCIis3XWwa2c8d3apzg8yhSL1jwdptmJQ6X-yArUbes3YA5KfnEeArX1HISslQT8l_aU9Q6qew3RiU-NBESsJK7eKoL0AD4rt8HXs"/>
+<img alt="Repurposing" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" src="https://images.unsplash.com/photo-1526047932273-341f2a7631f9?q=80&w=1600&auto=format&fit=crop"/>
 </div>
 <div class="font-label-sm text-label-sm text-primary uppercase tracking-widest mb-2">Sustainability</div>
 <h4 class="font-headline-md text-[24px] leading-[32px] text-on-surface mb-3">Repurposing Ceremony Flowers</h4>
@@ -582,7 +624,7 @@
 <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter">
 <article class="group reveal-up hover-lift cursor-pointer bg-surface p-4 border border-brand/30 flex flex-col h-full">
 <div class="aspect-[16/9] overflow-hidden mb-6 bg-surface-container relative">
-<img alt="Color Blocking" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDBXdm6tPU9jL2RMipUneUPVGMPkHvv7bovCd-aD2GFVVCO9QH0EA-HeW6AhsxSJHHX00-A1kYVHdsEFY33Id_RHCnKp_wSSfLYk4Nvv3eEY10jB8O5Bg7BeH1PP74o03M3ypW3VsmIVmOSlMa-yZiH8zP0oiJEh7eYdNTeJLDcuDb0NbFxHI-UvkHtKKf-1ny7fTmoBJ3JtC6U9Jw74ZpBBMoMPewO8eKVBDvZ37nQQA5K0ddDPEfz"/>
+<img alt="Color Blocking" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" src="https://images.unsplash.com/photo-1465495976277-4387d4b0b4c6?q=80&w=1600&auto=format&fit=crop"/>
 </div>
 <div class="font-label-sm text-label-sm text-primary uppercase tracking-widest mb-2">Trends</div>
 <h4 class="font-headline-md text-[24px] leading-[32px] text-on-surface mb-3">Floral Color Blocking</h4>
@@ -593,7 +635,7 @@
 </article>
 <article class="group reveal-up hover-lift cursor-pointer bg-surface p-4 border border-brand/30 flex flex-col h-full" style="transition-delay: 0.1s;">
 <div class="aspect-[16/9] overflow-hidden mb-6 bg-surface-container relative">
-<img alt="Ikebana" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCnTBRzOr5UrodROVqsTfLz_XEHy9YBBu-GOkMpemqhTdGtlCpXU92YvoIkSQou_ALefnekgzkE5s14v13lOkVECEgiLA8DGSAIXtNTcSQft412mZ-vjv0bXP7uepRcG3Uzr3dqX7M8Ldg4qYDb5Q_9PXMlr9lKExUTbw8Rwpf5pa81sO6UeHiVWDlgj9hJODP1WHipJDE-HriYKPxoFmeQbF0vvehIq4bBSfKyifZCl76VDG6ANM8q"/>
+<img alt="Ikebana" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?q=80&w=1600&auto=format&fit=crop"/>
 </div>
 <div class="font-label-sm text-label-sm text-primary uppercase tracking-widest mb-2">Design</div>
 <h4 class="font-headline-md text-[24px] leading-[32px] text-on-surface mb-3">Ikebana Inspired Arrangements</h4>
@@ -626,7 +668,7 @@
 <footer class="relative w-full overflow-hidden">
     <!-- Background Image with Overlay -->
     <div class="absolute inset-0 z-0">
-        <div class="w-full h-full bg-cover bg-center bg-fixed" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAESXC4SMK2VFhKELf6SmkJiZU4ZJ_yjgDjLZlA34N84BxSn99_luzZltUUTWlrxFH8jRJTwdR4A-mabLU017uZUXg4EEhejxfnPeK_XFEfxSokTLiKVZ3pt3hFfiA9-Gi2cM32Zb8FfaVNBo6tsRe2vLPwU4yKAjw0Cp3FHqOYwTQIdz9NTvJMdKOa1kdk7WuDLSyiR8MQ_K1LDLKm9Z-76QiHw5M_Lzt76exSzpwLgeSYdJchZnIL');"></div>
+        <div class="w-full h-full bg-cover bg-center bg-fixed" style="background-image: url('https://images.unsplash.com/photo-1527061011665-3652c757a4d4?q=80&w=1600&auto=format&fit=crop');"></div>
         <div class="absolute inset-0 bg-gradient-to-t from-[#0b2013] via-[#0b2013]/95 to-[#0b2013]/70 mix-blend-multiply"></div>
         <!-- Extra dark gradient for readability -->
         <div class="absolute inset-0 bg-[#0b2013]/80"></div>
@@ -637,7 +679,46 @@
         <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10 lg:gap-12 mb-16">
             <!-- Brand Section -->
             <div class="lg:col-span-4 flex flex-col items-start">
-                <a href="index.html" class="font-display-lg text-[42px] sm:text-[48px] text-[#d4af37] mb-4 sm:mb-6 hover:opacity-80 transition-opacity leading-none">Floréa</a>
+                <a href="index.html" class="inline-flex items-center gap-3 font-display-lg text-[42px] sm:text-[48px] text-[#d4af37] mb-4 sm:mb-6 hover:opacity-85 transition-opacity leading-none group">
+    <svg class="w-10 h-10 sm:w-12 sm:h-12 shrink-0 transition-transform duration-500 group-hover:rotate-45" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+            <linearGradient id="floreaGoldFooter" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#F3E5AB" />
+                <stop offset="30%" stop-color="#D4AF37" />
+                <stop offset="70%" stop-color="#AA7C11" />
+                <stop offset="100%" stop-color="#735C00" />
+            </linearGradient>
+            <linearGradient id="floreaGoldLightFooter" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#FFF3C4" />
+                <stop offset="50%" stop-color="#E9C349" />
+                <stop offset="100%" stop-color="#D4AF37" />
+            </linearGradient>
+        </defs>
+        <circle cx="50" cy="50" r="46" stroke="url(#floreaGoldFooter)" stroke-width="1.5" stroke-dasharray="4 2" opacity="0.6"/>
+        <circle cx="50" cy="50" r="42" stroke="url(#floreaGoldFooter)" stroke-width="1"/>
+        <g transform="translate(50, 50)">
+            <path d="M 0 0 C -12 -18 -16 -34 0 -40 C 16 -34 12 -18 0 0 Z" fill="url(#floreaGoldFooter)" opacity="0.9"/>
+            <path d="M 0 0 C -12 -18 -16 -34 0 -40 C 16 -34 12 -18 0 0 Z" fill="url(#floreaGoldFooter)" opacity="0.9" transform="rotate(45)"/>
+            <path d="M 0 0 C -12 -18 -16 -34 0 -40 C 16 -34 12 -18 0 0 Z" fill="url(#floreaGoldFooter)" opacity="0.9" transform="rotate(90)"/>
+            <path d="M 0 0 C -12 -18 -16 -34 0 -40 C 16 -34 12 -18 0 0 Z" fill="url(#floreaGoldFooter)" opacity="0.9" transform="rotate(135)"/>
+            <path d="M 0 0 C -12 -18 -16 -34 0 -40 C 16 -34 12 -18 0 0 Z" fill="url(#floreaGoldFooter)" opacity="0.9" transform="rotate(180)"/>
+            <path d="M 0 0 C -12 -18 -16 -34 0 -40 C 16 -34 12 -18 0 0 Z" fill="url(#floreaGoldFooter)" opacity="0.9" transform="rotate(225)"/>
+            <path d="M 0 0 C -12 -18 -16 -34 0 -40 C 16 -34 12 -18 0 0 Z" fill="url(#floreaGoldFooter)" opacity="0.9" transform="rotate(270)"/>
+            <path d="M 0 0 C -12 -18 -16 -34 0 -40 C 16 -34 12 -18 0 0 Z" fill="url(#floreaGoldFooter)" opacity="0.9" transform="rotate(315)"/>
+            <path d="M 0 0 C -8 -12 -10 -24 0 -28 C 10 -24 8 -12 0 0 Z" fill="url(#floreaGoldLightFooter)" opacity="0.95" transform="rotate(22.5)"/>
+            <path d="M 0 0 C -8 -12 -10 -24 0 -28 C 10 -24 8 -12 0 0 Z" fill="url(#floreaGoldLightFooter)" opacity="0.95" transform="rotate(67.5)"/>
+            <path d="M 0 0 C -8 -12 -10 -24 0 -28 C 10 -24 8 -12 0 0 Z" fill="url(#floreaGoldLightFooter)" opacity="0.95" transform="rotate(112.5)"/>
+            <path d="M 0 0 C -8 -12 -10 -24 0 -28 C 10 -24 8 -12 0 0 Z" fill="url(#floreaGoldLightFooter)" opacity="0.95" transform="rotate(157.5)"/>
+            <path d="M 0 0 C -8 -12 -10 -24 0 -28 C 10 -24 8 -12 0 0 Z" fill="url(#floreaGoldLightFooter)" opacity="0.95" transform="rotate(202.5)"/>
+            <path d="M 0 0 C -8 -12 -10 -24 0 -28 C 10 -24 8 -12 0 0 Z" fill="url(#floreaGoldLightFooter)" opacity="0.95" transform="rotate(247.5)"/>
+            <path d="M 0 0 C -8 -12 -10 -24 0 -28 C 10 -24 8 -12 0 0 Z" fill="url(#floreaGoldLightFooter)" opacity="0.95" transform="rotate(292.5)"/>
+            <path d="M 0 0 C -8 -12 -10 -24 0 -28 C 10 -24 8 -12 0 0 Z" fill="url(#floreaGoldLightFooter)" opacity="0.95" transform="rotate(337.5)"/>
+            <circle cx="0" cy="0" r="7" fill="#0B2013" stroke="url(#floreaGoldFooter)" stroke-width="1.5"/>
+            <circle cx="0" cy="0" r="3.5" fill="url(#floreaGoldFooter)"/>
+        </g>
+    </svg>
+    <span>Floréa</span>
+</a>
                 <p class="font-body-sm text-[#b4cdb8] max-w-xs font-light leading-relaxed">
                     A boutique floral design studio specializing in editorial, romantically undone aesthetics for weddings of distinction.
                 </p>

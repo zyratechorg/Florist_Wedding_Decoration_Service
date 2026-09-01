@@ -217,7 +217,12 @@
   html.dark .text-secondary {
     color: #d0e9d4 !important;
   }
-  html.dark .text-on-surface-variant {
+    html.dark .text-on-tertiary-fixed-variant,
+  html.dark .text-on-secondary-container,
+  html.dark .text-on-surface-variant,
+  html.dark .text-tertiary,
+  html.dark .text-outline,
+  html.dark p:not(.text-white):not(.text-[#0b2013]) {
     color: #b4cdb8 !important;
   }
   html.dark .border-primary\/30, html.dark .border-primary-container\/30 {
@@ -280,19 +285,56 @@
 </head>
 <body class="bg-background text-on-surface font-body-md overflow-x-hidden">
 <!-- TopNavBar -->
-<nav class="bg-white/70 backdrop-blur-md dark:bg-black/70 font-label-sm text-label-sm border-b border-primary/30 shadow-sm top-0 sticky z-50 transition-all duration-300" id="main-nav">
+<nav class="bg-white/70 backdrop-blur-md dark:bg-black/70 font-body-md border-b border-primary/30 shadow-sm top-0 sticky z-50 transition-all duration-300" id="main-nav">
 <div class="flex justify-between items-center w-full px-margin-mobile md:px-margin-desktop py-4 max-w-container-max mx-auto">
 <!-- Brand -->
-<a class="font-display-lg text-headline-md md:text-headline-md text-primary dark:text-primary-fixed tracking-widest uppercase no-underline hover:opacity-80 transition-opacity duration-300" href="index.html">
-                Floréa
-            </a>
+<a class="inline-flex items-center gap-3 font-display-lg text-headline-md md:text-headline-md text-primary dark:text-primary-fixed tracking-widest uppercase no-underline hover:opacity-85 transition-opacity duration-300 group" href="index.html">
+    <svg class="w-8 h-8 md:w-9 md:h-9 shrink-0 transition-transform duration-500 group-hover:rotate-45" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+            <linearGradient id="floreaGoldNav" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#F3E5AB" />
+                <stop offset="30%" stop-color="#D4AF37" />
+                <stop offset="70%" stop-color="#AA7C11" />
+                <stop offset="100%" stop-color="#735C00" />
+            </linearGradient>
+            <linearGradient id="floreaGoldLightNav" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#FFF3C4" />
+                <stop offset="50%" stop-color="#E9C349" />
+                <stop offset="100%" stop-color="#D4AF37" />
+            </linearGradient>
+        </defs>
+        <circle cx="50" cy="50" r="46" stroke="url(#floreaGoldNav)" stroke-width="1.5" stroke-dasharray="4 2" opacity="0.6"/>
+        <circle cx="50" cy="50" r="42" stroke="url(#floreaGoldNav)" stroke-width="1"/>
+        <g transform="translate(50, 50)">
+            <path d="M 0 0 C -12 -18 -16 -34 0 -40 C 16 -34 12 -18 0 0 Z" fill="url(#floreaGoldNav)" opacity="0.9"/>
+            <path d="M 0 0 C -12 -18 -16 -34 0 -40 C 16 -34 12 -18 0 0 Z" fill="url(#floreaGoldNav)" opacity="0.9" transform="rotate(45)"/>
+            <path d="M 0 0 C -12 -18 -16 -34 0 -40 C 16 -34 12 -18 0 0 Z" fill="url(#floreaGoldNav)" opacity="0.9" transform="rotate(90)"/>
+            <path d="M 0 0 C -12 -18 -16 -34 0 -40 C 16 -34 12 -18 0 0 Z" fill="url(#floreaGoldNav)" opacity="0.9" transform="rotate(135)"/>
+            <path d="M 0 0 C -12 -18 -16 -34 0 -40 C 16 -34 12 -18 0 0 Z" fill="url(#floreaGoldNav)" opacity="0.9" transform="rotate(180)"/>
+            <path d="M 0 0 C -12 -18 -16 -34 0 -40 C 16 -34 12 -18 0 0 Z" fill="url(#floreaGoldNav)" opacity="0.9" transform="rotate(225)"/>
+            <path d="M 0 0 C -12 -18 -16 -34 0 -40 C 16 -34 12 -18 0 0 Z" fill="url(#floreaGoldNav)" opacity="0.9" transform="rotate(270)"/>
+            <path d="M 0 0 C -12 -18 -16 -34 0 -40 C 16 -34 12 -18 0 0 Z" fill="url(#floreaGoldNav)" opacity="0.9" transform="rotate(315)"/>
+            <path d="M 0 0 C -8 -12 -10 -24 0 -28 C 10 -24 8 -12 0 0 Z" fill="url(#floreaGoldLightNav)" opacity="0.95" transform="rotate(22.5)"/>
+            <path d="M 0 0 C -8 -12 -10 -24 0 -28 C 10 -24 8 -12 0 0 Z" fill="url(#floreaGoldLightNav)" opacity="0.95" transform="rotate(67.5)"/>
+            <path d="M 0 0 C -8 -12 -10 -24 0 -28 C 10 -24 8 -12 0 0 Z" fill="url(#floreaGoldLightNav)" opacity="0.95" transform="rotate(112.5)"/>
+            <path d="M 0 0 C -8 -12 -10 -24 0 -28 C 10 -24 8 -12 0 0 Z" fill="url(#floreaGoldLightNav)" opacity="0.95" transform="rotate(157.5)"/>
+            <path d="M 0 0 C -8 -12 -10 -24 0 -28 C 10 -24 8 -12 0 0 Z" fill="url(#floreaGoldLightNav)" opacity="0.95" transform="rotate(202.5)"/>
+            <path d="M 0 0 C -8 -12 -10 -24 0 -28 C 10 -24 8 -12 0 0 Z" fill="url(#floreaGoldLightNav)" opacity="0.95" transform="rotate(247.5)"/>
+            <path d="M 0 0 C -8 -12 -10 -24 0 -28 C 10 -24 8 -12 0 0 Z" fill="url(#floreaGoldLightNav)" opacity="0.95" transform="rotate(292.5)"/>
+            <path d="M 0 0 C -8 -12 -10 -24 0 -28 C 10 -24 8 -12 0 0 Z" fill="url(#floreaGoldLightNav)" opacity="0.95" transform="rotate(337.5)"/>
+            <circle cx="0" cy="0" r="7" fill="#0B2013" stroke="url(#floreaGoldNav)" stroke-width="1.5"/>
+            <circle cx="0" cy="0" r="3.5" fill="url(#floreaGoldNav)"/>
+        </g>
+    </svg>
+    <span>Floréa</span>
+</a>
 <!-- Nav Links (Desktop) -->
 <div class="hidden xl:flex gap-8 items-center">
-    <a class="text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-colors hover:opacity-80 duration-300" href="index.html">Home</a>
-    <a class="text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-colors hover:opacity-80 duration-300" href="home2.html">Alternative Home</a>
-    <a class="text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-colors hover:opacity-80 duration-300" href="services.html">Services</a>
-    <a class="text-primary dark:text-primary-fixed border-b border-primary dark:border-primary-fixed pb-1 font-bold hover:opacity-80 transition-all duration-300 scale-95" href="gallery.html">Gallery</a>
-    <a class="text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-colors hover:opacity-80 duration-300" href="blog.html">Blog</a>
+    <a class="text-[15px] xl:text-[16px] font-medium text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed tracking-wide transition-colors hover:opacity-80 duration-300" href="index.html">Home</a>
+    <a class="text-[15px] xl:text-[16px] font-medium text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed tracking-wide transition-colors hover:opacity-80 duration-300" href="home2.html">Alternative Home</a>
+    <a class="text-[15px] xl:text-[16px] font-medium text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed tracking-wide transition-colors hover:opacity-80 duration-300" href="services.html">Services</a>
+    <a class="text-[15px] xl:text-[16px] font-bold text-primary dark:text-primary-fixed border-b-2 border-primary dark:border-primary-fixed pb-1 tracking-wide hover:opacity-80 transition-all duration-300" href="gallery.html">Gallery</a>
+    <a class="text-[15px] xl:text-[16px] font-medium text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed tracking-wide transition-colors hover:opacity-80 duration-300" href="blog.html">Blog</a>
 </div>
 <!-- Trailing Actions & Toggles -->
 <div class="hidden xl:flex items-center gap-4">
@@ -317,17 +359,18 @@
 </div>
 </nav>
 <!-- Hero Section -->
-<section class="relative h-[819px] min-h-[600px] flex items-center justify-center pt-20 overflow-hidden bg-black">
+<section class="relative min-h-[80vh] md:min-h-[85vh] flex items-center justify-center py-24 md:py-32 px-margin-mobile md:px-margin-desktop overflow-hidden bg-black">
 <div class="absolute inset-0 z-0">
 <div class="bg-cover bg-center w-full h-full opacity-70" data-alt="A breathtaking 4K editorial photograph of an opulent floral installation exhibit." style="background-image: url('https://images.unsplash.com/photo-1526047932273-341f2a7631f9?q=80&w=2560&auto=format&fit=crop')"></div>
 <!-- High contrast dark gradient overlay -->
 <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/60 to-black/65"></div>
 </div>
-<div class="relative z-10 text-center px-margin-mobile reveal-on-scroll">
+<div class="relative z-10 max-w-4xl mx-auto text-center px-4 reveal-on-scroll">
+<span class="inline-block font-label-sm text-xs sm:text-sm text-[#d4af37] uppercase tracking-[0.25em] px-4 py-1.5 rounded-full border border-[#d4af37]/30 bg-black/50 backdrop-blur-md mb-6 font-semibold">Curated Portfolio</span>
 <h1 class="font-display-lg text-4xl sm:text-6xl md:text-7xl lg:text-8xl text-white font-serif mb-6 drop-shadow-2xl leading-tight">The Gallery of Bloom</h1>
-<p class="font-body-lg text-lg md:text-2xl text-white/95 max-w-2xl mx-auto drop-shadow-lg font-medium leading-relaxed">
-                    A curated collection of our most breathtaking floral artistry, where nature meets editorial design.
-                </p>
+<p class="font-body-lg text-lg sm:text-xl md:text-2xl text-white/95 max-w-2xl mx-auto drop-shadow-lg font-light leading-relaxed">
+    A curated collection of our most breathtaking floral artistry, where nature meets editorial design.
+</p>
 </div>
 </section>
 <!-- Section 1: Featured Wedding -->
@@ -344,7 +387,7 @@
 </div>
 <div class="md:col-span-6 md:col-start-7 reveal-on-scroll order-1 md:order-2">
 <div class="relative aspect-[3/4] w-full">
-<img class="object-cover w-full h-full shadow-[0px_20px_50px_rgba(27,48,34,0.05)]" data-alt="A close-up, high-fashion editorial shot of an ethereal wedding floral arch made of dried grasses, sage green eucalyptus, and large, creamy white hydrangeas. The arch is set against a soft, out-of-focus background of rolling hills at golden hour. The lighting is warm and dramatic, highlighting the intricate textures of the dried elements. The overall aesthetic is organic, luxurious, and melancholic yet beautiful." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDdVMeKt06gMUfGDmUHD1-XWljM4zPo6z8Cye7mFBe7cpW4Ze2gWHboCl0ZTS7Qao3_DmusBzNpAyRpgHBFobYFNLqYXyJd4uQNLBkCfIoOfN4xwiqGDTDx4bJ6bYRwNK4eXF9bP0lIdCKVRoLeHhUp-Bmi8g-ZNdSoYvbCZD3mbYNrfuHP7YDW_y7URTziO69EFRc1Z_0nNS-AxPywvqV0TsjOZrzgHGXE3i8a-42OIiPt8QOZDyZ2"/>
+<img class="object-cover w-full h-full shadow-[0px_20px_50px_rgba(27,48,34,0.05)]" data-alt="A close-up, high-fashion editorial shot of an ethereal wedding floral arch made of dried grasses, sage green eucalyptus, and large, creamy white hydrangeas. The arch is set against a soft, out-of-focus background of rolling hills at golden hour. The lighting is warm and dramatic, highlighting the intricate textures of the dried elements. The overall aesthetic is organic, luxurious, and melancholic yet beautiful." src="https://images.unsplash.com/photo-1535254973040-607b474cb50d?q=80&w=1600&auto=format&fit=crop"/>
 <div class="absolute -bottom-10 -left-10 w-2/3 aspect-square border border-primary/30 z-[-1] hidden md:block"></div>
 </div>
 </div>
@@ -357,15 +400,15 @@
 <p class="font-body-md text-body-md text-on-surface-variant max-w-2xl mx-auto">A visual journey through our most memorable matrimonial designs.</p>
 </div>
 <div class="max-w-container-max mx-auto masonry-grid reveal-on-scroll">
-<div class="masonry-item"><img alt="Wedding floral 1" class="w-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBVuRG2yGf9soncc7v_muxgTN7yxrauSl3HjYdOvL-CTwnDnBdEEpPRJAX4d9-d_NS2PjBBRK8yf7ooCs8R6pgOdp1jAZYn9RqnXUAYKL4VwISk-8BkQxWmEtZSrqM7KUZ5sjbKNdU3BA46wwSVBMV1HC4KkduhS-ZZiZLnKVxMDkgqlZi_pbichx-AgPRSYa5Ux74qT-_Iq_ntmg69RsdSpBJyyrBiSduRCq_n_gURbwKhiBgWuRfN"/></div>
-<div class="masonry-item"><img alt="Wedding floral 2" class="w-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBaK06cRy1W1HzY9Tzx738plJHgH_GHU3FZy2pB9h29oI9G4HX8Hq2K_yzcskXX40PmRn2jKWlNp7Lnv1aV-XPD66ni7PgbrfVM4MBmXp1Kws2ARIrT6STWUh-cp931kGwY97ft7Nea-CxsHaKQpTpK-R6MHREHvY3qEHTgRBjOpWFndqmUri3teLBzcAHceRHybXK3854Ze01Vm_76Iv0sNSHMlYTfNMFszyt5_gZEta9_Mw8MAp4M"/></div>
-<div class="masonry-item"><img alt="Wedding floral 3" class="w-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDeN5h8SC3LXHGF_r1UoREZRaKCrVjL3MUSsZ_gzYEzGV33H5B52p_KeeMiycMufRX8ROTbhCT6rVd_VAxw6E_DsTQ7q2lBLj7EILnVFk2c6sfqZ-8JFxTJ9s_3X3etSLlUXSYu9lH__SljVg8_35yxMlOSjEQiNlZ7HouB4N92GS5hjBvhx1aDqQ2k7sm_HvmYTllZ9tgMpSmWDrxhJwqVoAWyW4HZu0hqTknRZMmU7apQCrraX4hs"/></div>
-<div class="masonry-item"><img alt="Wedding floral 4" class="w-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA7t-VDyHvb08XTGMJhivcSRA-6cQL02Da-lPnihPVBtmyCW8ritr7wdBlhioz2Xzrf2549aGK2c5f84siXo0i-urqCRnIumHdUoB_AvV6PjD36f-PuNSvslCewwIqhodRYf2gM5g7Xc3lxsIjLCyP1edQCAGK9ii3wT1Za9HuUiO5xKVRTzWAYnUeZkqZT6sIUrZpxIpj1XEMzOBalvbkGZP-xG9fhnzbCQyhaQFJxVcYCW2XPiKBp"/></div>
-<div class="masonry-item"><img alt="Wedding floral 5" class="w-full object-cover organic-shadow" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAMVov_yKhJJwoz_e9q3adPMbwUIAPDitJwNHLDVLfmbN_KYD9spZhY9DfUz_ZJHCne1p2TFx7UfwE02u6tlAlyvMeEB4dfrmK7KJWd38rZsINzTQR9CP0E02BOZcsIV_hdJsjwJ_-kFQgbJtvqbSlHJ6QlADcFY0152yOyiTe8ABPD0oJ_ezRCE7GOPEy2Ta37pyPIVl0h0KoKUKrFEdP924vS1gpRE1wDMHITC_imPdjP9cIjEVC0"/></div>
-<div class="masonry-item"><img alt="Wedding floral 6" class="w-full object-cover organic-shadow" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAODmHWRHzWOg1U6RxVEd0y5A1pFNX0uWyHl6xZmPtlQ_gfrfiBh_x-2qUPUYS5tKW0bmiMjEYrGcN5NkLWJbT9FSIGH1rH3dXf8FopElkTpYXotzhFw3ZJJ_c4nhaMnQP1PgRQBoi3Iswv3tmAEC0BHInunKR6gITLJMOxKZcsaJOK4gUq_ngvwGc3CVDdOIRlMcB3PkhaFNOFXTQuxV6ot1HvapS6WFik99ul30Fa97uighhoeyEZ"/></div>
-<div class="masonry-item"><img alt="Wedding floral 7" class="w-full object-cover organic-shadow" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCx7Y1NLb6050OO_G_JmKiPot8PI8tqqa7QM72_WVmbKiGCHiGmqX9gmhE9fXzNfIeBiHZR9phi2DWtcspjcvyc8p8ljkq_-p9Kl4XDZ7udf8dZGeK3Qf7s8P9L4LJAabdNVH_oNii11nXO99T0ai1IQrFSYH-xAby4EtP6RAGzSmQZgSUtcUr6TLRN4f8qegW6n_O2Vv_kf7SvvpVMO7shp-n3qtS-W5AiTcpDnN3458wMpkls-4XR"/></div>
-<div class="masonry-item"><img alt="Wedding floral 8" class="w-full object-cover organic-shadow" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA2VJc3bVhxBl9xxCvaTCW3ZdvSjwxxxRcI9cc-FRMMaO7_4XDEf-Qu-t7h9ZXasCdJ9adqa49um7R48ixKyGCwgxw96fn_Pe0JVYY-RHMovNIxjKH88NA3ByscEW6s450qY-mIIHLam5pxirEFO1lql6fwWyavVCXmJizj3tzJ9p4ov176uvxkJMwp4oQMBeRkVxGGRoQnK7suODcplyZ3h0Aq0e_Z5AnHnINnG1jBRTdKSnEWLId8"/></div>
-<div class="masonry-item"><img alt="Wedding floral 9" class="w-full object-cover organic-shadow" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAFbEc-WwSrzslTIgrLPzfcuScHyFNytYf_CQ69ok2yIHSmD38_rAeldAblfIdBkuSWtCjoUWUW2su7-Qz04a1hvMckx0dkJUiTz98wy1sgx7SOAPtmKqbPGCm6pp8qGqacxdKzQ4FJ09OTg8enW-C4mFDnJ7lGAg1qOY66olKwZMyOZSyjuGgKmzVlHlqFdEt8gOlmtKhkRgV40yzrZG8BGidrgbhbWXf_-GQeasKkH4ujliZudrON"/></div>
+<div class="masonry-item"><img alt="Wedding floral 1" class="w-full object-cover" src="https://images.unsplash.com/photo-1518895949257-7621c3c786d7?q=80&w=1600&auto=format&fit=crop"/></div>
+<div class="masonry-item"><img alt="Wedding floral 2" class="w-full object-cover" src="https://images.unsplash.com/photo-1507504031003-b417219a0fde?q=80&w=1600&auto=format&fit=crop"/></div>
+<div class="masonry-item"><img alt="Wedding floral 3" class="w-full object-cover" src="https://images.unsplash.com/photo-1591886960571-74d43a9d4166?q=80&w=1600&auto=format&fit=crop"/></div>
+<div class="masonry-item"><img alt="Wedding floral 4" class="w-full object-cover" src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?q=80&w=1600&auto=format&fit=crop"/></div>
+<div class="masonry-item"><img alt="Wedding floral 5" class="w-full object-cover organic-shadow" src="https://images.unsplash.com/photo-1544816155-12df9643f363?q=80&w=1600&auto=format&fit=crop"/></div>
+<div class="masonry-item"><img alt="Wedding floral 6" class="w-full object-cover organic-shadow" src="https://images.unsplash.com/photo-1526047932273-341f2a7631f9?q=80&w=1600&auto=format&fit=crop"/></div>
+<div class="masonry-item"><img alt="Wedding floral 7" class="w-full object-cover organic-shadow" src="https://images.unsplash.com/photo-1563241527-3004b7be0ffd?q=80&w=1600&auto=format&fit=crop"/></div>
+<div class="masonry-item"><img alt="Wedding floral 8" class="w-full object-cover organic-shadow" src="https://images.unsplash.com/photo-1508610048659-a06b669e3321?q=80&w=1600&auto=format&fit=crop"/></div>
+<div class="masonry-item"><img alt="Wedding floral 9" class="w-full object-cover organic-shadow" src="https://images.unsplash.com/photo-1563241527-3004b7be0ffd?q=80&w=1600&auto=format&fit=crop"/></div>
 </div>
 </section>
 <!-- Section 3: Bridal Bouquet Gallery -->
@@ -375,16 +418,16 @@
 <p class="font-body-md text-body-md text-on-surface-variant max-w-2xl mx-auto">Exquisite hand-tied arrangements for the modern bride.</p>
 </div>
 <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter reveal-on-scroll">
-<div class="aspect-[4/5]"><img alt="Bouquet 1" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA2VJc3bVhxBl9xxCvaTCW3ZdvSjwxxxRcI9cc-FRMMaO7_4XDEf-Qu-t7h9ZXasCdJ9adqa49um7R48ixKyGCwgxw96fn_Pe0JVYY-RHMovNIxjKH88NA3ByscEW6s450qY-mIIHLam5pxirEFO1lql6fwWyavVCXmJizj3tzJ9p4ov176uvxkJMwp4oQMBeRkVxGGRoQnK7suODcplyZ3h0Aq0e_Z5AnHnINnG1jBRTdKSnEWLId8"/></div>
-<div class="aspect-[4/5]"><img alt="Bouquet 2" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDX_uR-sPlCXF6XQMcFFFe4fykECXvnbgArnGxfkDd_dRVT5_hyY8O3_rKiSLwsTINXHXLMF_CskK0NEe0LC9BuWlMLJrILYx4U6NyR01hRkLLrY6KFNuWeElaQJEZqXqUp4g0fDa6qQE5ZHSDIhpzaeYdu14HxJxHnfEHZ4Dk6NiOpUI9ZWK-sUvnTl85l2d3HX0jiJI0r74aQUCX2dQgaY2ShuiNioMFPfww9wJmk8s72bJMVa8yt"/></div>
-<div class="aspect-[4/5]"><img alt="Bouquet 3" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDVDRR2fq1nkUFtnQPCefb-iELKODQsfiL2aFNN4jHihc4aTfmK0_R83nKuxOcGyptn_2dzBg0W9LaG0NXnSLjpA8U8k6cBVz8D2AzKr-GPrjgu89SI3B8gGMAYlljofSrfNBttG2PKaO760DJQhTxPf0MBeSeT6N2S24h--EHzD14rttSKOnFbMcVbdOocUxgEr2-qSHB_dGxfkOzl7nzATaqyqUmGnsaOSeGb8fU9t5vXDjl3D_tt"/></div>
+<div class="aspect-[4/5]"><img alt="Bouquet 1" class="w-full h-full object-cover" src="https://images.unsplash.com/photo-1508610048659-a06b669e3321?q=80&w=1600&auto=format&fit=crop"/></div>
+<div class="aspect-[4/5]"><img alt="Bouquet 2" class="w-full h-full object-cover" src="https://images.unsplash.com/photo-1525310072745-f49212b5ac6d?q=80&w=1600&auto=format&fit=crop"/></div>
+<div class="aspect-[4/5]"><img alt="Bouquet 3" class="w-full h-full object-cover" src="https://images.unsplash.com/photo-1519741497674-611481863552?q=80&w=1600&auto=format&fit=crop"/></div>
 </div>
 </section>
 <!-- Section 4: Ceremony Decoration -->
 <section class="py-section-padding bg-surface-container px-margin-mobile md:px-margin-desktop">
 <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter items-center max-w-container-max mx-auto">
 <div class="reveal-on-scroll order-2 md:order-1">
-<div class="aspect-square"><img alt="Ceremony decoration" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCdYO0I-y3FMLEn7LOJCM-H6HkUFttYLkG6olpGObtp_r7Vq-TUv23DXg99i1q63kuimwvs31lRTd1aWHTqAiB2AsKNLaeQwSq1sswrjAaZ-HSprSjbnjnyRiDkIi94rQVLgiubS9h3NkmhITcCMwdH2k1vvZCFQJc9aznhlDqFbgaNEMEocdxHENt07kL3UR-hoM0M0U59Caq9Wqaz-xxsO5EOvigA4CRRTOVYQGXBG-PKQMJYD9Gp"/></div>
+<div class="aspect-square"><img alt="Ceremony decoration" class="w-full h-full object-cover" src="https://images.unsplash.com/photo-1527061011665-3652c757a4d4?q=80&w=1600&auto=format&fit=crop"/></div>
 </div>
 <div class="reveal-on-scroll order-1 md:order-2 md:pl-12">
 <h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-primary mb-6">Ceremony Decoration</h2>
@@ -400,7 +443,7 @@
 <p class="font-body-md text-body-md text-on-surface-variant mb-8">From intimate tablescapes to grand hanging installations, we transform dining spaces into immersive floral experiences.</p>
 </div>
 <div class="reveal-on-scroll">
-<div class="aspect-[4/3]"><img alt="Reception styling" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAFbEc-WwSrzslTIgrLPzfcuScHyFNytYf_CQ69ok2yIHSmD38_rAeldAblfIdBkuSWtCjoUWUW2su7-Qz04a1hvMckx0dkJUiTz98wy1sgx7SOAPtmKqbPGCm6pp8qGqacxdKzQ4FJ09OTg8enW-C4mFDnJ7lGAg1qOY66olKwZMyOZSyjuGgKmzVlHlqFdEt8gOlmtKhkRgV40yzrZG8BGidrgbhbWXf_-GQeasKkH4ujliZudrON"/></div>
+<div class="aspect-[4/3]"><img alt="Reception styling" class="w-full h-full object-cover" src="https://images.unsplash.com/photo-1563241527-3004b7be0ffd?q=80&w=1600&auto=format&fit=crop"/></div>
 </div>
 </div>
 </section>
@@ -411,9 +454,9 @@
 <p class="font-body-md text-body-md text-on-surface-variant max-w-2xl mx-auto">Elevating corporate galas and private celebrations with sophisticated floral design.</p>
 </div>
 <div class="max-w-container-max mx-auto masonry-grid reveal-on-scroll">
-<div class="masonry-item"><img alt="Event decoration 1" class="w-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCib3lfbyRuQK1ru3A9BOtwxOIiTerCO105VKesvlYnf2UYp6MmwSB9xOEtNpXjPdMiMF-QztB7-J__T-bJIj3ReQ3vFYBKOBDoLU04MUMdgBKv4wMkeVc8GdyVJeILLEaAA92WPZLF6XdprgKldLrYVQDXFVfhrpUMprezqntpoKi4-EYoq3mmbhcKAV7k0ix1Lmg12xv6Ks4CSwi7x7gzXZm70N2HNBN-uPkFf6nXYWSpvTU-Z9EV"/></div>
-<div class="masonry-item"><img alt="Event decoration 2" class="w-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCviW79IXleuQMuvLMd4hMl6Cz-arJ8-rqrLPC02VB6hRdI_iEVT8ZdfaYmBL_ZQbFpG5IQbK3A0-Tjfm2YbXzK9QtK7s7QKDy5yIcUu4l6AxvuW313Q2RMnsQ5QzvewezlAupIIcRff7eDAVYz871Q9FAqZv4F_jLwVlaZrG-MTtnh8P6HGyeaEHhNpde8c2z48MEdxk_z7oPd6uhm1gzEUTvQ3usyOrTPP1UoRJbVaOCoGlnyvke-"/></div>
-<div class="masonry-item"><img alt="Event decoration 3" class="w-full object-cover organic-shadow" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBd39GHXY7-hQlnMlQuUd-7QG60FvoQdOgk4ee39NPWPCZ84Dpk3IMwRTBWjJoyj-Hk6riFRelAFVTnDFdYSBYQCRuu0NnFG6O_c5XGhN-mjm6i0P_0Yp58vXe22YZC0MqaGiNPS69sPq126fbcsqZqiR9dASAlp9xrQDDWBNtwvf5fkgrDYMIvuw8Hjz_l1yUawkSAHrJNl6NSXNB7JCZXvZ0hxFCLfBIAq5s8N9iT1AGo8KownXjG"/></div>
+<div class="masonry-item"><img alt="Event decoration 1" class="w-full object-cover" src="https://images.unsplash.com/photo-1535254973040-607b474cb50d?q=80&w=1600&auto=format&fit=crop"/></div>
+<div class="masonry-item"><img alt="Event decoration 2" class="w-full object-cover" src="https://images.unsplash.com/photo-1465495976277-4387d4b0b4c6?q=80&w=1600&auto=format&fit=crop"/></div>
+<div class="masonry-item"><img alt="Event decoration 3" class="w-full object-cover organic-shadow" src="https://images.unsplash.com/photo-1519741497674-611481863552?q=80&w=1600&auto=format&fit=crop"/></div>
 </div>
 </section>
 <!-- Section 7: Seasonal Collection -->
@@ -424,19 +467,57 @@
 <p class="font-body-md text-body-md text-on-surface-variant mb-8">Embracing the natural rhythm of the year with designs that highlight the best blooms of each season.</p>
 </div>
 <div class="md:col-span-7 reveal-on-scroll grid grid-cols-2 gap-4">
-<img alt="Seasonal 1" class="w-full aspect-square object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDLKLwOD07Xo_jHdLx_7xLdVCS9P9tudsvZ7lonIXwcXOSKCpCIXGUQ3xkdx77M1KjyTTcqnb2rVsOtn3Ea-iXOmsFLvL_bpz5TepZCFc83P8Msb0ZyIU54wZ_HTe2l2sq1ouOEr1dL8rvBNcigLS6pn3VmT26GKWgNoSicKvP8dEBvCSA19TzpCROvzLEPBLNkGCPmYOW24FfGjF3My_n-gMsFJtr5L5OIh-EC2s6kQdcsLIUdeGBJ"/>
-<img alt="Seasonal 2" class="w-full aspect-square object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAba7nykESjdfWaB-dG760n8oDv59JbijQp9Ojxz6YISQkwzdNvv1TvJYFUziHAdrM9fjmx8B3q-jmRZz4HsNZwoksiy6wvvBFX3ozw0r1WxIzMFAdyPAHRngVJcGW9i62Sl6RX0RfH4dDNbtmseQhbAcd8tlsjxg-WxwxbMOiHB3G3JqxvFcxlKglmp0Rwmo_yDGATFEupDQL3111JibDRWExQsry4NMPzu9gip5CrPZglhcuQruqi"/>
+<img alt="Seasonal 1" class="w-full aspect-square object-cover" src="https://images.unsplash.com/photo-1561181286-d3fee7d55364?q=80&w=1600&auto=format&fit=crop"/>
+<img alt="Seasonal 2" class="w-full aspect-square object-cover" src="https://images.unsplash.com/photo-1526047932273-341f2a7631f9?q=80&w=1600&auto=format&fit=crop"/>
 </div>
 </div>
 </section>
 <!-- Section 8: Behind the Scenes -->
 <section class="py-section-padding bg-surface-container-highest px-margin-mobile md:px-margin-desktop">
 <div class="max-w-container-max mx-auto text-center reveal-on-scroll">
-<h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-primary mb-12">Behind the Scenes</h2>
-<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
-<img alt="Behind scenes 1" class="w-full aspect-square object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDa3VKeLwhROIOIMD_zH-QSA3IAzzY8VzrgryhIzhk1NUckqIG7ZnAPNfnT08LvF2aw4_jK-xVl3TeHnSdlwZVdGgp9U2Rn3zEhAukwFg62OBdF2K4sPVlatfUVTkCtkOAqf-UHsLS8WTYp0e7yHbcqiqS_3VPF672HrNdk71CpdRSQi98GsP0r87y7RaDSK-NBXCZLoMkzliGr_yl9_MtVwbC8kC4cP-aPOeUnncmgrWkj06cU3gBR"/>
-<img alt="Behind scenes 2" class="w-full aspect-square object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCgTQbZTvGTxCV074KrurFz6bUNhRd1CgY2Ns-N8XakGTZUziqglC3k-J5ifyFcEzcyg5_fD6FFNGPuQLrdvGT_We6CgUrToTQYJlGzoDEVy5aiMyR84wn_cRBvbvwva6Jy1fs3lyTsUbZ1nsYnaLQS8zYKm_NHoZucoNnFMkcBeYgXiHuIFCVGND2KgMgxeKk2QFi0PkPt8Y9PqIcFW9qpOZZka0zw9MtP9bhNOl-ehe4GfFn6v4ZY"/>
-<img alt="Behind scenes 3" class="w-full aspect-square object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB80s4jXZzkTL4zFJFZU_1bjxgwBdY4mA0d47yhdWlvwAz8roUiYAyP9yIGch2n0vEUToVMIRRvm2TZPx6o-6G2YfpukpcLEQVHbbYHELFAjnbU4dDHHMviCUKqTYh9lhfY7FBdTIUzAzEvswX1Eq1fVkut-9B0lAGqzKlyDIDg9FZ-jWyhdXyjoU4u6jLIB4jcWmZ6JUKDVkwHZi0UPoQX6GSevv93BP4bUdzqJeqnQtXijm9C-dU5"/>
+<h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-primary mb-4">Behind the Scenes</h2>
+<div class="w-16 h-px bg-primary/30 mx-auto mb-6"></div>
+<p class="font-body-md text-on-surface-variant max-w-2xl mx-auto mb-12">A glimpse into our atelier process, from initial stem selection and conditioning to final on-site installation.</p>
+
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+    <!-- Card 1 -->
+    <div class="group relative overflow-hidden rounded-sm shadow-ambient border border-primary/20 bg-surface">
+        <div class="aspect-[4/5] overflow-hidden relative">
+            <img alt="Floral designer crafting bespoke arrangement in studio" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" src="https://images.unsplash.com/photo-1527061011665-3652c757a4d4?q=80&w=1200&auto=format&fit=crop"/>
+            <div class="absolute inset-0 bg-gradient-to-t from-black/85 via-black/30 to-transparent"></div>
+            <div class="absolute bottom-6 left-6 right-6 text-left text-white">
+                <span class="text-[10px] text-[#d4af37] font-label-sm uppercase tracking-widest block mb-1 font-semibold">Phase 01 • Atelier Craft</span>
+                <h3 class="font-headline-md text-xl mb-1 text-white">Studio Sculpting</h3>
+                <p class="text-xs text-white/80 font-light">Custom foam-free mechanics and hand-tailoring each focal stem.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="group relative overflow-hidden rounded-sm shadow-ambient border border-primary/20 bg-surface">
+        <div class="aspect-[4/5] overflow-hidden relative">
+            <img alt="Selecting and conditioning rare botanical stems" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" src="https://images.unsplash.com/photo-1591886960571-74d43a9d4166?q=80&w=1200&auto=format&fit=crop"/>
+            <div class="absolute inset-0 bg-gradient-to-t from-black/85 via-black/30 to-transparent"></div>
+            <div class="absolute bottom-6 left-6 right-6 text-left text-white">
+                <span class="text-[10px] text-[#d4af37] font-label-sm uppercase tracking-widest block mb-1 font-semibold">Phase 02 • Sourcing & Prep</span>
+                <h3 class="font-headline-md text-xl mb-1 text-white">Stem Conditioning</h3>
+                <p class="text-xs text-white/80 font-light">Artisanal flower hydration, ribbon binding, and color balancing.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="group relative overflow-hidden rounded-sm shadow-ambient border border-primary/20 bg-surface">
+        <div class="aspect-[4/5] overflow-hidden relative">
+            <img alt="On-site venue floral arch installation" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" src="https://images.unsplash.com/photo-1525310072745-f49212b5ac6d?q=80&w=1200&auto=format&fit=crop"/>
+            <div class="absolute inset-0 bg-gradient-to-t from-black/85 via-black/30 to-transparent"></div>
+            <div class="absolute bottom-6 left-6 right-6 text-left text-white">
+                <span class="text-[10px] text-[#d4af37] font-label-sm uppercase tracking-widest block mb-1 font-semibold">Phase 03 • Estate Setup</span>
+                <h3 class="font-headline-md text-xl mb-1 text-white">On-Site Rigging</h3>
+                <p class="text-xs text-white/80 font-light">Transforming ceremony altars and reception tables before guest arrival.</p>
+            </div>
+        </div>
+    </div>
 </div>
 </div>
 </section>
@@ -455,7 +536,7 @@
 <footer class="relative w-full overflow-hidden">
     <!-- Background Image with Overlay -->
     <div class="absolute inset-0 z-0">
-        <div class="w-full h-full bg-cover bg-center bg-fixed" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAESXC4SMK2VFhKELf6SmkJiZU4ZJ_yjgDjLZlA34N84BxSn99_luzZltUUTWlrxFH8jRJTwdR4A-mabLU017uZUXg4EEhejxfnPeK_XFEfxSokTLiKVZ3pt3hFfiA9-Gi2cM32Zb8FfaVNBo6tsRe2vLPwU4yKAjw0Cp3FHqOYwTQIdz9NTvJMdKOa1kdk7WuDLSyiR8MQ_K1LDLKm9Z-76QiHw5M_Lzt76exSzpwLgeSYdJchZnIL');"></div>
+        <div class="w-full h-full bg-cover bg-center bg-fixed" style="background-image: url('https://images.unsplash.com/photo-1519225421980-715cb0215aed?q=80&w=1600&auto=format&fit=crop');"></div>
         <div class="absolute inset-0 bg-gradient-to-t from-[#0b2013] via-[#0b2013]/95 to-[#0b2013]/70 mix-blend-multiply"></div>
         <!-- Extra dark gradient for readability -->
         <div class="absolute inset-0 bg-[#0b2013]/80"></div>
@@ -466,7 +547,46 @@
         <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10 lg:gap-12 mb-16">
             <!-- Brand Section -->
             <div class="lg:col-span-4 flex flex-col items-start">
-                <a href="index.html" class="font-display-lg text-[42px] sm:text-[48px] text-[#d4af37] mb-4 sm:mb-6 hover:opacity-80 transition-opacity leading-none">Floréa</a>
+                <a href="index.html" class="inline-flex items-center gap-3 font-display-lg text-[42px] sm:text-[48px] text-[#d4af37] mb-4 sm:mb-6 hover:opacity-85 transition-opacity leading-none group">
+    <svg class="w-10 h-10 sm:w-12 sm:h-12 shrink-0 transition-transform duration-500 group-hover:rotate-45" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+            <linearGradient id="floreaGoldFooter" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#F3E5AB" />
+                <stop offset="30%" stop-color="#D4AF37" />
+                <stop offset="70%" stop-color="#AA7C11" />
+                <stop offset="100%" stop-color="#735C00" />
+            </linearGradient>
+            <linearGradient id="floreaGoldLightFooter" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#FFF3C4" />
+                <stop offset="50%" stop-color="#E9C349" />
+                <stop offset="100%" stop-color="#D4AF37" />
+            </linearGradient>
+        </defs>
+        <circle cx="50" cy="50" r="46" stroke="url(#floreaGoldFooter)" stroke-width="1.5" stroke-dasharray="4 2" opacity="0.6"/>
+        <circle cx="50" cy="50" r="42" stroke="url(#floreaGoldFooter)" stroke-width="1"/>
+        <g transform="translate(50, 50)">
+            <path d="M 0 0 C -12 -18 -16 -34 0 -40 C 16 -34 12 -18 0 0 Z" fill="url(#floreaGoldFooter)" opacity="0.9"/>
+            <path d="M 0 0 C -12 -18 -16 -34 0 -40 C 16 -34 12 -18 0 0 Z" fill="url(#floreaGoldFooter)" opacity="0.9" transform="rotate(45)"/>
+            <path d="M 0 0 C -12 -18 -16 -34 0 -40 C 16 -34 12 -18 0 0 Z" fill="url(#floreaGoldFooter)" opacity="0.9" transform="rotate(90)"/>
+            <path d="M 0 0 C -12 -18 -16 -34 0 -40 C 16 -34 12 -18 0 0 Z" fill="url(#floreaGoldFooter)" opacity="0.9" transform="rotate(135)"/>
+            <path d="M 0 0 C -12 -18 -16 -34 0 -40 C 16 -34 12 -18 0 0 Z" fill="url(#floreaGoldFooter)" opacity="0.9" transform="rotate(180)"/>
+            <path d="M 0 0 C -12 -18 -16 -34 0 -40 C 16 -34 12 -18 0 0 Z" fill="url(#floreaGoldFooter)" opacity="0.9" transform="rotate(225)"/>
+            <path d="M 0 0 C -12 -18 -16 -34 0 -40 C 16 -34 12 -18 0 0 Z" fill="url(#floreaGoldFooter)" opacity="0.9" transform="rotate(270)"/>
+            <path d="M 0 0 C -12 -18 -16 -34 0 -40 C 16 -34 12 -18 0 0 Z" fill="url(#floreaGoldFooter)" opacity="0.9" transform="rotate(315)"/>
+            <path d="M 0 0 C -8 -12 -10 -24 0 -28 C 10 -24 8 -12 0 0 Z" fill="url(#floreaGoldLightFooter)" opacity="0.95" transform="rotate(22.5)"/>
+            <path d="M 0 0 C -8 -12 -10 -24 0 -28 C 10 -24 8 -12 0 0 Z" fill="url(#floreaGoldLightFooter)" opacity="0.95" transform="rotate(67.5)"/>
+            <path d="M 0 0 C -8 -12 -10 -24 0 -28 C 10 -24 8 -12 0 0 Z" fill="url(#floreaGoldLightFooter)" opacity="0.95" transform="rotate(112.5)"/>
+            <path d="M 0 0 C -8 -12 -10 -24 0 -28 C 10 -24 8 -12 0 0 Z" fill="url(#floreaGoldLightFooter)" opacity="0.95" transform="rotate(157.5)"/>
+            <path d="M 0 0 C -8 -12 -10 -24 0 -28 C 10 -24 8 -12 0 0 Z" fill="url(#floreaGoldLightFooter)" opacity="0.95" transform="rotate(202.5)"/>
+            <path d="M 0 0 C -8 -12 -10 -24 0 -28 C 10 -24 8 -12 0 0 Z" fill="url(#floreaGoldLightFooter)" opacity="0.95" transform="rotate(247.5)"/>
+            <path d="M 0 0 C -8 -12 -10 -24 0 -28 C 10 -24 8 -12 0 0 Z" fill="url(#floreaGoldLightFooter)" opacity="0.95" transform="rotate(292.5)"/>
+            <path d="M 0 0 C -8 -12 -10 -24 0 -28 C 10 -24 8 -12 0 0 Z" fill="url(#floreaGoldLightFooter)" opacity="0.95" transform="rotate(337.5)"/>
+            <circle cx="0" cy="0" r="7" fill="#0B2013" stroke="url(#floreaGoldFooter)" stroke-width="1.5"/>
+            <circle cx="0" cy="0" r="3.5" fill="url(#floreaGoldFooter)"/>
+        </g>
+    </svg>
+    <span>Floréa</span>
+</a>
                 <p class="font-body-sm text-[#b4cdb8] max-w-xs font-light leading-relaxed">
                     A boutique floral design studio specializing in editorial, romantically undone aesthetics for weddings of distinction.
                 </p>

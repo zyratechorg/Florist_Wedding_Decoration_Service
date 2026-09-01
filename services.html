@@ -155,7 +155,12 @@
   html.dark .text-secondary {
     color: #d0e9d4 !important;
   }
-  html.dark .text-on-surface-variant {
+    html.dark .text-on-tertiary-fixed-variant,
+  html.dark .text-on-secondary-container,
+  html.dark .text-on-surface-variant,
+  html.dark .text-tertiary,
+  html.dark .text-outline,
+  html.dark p:not(.text-white):not(.text-[#0b2013]) {
     color: #b4cdb8 !important;
   }
   html.dark .border-primary\/30, html.dark .border-primary-container\/30 {
@@ -218,19 +223,56 @@
 </head>
 <body class="bg-background text-on-background font-body-md selection:bg-primary-container selection:text-on-primary-container">
 <!-- TopNavBar -->
-<nav class="bg-white/70 backdrop-blur-md dark:bg-black/70 font-label-sm text-label-sm border-b border-primary/30 shadow-sm top-0 sticky z-50 transition-all duration-300" id="main-nav">
+<nav class="bg-white/70 backdrop-blur-md dark:bg-black/70 font-body-md border-b border-primary/30 shadow-sm top-0 sticky z-50 transition-all duration-300" id="main-nav">
 <div class="flex justify-between items-center w-full px-margin-mobile md:px-margin-desktop py-4 max-w-container-max mx-auto">
 <!-- Brand -->
-<a class="font-display-lg text-headline-md md:text-headline-md text-primary dark:text-primary-fixed tracking-widest uppercase no-underline hover:opacity-80 transition-opacity duration-300" href="index.html">
-                Floréa
-            </a>
+<a class="inline-flex items-center gap-3 font-display-lg text-headline-md md:text-headline-md text-primary dark:text-primary-fixed tracking-widest uppercase no-underline hover:opacity-85 transition-opacity duration-300 group" href="index.html">
+    <svg class="w-8 h-8 md:w-9 md:h-9 shrink-0 transition-transform duration-500 group-hover:rotate-45" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+            <linearGradient id="floreaGoldNav" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#F3E5AB" />
+                <stop offset="30%" stop-color="#D4AF37" />
+                <stop offset="70%" stop-color="#AA7C11" />
+                <stop offset="100%" stop-color="#735C00" />
+            </linearGradient>
+            <linearGradient id="floreaGoldLightNav" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#FFF3C4" />
+                <stop offset="50%" stop-color="#E9C349" />
+                <stop offset="100%" stop-color="#D4AF37" />
+            </linearGradient>
+        </defs>
+        <circle cx="50" cy="50" r="46" stroke="url(#floreaGoldNav)" stroke-width="1.5" stroke-dasharray="4 2" opacity="0.6"/>
+        <circle cx="50" cy="50" r="42" stroke="url(#floreaGoldNav)" stroke-width="1"/>
+        <g transform="translate(50, 50)">
+            <path d="M 0 0 C -12 -18 -16 -34 0 -40 C 16 -34 12 -18 0 0 Z" fill="url(#floreaGoldNav)" opacity="0.9"/>
+            <path d="M 0 0 C -12 -18 -16 -34 0 -40 C 16 -34 12 -18 0 0 Z" fill="url(#floreaGoldNav)" opacity="0.9" transform="rotate(45)"/>
+            <path d="M 0 0 C -12 -18 -16 -34 0 -40 C 16 -34 12 -18 0 0 Z" fill="url(#floreaGoldNav)" opacity="0.9" transform="rotate(90)"/>
+            <path d="M 0 0 C -12 -18 -16 -34 0 -40 C 16 -34 12 -18 0 0 Z" fill="url(#floreaGoldNav)" opacity="0.9" transform="rotate(135)"/>
+            <path d="M 0 0 C -12 -18 -16 -34 0 -40 C 16 -34 12 -18 0 0 Z" fill="url(#floreaGoldNav)" opacity="0.9" transform="rotate(180)"/>
+            <path d="M 0 0 C -12 -18 -16 -34 0 -40 C 16 -34 12 -18 0 0 Z" fill="url(#floreaGoldNav)" opacity="0.9" transform="rotate(225)"/>
+            <path d="M 0 0 C -12 -18 -16 -34 0 -40 C 16 -34 12 -18 0 0 Z" fill="url(#floreaGoldNav)" opacity="0.9" transform="rotate(270)"/>
+            <path d="M 0 0 C -12 -18 -16 -34 0 -40 C 16 -34 12 -18 0 0 Z" fill="url(#floreaGoldNav)" opacity="0.9" transform="rotate(315)"/>
+            <path d="M 0 0 C -8 -12 -10 -24 0 -28 C 10 -24 8 -12 0 0 Z" fill="url(#floreaGoldLightNav)" opacity="0.95" transform="rotate(22.5)"/>
+            <path d="M 0 0 C -8 -12 -10 -24 0 -28 C 10 -24 8 -12 0 0 Z" fill="url(#floreaGoldLightNav)" opacity="0.95" transform="rotate(67.5)"/>
+            <path d="M 0 0 C -8 -12 -10 -24 0 -28 C 10 -24 8 -12 0 0 Z" fill="url(#floreaGoldLightNav)" opacity="0.95" transform="rotate(112.5)"/>
+            <path d="M 0 0 C -8 -12 -10 -24 0 -28 C 10 -24 8 -12 0 0 Z" fill="url(#floreaGoldLightNav)" opacity="0.95" transform="rotate(157.5)"/>
+            <path d="M 0 0 C -8 -12 -10 -24 0 -28 C 10 -24 8 -12 0 0 Z" fill="url(#floreaGoldLightNav)" opacity="0.95" transform="rotate(202.5)"/>
+            <path d="M 0 0 C -8 -12 -10 -24 0 -28 C 10 -24 8 -12 0 0 Z" fill="url(#floreaGoldLightNav)" opacity="0.95" transform="rotate(247.5)"/>
+            <path d="M 0 0 C -8 -12 -10 -24 0 -28 C 10 -24 8 -12 0 0 Z" fill="url(#floreaGoldLightNav)" opacity="0.95" transform="rotate(292.5)"/>
+            <path d="M 0 0 C -8 -12 -10 -24 0 -28 C 10 -24 8 -12 0 0 Z" fill="url(#floreaGoldLightNav)" opacity="0.95" transform="rotate(337.5)"/>
+            <circle cx="0" cy="0" r="7" fill="#0B2013" stroke="url(#floreaGoldNav)" stroke-width="1.5"/>
+            <circle cx="0" cy="0" r="3.5" fill="url(#floreaGoldNav)"/>
+        </g>
+    </svg>
+    <span>Floréa</span>
+</a>
 <!-- Nav Links (Desktop) -->
 <div class="hidden xl:flex gap-8 items-center">
-    <a class="text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-colors hover:opacity-80 duration-300" href="index.html">Home</a>
-    <a class="text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-colors hover:opacity-80 duration-300" href="home2.html">Alternative Home</a>
-    <a class="text-primary dark:text-primary-fixed border-b border-primary dark:border-primary-fixed pb-1 font-bold hover:opacity-80 transition-all duration-300 scale-95" href="services.html">Services</a>
-    <a class="text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-colors hover:opacity-80 duration-300" href="gallery.html">Gallery</a>
-    <a class="text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed transition-colors hover:opacity-80 duration-300" href="blog.html">Blog</a>
+    <a class="text-[15px] xl:text-[16px] font-medium text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed tracking-wide transition-colors hover:opacity-80 duration-300" href="index.html">Home</a>
+    <a class="text-[15px] xl:text-[16px] font-medium text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed tracking-wide transition-colors hover:opacity-80 duration-300" href="home2.html">Alternative Home</a>
+    <a class="text-[15px] xl:text-[16px] font-bold text-primary dark:text-primary-fixed border-b-2 border-primary dark:border-primary-fixed pb-1 tracking-wide hover:opacity-80 transition-all duration-300" href="services.html">Services</a>
+    <a class="text-[15px] xl:text-[16px] font-medium text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed tracking-wide transition-colors hover:opacity-80 duration-300" href="gallery.html">Gallery</a>
+    <a class="text-[15px] xl:text-[16px] font-medium text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-primary-fixed tracking-wide transition-colors hover:opacity-80 duration-300" href="blog.html">Blog</a>
 </div>
 <!-- Trailing Actions & Toggles -->
 <div class="hidden xl:flex items-center gap-4">
@@ -255,30 +297,30 @@
 </div>
 </nav>
 <!-- Hero Section -->
-<section class="relative h-[819px] flex items-center justify-center overflow-hidden bg-black">
+<section class="relative min-h-[80vh] md:min-h-[85vh] flex items-center justify-center py-24 md:py-32 px-margin-mobile md:px-margin-desktop overflow-hidden bg-black">
 <div class="absolute inset-0 z-0">
-<div class="w-full h-full bg-cover bg-center" data-alt="A sunlit 4K high-end floral design studio illuminated with natural light and rare garden blooms." style="background-image: url('https://images.unsplash.com/photo-1561181286-d3fee7d55364?q=80&w=2560&auto=format&fit=crop')"></div>
+<div class="w-full h-full bg-cover bg-center opacity-70" data-alt="A sunlit 4K high-end floral design studio illuminated with natural light and rare garden blooms." style="background-image: url('https://images.unsplash.com/photo-1561181286-d3fee7d55364?q=80&w=2560&auto=format&fit=crop')"></div>
 <!-- High contrast dark gradient backdrop -->
 <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/60 to-black/65"></div>
 </div>
-<div class="relative z-10 text-center px-margin-mobile md:px-margin-desktop max-w-4xl mx-auto fade-in-up">
-<h1 class="font-display-lg text-4xl sm:text-6xl md:text-7xl text-white font-serif mb-6 drop-shadow-2xl leading-tight">Our Floral Artistry</h1>
-<p class="font-body-lg text-lg md:text-2xl text-white/95 max-w-2xl mx-auto drop-shadow-lg font-medium leading-relaxed">
-                    Meticulously curated designs tailored to elevate your most cherished moments. 
-                    We blend classical luxury with modern, organic sensibilities.
-                </p>
+<div class="relative z-10 max-w-4xl mx-auto text-center px-4 fade-in-up">
+<span class="inline-block font-label-sm text-xs sm:text-sm text-[#d4af37] uppercase tracking-[0.25em] px-4 py-1.5 rounded-full border border-[#d4af37]/30 bg-black/50 backdrop-blur-md mb-6 font-semibold">Atelier Offerings</span>
+<h1 class="font-display-lg text-4xl sm:text-6xl md:text-7xl lg:text-8xl text-white font-serif mb-6 drop-shadow-2xl leading-tight">Our Floral Artistry</h1>
+<p class="font-body-lg text-lg sm:text-xl md:text-2xl text-white/95 max-w-2xl mx-auto drop-shadow-lg font-light leading-relaxed">
+    Meticulously curated designs tailored to elevate your most cherished moments. We blend classical luxury with modern, organic sensibilities.
+</p>
 </div>
 </section>
 <!-- Section 1: All Floral Services -->
 <section class="py-section-padding px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
 <div class="text-center mb-16 fade-in-up">
-<h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-secondary mb-4">Curated Offerings</h2>
+<h2 class="font-headline-lg text-3xl sm:text-4xl md:text-5xl font-serif text-primary dark:text-primary-fixed mb-4 leading-tight">Curated Offerings</h2>
 <div class="h-px w-24 bg-primary-container mx-auto opacity-30"></div>
 </div>
 <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter">
 <!-- Service Card 1 -->
 <div class="group relative overflow-hidden bg-surface-container-low organic-shadow fade-in-up stagger-1 h-[400px]">
-<img class="w-full h-2/3 object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A minimalist, elegant wedding floral arrangement featuring white orchids and subtle greenery in a clear glass vase, set against a pristine cream background. High-fashion lighting, showcasing the delicate textures." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAMVov_yKhJJwoz_e9q3adPMbwUIAPDitJwNHLDVLfmbN_KYD9spZhY9DfUz_ZJHCne1p2TFx7UfwE02u6tlAlyvMeEB4dfrmK7KJWd38rZsINzTQR9CP0E02BOZcsIV_hdJsjwJ_-kFQgbJtvqbSlHJ6QlADcFY0152yOyiTe8ABPD0oJ_ezRCE7GOPEy2Ta37pyPIVl0h0KoKUKrFEdP924vS1gpRE1wDMHITC_imPdjP9cIjEVC0"/>
+<img class="w-full h-2/3 object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A minimalist, elegant wedding floral arrangement featuring white orchids and subtle greenery in a clear glass vase, set against a pristine cream background. High-fashion lighting, showcasing the delicate textures." src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?q=80&w=1600&auto=format&fit=crop"/>
 <div class="absolute bottom-0 w-full p-6 bg-surface-container-lowest/90 backdrop-blur-sm border-t border-primary-container/30">
 <h3 class="font-headline-md text-body-lg md:text-headline-md text-secondary mb-2">Weddings</h3>
 <p class="font-body-md text-body-md text-on-surface-variant line-clamp-2">Bespoke botanical styling for your timeless celebration.</p>
@@ -286,7 +328,7 @@
 </div>
 <!-- Service Card 2 -->
 <div class="group relative overflow-hidden bg-surface-container-low organic-shadow fade-in-up stagger-2 h-[400px]">
-<img class="w-full h-2/3 object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A highly stylized corporate event table setting with a low, modern floral centerpiece consisting of striking structural anthuriums and dark foliage on a matte black table. Editorial, moody, sophisticated." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAODmHWRHzWOg1U6RxVEd0y5A1pFNX0uWyHl6xZmPtlQ_gfrfiBh_x-2qUPUYS5tKW0bmiMjEYrGcN5NkLWJbT9FSIGH1rH3dXf8FopElkTpYXotzhFw3ZJJ_c4nhaMnQP1PgRQBoi3Iswv3tmAEC0BHInunKR6gITLJMOxKZcsaJOK4gUq_ngvwGc3CVDdOIRlMcB3PkhaFNOFXTQuxV6ot1HvapS6WFik99ul30Fa97uighhoeyEZ"/>
+<img class="w-full h-2/3 object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A highly stylized corporate event table setting with a low, modern floral centerpiece consisting of striking structural anthuriums and dark foliage on a matte black table. Editorial, moody, sophisticated." src="https://images.unsplash.com/photo-1507504031003-b417219a0fde?q=80&w=1600&auto=format&fit=crop"/>
 <div class="absolute bottom-0 w-full p-6 bg-surface-container-lowest/90 backdrop-blur-sm border-t border-primary-container/30">
 <h3 class="font-headline-md text-body-lg md:text-headline-md text-secondary mb-2">Corporate</h3>
 <p class="font-body-md text-body-md text-on-surface-variant line-clamp-2">Elevated installations for professional environments.</p>
@@ -294,7 +336,7 @@
 </div>
 <!-- Service Card 3 -->
 <div class="group relative overflow-hidden bg-surface-container-low organic-shadow fade-in-up stagger-3 h-[400px]">
-<img class="w-full h-2/3 object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A luxurious private dinner party setup under a canopy of draped fabric, featuring cascading floral installations of wild vines and cream roses hanging above an intimate table setting. Soft, romantic ambient lighting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCx7Y1NLb6050OO_G_JmKiPot8PI8tqqa7QM72_WVmbKiGCHiGmqX9gmhE9fXzNfIeBiHZR9phi2DWtcspjcvyc8p8ljkq_-p9Kl4XDZ7udf8dZGeK3Qf7s8P9L4LJAabdNVH_oNii11nXO99T0ai1IQrFSYH-xAby4EtP6RAGzSmQZgSUtcUr6TLRN4f8qegW6n_O2Vv_kf7SvvpVMO7shp-n3qtS-W5AiTcpDnN3458wMpkls-4XR"/>
+<img class="w-full h-2/3 object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A luxurious private dinner party setup under a canopy of draped fabric, featuring cascading floral installations of wild vines and cream roses hanging above an intimate table setting. Soft, romantic ambient lighting." src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?q=80&w=1600&auto=format&fit=crop"/>
 <div class="absolute bottom-0 w-full p-6 bg-surface-container-lowest/90 backdrop-blur-sm border-t border-primary-container/30">
 <h3 class="font-headline-md text-body-lg md:text-headline-md text-secondary mb-2">Events</h3>
 <p class="font-body-md text-body-md text-on-surface-variant line-clamp-2">Atmospheric designs for intimate gatherings and grand galas.</p>
@@ -302,7 +344,7 @@
 </div>
 <!-- Service Card 4 -->
 <div class="group relative overflow-hidden bg-surface-container-low organic-shadow fade-in-up stagger-4 h-[400px]">
-<img class="w-full h-2/3 object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A close-up of hands carefully tying a silk ribbon around a small, exquisite bespoke bouquet of rare seasonal blooms in a light, airy studio setting. Focus on craftsmanship and delicate details." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDR75R2hfKgPmsIRUdLlEkaAmi3V9dCFHB_nS7WrcNUWAUJOqKuMJkou7EmJSsv3c9M2tyPfQPtUB00r6vjaSM7UoqD74u6XJZNPCypJU3vwNwhp3JmmJdceXi_0HPvVkO9oA--4ppTqEsKZrw9w9VReda8xUu8DF1TAAiKCbTxJmtemGBOBR6XNN3VhwAwkvWa4AqksaVb5_PoCTX8-_RhB3lEFblGKHdKNHE9HI_mxEnpRZkkrSzo"/>
+<img class="w-full h-2/3 object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A close-up of hands carefully tying a silk ribbon around a small, exquisite bespoke bouquet of rare seasonal blooms in a light, airy studio setting. Focus on craftsmanship and delicate details." src="https://images.unsplash.com/photo-1591886960571-74d43a9d4166?q=80&w=1600&auto=format&fit=crop"/>
 <div class="absolute bottom-0 w-full p-6 bg-surface-container-lowest/90 backdrop-blur-sm border-t border-primary-container/30">
 <h3 class="font-headline-md text-body-lg md:text-headline-md text-secondary mb-2">Bespoke</h3>
 <p class="font-body-md text-body-md text-on-surface-variant line-clamp-2">Custom creations for daily delivery or special gifting.</p>
@@ -316,17 +358,17 @@
 <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter items-center">
 <div class="lg:col-span-5 lg:col-start-2 fade-in-up">
 <div class="relative w-full aspect-[3/4]">
-<img class="w-full h-full object-cover shadow-sm" data-alt="A stunning, loosely structured bridal bouquet" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDVpCvza-Cc_VXeDTDtTM9FMAR2_r0ywC0f2UoRsFzpYXo4bQxKlKNOiPNIjFk5XPBwNS54GxVrqLu_xvJJxWE1D9pPPNT31KfhU7Xf_Xeu-ujzqVcmNRfCYg33vxpTKhQlj1SdRTCFG7vgFzqKWT3pAzRWLIViiYMno9V6zSRbCUuR0zj7ptMUePRpG7PrMRWQ33NA0iHjHSFSaXVXr5YSkbE8sFewOxTcflWxh20TlQH9hsC4ex5I"/>
+<img class="w-full h-full object-cover shadow-sm" data-alt="A stunning, loosely structured bridal bouquet" src="https://images.unsplash.com/photo-1519741497674-611481863552?q=80&w=1600&auto=format&fit=crop"/>
 <div class="absolute -bottom-6 -right-6 w-32 h-32 border border-primary-container/40 z-[-1] hidden md:block"></div>
 </div>
 </div>
 <div class="lg:col-span-5 lg:col-start-8 fade-in-up mt-12 lg:mt-0">
 <span class="font-label-sm text-label-sm text-primary uppercase tracking-widest mb-4 block">The Signature Piece</span>
-<h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-secondary mb-6">Bridal Bouquet Design</h2>
-<p class="font-body-lg text-body-lg text-on-surface-variant mb-6">
+<h2 class="font-headline-lg text-3xl sm:text-4xl md:text-5xl font-serif text-primary dark:text-primary-fixed mb-6 leading-tight">Bridal Bouquet Design</h2>
+<p class="font-body-lg text-base sm:text-lg text-on-surface-variant dark:text-surface-variant leading-relaxed mb-6 font-light">
                             The bridal bouquet is the emotional centerpiece of your floral story. We approach each bouquet as a unique sculptural work, balancing shape, texture, and movement to complement your silhouette perfectly.
                         </p>
-<p class="font-body-md text-body-md text-on-surface-variant mb-8">
+<p class="font-body-md text-base sm:text-lg text-on-surface-variant dark:text-surface-variant leading-relaxed mb-8 font-light">
                             Using only the most premium, ethically sourced blooms, we focus on organic, loose structures that feel both effortlessly natural and meticulously designed. From the initial stem selection to the final hand-dyed silk ribbon binding, every detail is considered.
                         </p>
 <a class="inline-flex items-center space-x-2 text-primary hover:text-secondary transition-colors font-label-sm text-label-sm uppercase tracking-widest border-b border-primary-container/30 pb-1 hover:border-secondary" href="#">
@@ -343,11 +385,11 @@
 <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter items-center">
 <div class="lg:col-span-5 lg:col-start-2 fade-in-up mt-12 lg:mt-0 order-2 lg:order-1">
 <span class="font-label-sm text-label-sm text-primary uppercase tracking-widest mb-4 block">Complete Vision</span>
-<h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-secondary mb-6">Wedding Decoration</h2>
-<p class="font-body-lg text-body-lg text-on-surface-variant mb-6">
+<h2 class="font-headline-lg text-3xl sm:text-4xl md:text-5xl font-serif text-primary dark:text-primary-fixed mb-6 leading-tight">Wedding Decoration</h2>
+<p class="font-body-lg text-base sm:text-lg text-on-surface-variant dark:text-surface-variant leading-relaxed mb-6 font-light">
                             Transforming your chosen venue into an immersive botanical experience. Our comprehensive wedding decoration service covers every visual touchpoint of your day.
                         </p>
-<p class="font-body-md text-body-md text-on-surface-variant mb-8">
+<p class="font-body-md text-base sm:text-lg text-on-surface-variant dark:text-surface-variant leading-relaxed mb-8 font-light">
                             From welcoming arrangements that set the tone, to grand staircase cascades and delicate powder room details, we ensure a cohesive floral narrative weaves through your entire celebration, reflecting your unique aesthetic and love story.
                         </p>
 <a class="inline-flex items-center space-x-2 text-primary hover:text-secondary transition-colors font-label-sm text-label-sm uppercase tracking-widest border-b border-primary-container/30 pb-1 hover:border-secondary" href="#">
@@ -357,7 +399,7 @@
 </div>
 <div class="lg:col-span-5 lg:col-start-8 fade-in-up order-1 lg:order-2">
 <div class="relative w-full aspect-[3/4]">
-<img class="w-full h-full object-cover shadow-sm" data-alt="Elegant wedding venue decorated with lush floral arrangements" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDHyD47sxFzdeyLHnrYDcu7z7-rr2oMD4WrOphHUVAW_PFGvBHkn-racrZsblUInATgr63JVGcm7y0wFnWrRATCMDJ41y7MZ3stjMLcy-WJIxp_npvxCQuU7kai5ZV4eSVse-b6tvfDATSZE3gpWQIzYaHG0bNcv8w2cq5jZzLIQs_QNwq5SXP7nNVASp7XV-4f0QSR4FkNOzBYg-EH1kx63gCtwnGdLy8RbQv28IlFJy90JJCBddAL"/>
+<img class="w-full h-full object-cover shadow-sm" data-alt="Elegant wedding venue decorated with lush floral arrangements" src="https://images.unsplash.com/photo-1526047932273-341f2a7631f9?q=80&w=1600&auto=format&fit=crop"/>
 <div class="absolute -bottom-6 -left-6 w-32 h-32 border border-primary-container/40 z-[-1] hidden md:block"></div>
 </div>
 </div>
@@ -370,17 +412,17 @@
 <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter items-center">
 <div class="lg:col-span-5 lg:col-start-2 fade-in-up">
 <div class="relative w-full aspect-[3/4]">
-<img class="w-full h-full object-cover shadow-sm" data-alt="Breathtaking floral arch at an outdoor wedding ceremony" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBNj2nocSv00bgl7okbSFRCyDng4qy39ezUd6FPsRG73osHIbLStr1uoyyFRqpjIaymnaxr3yfED9q5bsKSxcSY38QxwN7Ew8RYgJsFy6YLMkgWnRcM35hiHR_Z9r9n5mTcKsidhc8QXO43IBCuwPB0BvsnEZctUumXrscchJF41ZIBw2duaJ5pahj3B9TYV-NwcJcfNf8BvjDtoxAkKNS9rVBtf4f0pntWz4jAkvFaCyT3vC9cULvQ"/>
+<img class="w-full h-full object-cover shadow-sm" data-alt="Breathtaking floral arch at an outdoor wedding ceremony" src="https://images.unsplash.com/photo-1465495976277-4387d4b0b4c6?q=80&w=1600&auto=format&fit=crop"/>
 <div class="absolute -bottom-6 -right-6 w-32 h-32 border border-primary-container/40 z-[-1] hidden md:block"></div>
 </div>
 </div>
 <div class="lg:col-span-5 lg:col-start-8 fade-in-up mt-12 lg:mt-0">
 <span class="font-label-sm text-label-sm text-primary uppercase tracking-widest mb-4 block">The Altar</span>
-<h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-secondary mb-6">Floral Arch &amp; Ceremony Styling</h2>
-<p class="font-body-lg text-body-lg text-on-surface-variant mb-6">
+<h2 class="font-headline-lg text-3xl sm:text-4xl md:text-5xl font-serif text-primary dark:text-primary-fixed mb-6 leading-tight">Floral Arch &amp; Ceremony Styling</h2>
+<p class="font-body-lg text-base sm:text-lg text-on-surface-variant dark:text-surface-variant leading-relaxed mb-6 font-light">
                             Frame the moment you say "I do" with structural masterpieces that blend seamlessly with your surroundings, whether it's a historic chapel or a sunlit garden.
                         </p>
-<p class="font-body-md text-body-md text-on-surface-variant mb-8">
+<p class="font-body-md text-base sm:text-lg text-on-surface-variant dark:text-surface-variant leading-relaxed mb-8 font-light">
                             We design custom arches, deconstructed pillars, meadow aisles, and statement urns that create a sacred, beautiful focal point for your vows, utilizing seasonal branches, trailing vines, and abundant blooms.
                         </p>
 <a class="inline-flex items-center space-x-2 text-primary hover:text-secondary transition-colors font-label-sm text-label-sm uppercase tracking-widest border-b border-primary-container/30 pb-1 hover:border-secondary" href="#">
@@ -397,11 +439,11 @@
 <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter items-center">
 <div class="lg:col-span-5 lg:col-start-2 fade-in-up mt-12 lg:mt-0 order-2 lg:order-1">
 <span class="font-label-sm text-label-sm text-primary uppercase tracking-widest mb-4 block">The Celebration</span>
-<h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-secondary mb-6">Reception &amp; Table Styling</h2>
-<p class="font-body-lg text-body-lg text-on-surface-variant mb-6">
+<h2 class="font-headline-lg text-3xl sm:text-4xl md:text-5xl font-serif text-primary dark:text-primary-fixed mb-6 leading-tight">Reception &amp; Table Styling</h2>
+<p class="font-body-lg text-base sm:text-lg text-on-surface-variant dark:text-surface-variant leading-relaxed mb-6 font-light">
                             Elevate the dining experience with textural tablescapes and overhead installations that invite guests into a curated world of beauty and romance.
                         </p>
-<p class="font-body-md text-body-md text-on-surface-variant mb-8">
+<p class="font-body-md text-base sm:text-lg text-on-surface-variant dark:text-surface-variant leading-relaxed mb-8 font-light">
                             From low, sprawling centerpieces encouraging conversation, to dramatic suspended floral clouds, we harmonize flowers with premium linens, taper candles, and elegant tableware to create an unforgettable atmosphere.
                         </p>
 <a class="inline-flex items-center space-x-2 text-primary hover:text-secondary transition-colors font-label-sm text-label-sm uppercase tracking-widest border-b border-primary-container/30 pb-1 hover:border-secondary" href="#">
@@ -411,7 +453,7 @@
 </div>
 <div class="lg:col-span-5 lg:col-start-8 fade-in-up order-1 lg:order-2">
 <div class="relative w-full aspect-[3/4]">
-<img class="w-full h-full object-cover shadow-sm" data-alt="Luxurious wedding reception table setting with floral centerpieces" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDJnEksNQ_hKswR3AFFrGaRjMZ-gcTcuL-oMR-YxVY_nGXZti9Nr9JRQGrvDE0M2pFrmvSyfPz8UOnww4YO77CHczRpapJxhR3E08OFQVI7N2Nro_w4IxtjNwb0wIIpiKyxokN45qnlPPDEOS3IPnR4wZv_3CoX0Y4frQqwsEEyf4ONMurDl3orIQ31gddqxzhObezN6tGjvOfZA9hzg8g5gsh12ArrMPun316FGIbgkb0DqyrF27Xe"/>
+<img class="w-full h-full object-cover shadow-sm" data-alt="Luxurious wedding reception table setting with floral centerpieces" src="https://images.unsplash.com/photo-1563241527-3004b7be0ffd?q=80&w=1600&auto=format&fit=crop"/>
 <div class="absolute -bottom-6 -left-6 w-32 h-32 border border-primary-container/40 z-[-1] hidden md:block"></div>
 </div>
 </div>
@@ -424,17 +466,17 @@
 <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter items-center">
 <div class="lg:col-span-5 lg:col-start-2 fade-in-up">
 <div class="relative w-full aspect-[3/4]">
-<img class="w-full h-full object-cover shadow-sm" data-alt="Chic floral arrangement for a corporate or private event" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCTBbKLLH0ZznpQOGdpteaClYnRZR_d8wQTPK5RRK88YtLZjBh_zEVZV9yE4YpLBY5fTwGCLR0XdhcXp-cUdMBKa5m14mn_aRHLpEBVfs-vBT0bsi3Qt4JB3YKvIXbdGT86pJq4EuvgjVRqBJtp056XEBqkL8U-BKH6QwY-gPiOSwBmIgasrB8Mn5uaUuMcJYcxDnBDRILQUi-zfQt3Cnb3PzAPFWYxhF56Q47OC1gJ7hNa6nnueSd4"/>
+<img class="w-full h-full object-cover shadow-sm" data-alt="Chic floral arrangement for a corporate or private event" src="https://images.unsplash.com/photo-1535254973040-607b474cb50d?q=80&w=1600&auto=format&fit=crop"/>
 <div class="absolute -bottom-6 -right-6 w-32 h-32 border border-primary-container/40 z-[-1] hidden md:block"></div>
 </div>
 </div>
 <div class="lg:col-span-5 lg:col-start-8 fade-in-up mt-12 lg:mt-0">
 <span class="font-label-sm text-label-sm text-primary uppercase tracking-widest mb-4 block">Beyond Weddings</span>
-<h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-secondary mb-6">Private &amp; Corporate Events</h2>
-<p class="font-body-lg text-body-lg text-on-surface-variant mb-6">
+<h2 class="font-headline-lg text-3xl sm:text-4xl md:text-5xl font-serif text-primary dark:text-primary-fixed mb-6 leading-tight">Private &amp; Corporate Events</h2>
+<p class="font-body-lg text-base sm:text-lg text-on-surface-variant dark:text-surface-variant leading-relaxed mb-6 font-light">
                             Striking floral architecture designed to impress, whether you are hosting an intimate milestone dinner or a grand corporate gala.
                         </p>
-<p class="font-body-md text-body-md text-on-surface-variant mb-8">
+<p class="font-body-md text-base sm:text-lg text-on-surface-variant dark:text-surface-variant leading-relaxed mb-8 font-light">
                             We translate brand identities and personal themes into sophisticated botanical installations. Our event services include entrance features, stage styling, bar arrangements, and immersive photo backdrops that captivate your guests.
                         </p>
 <a class="inline-flex items-center space-x-2 text-primary hover:text-secondary transition-colors font-label-sm text-label-sm uppercase tracking-widest border-b border-primary-container/30 pb-1 hover:border-secondary" href="#">
@@ -451,11 +493,11 @@
 <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter items-center">
 <div class="lg:col-span-5 lg:col-start-2 fade-in-up mt-12 lg:mt-0 order-2 lg:order-1">
 <span class="font-label-sm text-label-sm text-primary uppercase tracking-widest mb-4 block">Nature's Rhythm</span>
-<h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-secondary mb-6">Seasonal Floral Design</h2>
-<p class="font-body-lg text-body-lg text-on-surface-variant mb-6">
+<h2 class="font-headline-lg text-3xl sm:text-4xl md:text-5xl font-serif text-primary dark:text-primary-fixed mb-6 leading-tight">Seasonal Floral Design</h2>
+<p class="font-body-lg text-base sm:text-lg text-on-surface-variant dark:text-surface-variant leading-relaxed mb-6 font-light">
                             Embracing the fleeting beauty of each season, our designs highlight the finest blooms available at their absolute peak of perfection.
                         </p>
-<p class="font-body-md text-body-md text-on-surface-variant mb-8">
+<p class="font-body-md text-base sm:text-lg text-on-surface-variant dark:text-surface-variant leading-relaxed mb-8 font-light">
                             We prioritize locally grown and thoughtfully sourced flowers, allowing the natural curve of a stem or the unique texture of a seasonal branch to dictate the organic flow of our arrangements. Perfect for editorial shoots, home installations, or boutique styling.
                         </p>
 <a class="inline-flex items-center space-x-2 text-primary hover:text-secondary transition-colors font-label-sm text-label-sm uppercase tracking-widest border-b border-primary-container/30 pb-1 hover:border-secondary" href="#">
@@ -465,7 +507,7 @@
 </div>
 <div class="lg:col-span-5 lg:col-start-8 fade-in-up order-1 lg:order-2">
 <div class="relative w-full aspect-[3/4]">
-<img class="w-full h-full object-cover shadow-sm" data-alt="A beautiful assortment of vibrant, seasonal spring flowers" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDePAMhYwiq2FmxeUuwho62qkm8IKVlbT05HGIJjgHVCveMMHhUSAKxOqIzmah7KAW9hj7S-hiZuCkqYTipwId6TOlc7NXs8v0qWWfakpwv9jdWScQN04EK8AflLRatyMKvnMyq76pFTtlf7HLm8pBlpDmaB_Vc7-qqQfZGAaf-C_dXxW4ncrqWtzvtuQcWNRoubMdM93x39lkxLaWuBvoS6s7LVflzKesvGYiExKywGquV6c-YoUkz"/>
+<img class="w-full h-full object-cover shadow-sm" data-alt="A beautiful assortment of vibrant, seasonal spring flowers" src="https://images.unsplash.com/photo-1527061011665-3652c757a4d4?q=80&w=1600&auto=format&fit=crop"/>
 <div class="absolute -bottom-6 -left-6 w-32 h-32 border border-primary-container/40 z-[-1] hidden md:block"></div>
 </div>
 </div>
@@ -477,7 +519,7 @@
 <div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
 <div class="text-center mb-16 fade-in-up">
 <span class="font-label-sm text-label-sm text-primary uppercase tracking-widest mb-4 block">The Journey</span>
-<h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-secondary mb-4">Our Creative Process</h2>
+<h2 class="font-headline-lg text-3xl sm:text-4xl md:text-5xl font-serif text-primary dark:text-primary-fixed mb-4 leading-tight">Our Creative Process</h2>
 <div class="h-px w-24 bg-primary-container mx-auto opacity-30"></div>
 </div>
 <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
@@ -485,29 +527,29 @@
 <div class="w-16 h-16 rounded-full bg-surface-container-low flex items-center justify-center mx-auto mb-6 border border-primary/20 text-primary">
 <span class="material-symbols-outlined text-3xl" style="font-variation-settings: 'FILL' 0;">forum</span>
 </div>
-<h3 class="font-headline-md text-body-lg text-secondary mb-3">1. Consultation</h3>
-<p class="font-body-md text-on-surface-variant">An in-depth conversation to understand your vision, aesthetic, and the mood you wish to create.</p>
+<h3 class="font-headline-md text-xl font-serif text-primary dark:text-primary-fixed mb-3">1. Consultation</h3>
+<p class="font-body-md text-sm sm:text-base text-on-surface-variant dark:text-surface-variant leading-relaxed font-light">An in-depth conversation to understand your vision, aesthetic, and the mood you wish to create.</p>
 </div>
 <div class="text-center fade-in-up stagger-2">
 <div class="w-16 h-16 rounded-full bg-surface-container-low flex items-center justify-center mx-auto mb-6 border border-primary/20 text-primary">
 <span class="material-symbols-outlined text-3xl" style="font-variation-settings: 'FILL' 0;">palette</span>
 </div>
-<h3 class="font-headline-md text-body-lg text-secondary mb-3">2. Proposal</h3>
-<p class="font-body-md text-on-surface-variant">We present a bespoke visual concept, detailing color palettes, bloom selection, and structural designs.</p>
+<h3 class="font-headline-md text-xl font-serif text-primary dark:text-primary-fixed mb-3">2. Proposal</h3>
+<p class="font-body-md text-sm sm:text-base text-on-surface-variant dark:text-surface-variant leading-relaxed font-light">We present a bespoke visual concept, detailing color palettes, bloom selection, and structural designs.</p>
 </div>
 <div class="text-center fade-in-up stagger-3">
 <div class="w-16 h-16 rounded-full bg-surface-container-low flex items-center justify-center mx-auto mb-6 border border-primary/20 text-primary">
 <span class="material-symbols-outlined text-3xl" style="font-variation-settings: 'FILL' 0;">eco</span>
 </div>
-<h3 class="font-headline-md text-body-lg text-secondary mb-3">3. Curation</h3>
-<p class="font-body-md text-on-surface-variant">Sourcing the highest quality, unique floral varieties from our trusted network of local and global growers.</p>
+<h3 class="font-headline-md text-xl font-serif text-primary dark:text-primary-fixed mb-3">3. Curation</h3>
+<p class="font-body-md text-sm sm:text-base text-on-surface-variant dark:text-surface-variant leading-relaxed font-light">Sourcing the highest quality, unique floral varieties from our trusted network of local and global growers.</p>
 </div>
 <div class="text-center fade-in-up stagger-4">
 <div class="w-16 h-16 rounded-full bg-surface-container-low flex items-center justify-center mx-auto mb-6 border border-primary/20 text-primary">
 <span class="material-symbols-outlined text-3xl" style="font-variation-settings: 'FILL' 0;">auto_awesome</span>
 </div>
-<h3 class="font-headline-md text-body-lg text-secondary mb-3">4. Installation</h3>
-<p class="font-body-md text-on-surface-variant">Meticulous on-site styling and execution by our team to ensure flawless perfection on your day.</p>
+<h3 class="font-headline-md text-xl font-serif text-primary dark:text-primary-fixed mb-3">4. Installation</h3>
+<p class="font-body-md text-sm sm:text-base text-on-surface-variant dark:text-surface-variant leading-relaxed font-light">Meticulous on-site styling and execution by our team to ensure flawless perfection on your day.</p>
 </div>
 </div>
 </div>
@@ -515,7 +557,7 @@
 <!-- Section 9: Service CTA -->
 <section class="py-section-padding bg-surface-container-low relative overflow-hidden">
 <div class="max-w-4xl mx-auto px-margin-mobile text-center fade-in-up relative z-10">
-<h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-secondary mb-6">Let’s Create Your Dream Wedding</h2>
+<h2 class="font-headline-lg text-3xl sm:text-4xl md:text-5xl font-serif text-primary dark:text-primary-fixed mb-6 leading-tight">Let’s Create Your Dream Wedding</h2>
 <p class="font-body-lg text-body-lg text-on-surface-variant mb-10 max-w-2xl mx-auto">
                     Begin the conversation with our design team. We accept a limited number of commissions each season to ensure unparalleled dedication to your event.
                 </p>
@@ -529,7 +571,7 @@
 <footer class="relative w-full overflow-hidden">
     <!-- Background Image with Overlay -->
     <div class="absolute inset-0 z-0">
-        <div class="w-full h-full bg-cover bg-center bg-fixed" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAESXC4SMK2VFhKELf6SmkJiZU4ZJ_yjgDjLZlA34N84BxSn99_luzZltUUTWlrxFH8jRJTwdR4A-mabLU017uZUXg4EEhejxfnPeK_XFEfxSokTLiKVZ3pt3hFfiA9-Gi2cM32Zb8FfaVNBo6tsRe2vLPwU4yKAjw0Cp3FHqOYwTQIdz9NTvJMdKOa1kdk7WuDLSyiR8MQ_K1LDLKm9Z-76QiHw5M_Lzt76exSzpwLgeSYdJchZnIL');"></div>
+        <div class="w-full h-full bg-cover bg-center bg-fixed" style="background-image: url('https://images.unsplash.com/photo-1525310072745-f49212b5ac6d?q=80&w=1600&auto=format&fit=crop');"></div>
         <div class="absolute inset-0 bg-gradient-to-t from-[#0b2013] via-[#0b2013]/95 to-[#0b2013]/70 mix-blend-multiply"></div>
         <!-- Extra dark gradient for readability -->
         <div class="absolute inset-0 bg-[#0b2013]/80"></div>
@@ -540,7 +582,46 @@
         <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10 lg:gap-12 mb-16">
             <!-- Brand Section -->
             <div class="lg:col-span-4 flex flex-col items-start">
-                <a href="index.html" class="font-display-lg text-[42px] sm:text-[48px] text-[#d4af37] mb-4 sm:mb-6 hover:opacity-80 transition-opacity leading-none">Floréa</a>
+                <a href="index.html" class="inline-flex items-center gap-3 font-display-lg text-[42px] sm:text-[48px] text-[#d4af37] mb-4 sm:mb-6 hover:opacity-85 transition-opacity leading-none group">
+    <svg class="w-10 h-10 sm:w-12 sm:h-12 shrink-0 transition-transform duration-500 group-hover:rotate-45" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+            <linearGradient id="floreaGoldFooter" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#F3E5AB" />
+                <stop offset="30%" stop-color="#D4AF37" />
+                <stop offset="70%" stop-color="#AA7C11" />
+                <stop offset="100%" stop-color="#735C00" />
+            </linearGradient>
+            <linearGradient id="floreaGoldLightFooter" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#FFF3C4" />
+                <stop offset="50%" stop-color="#E9C349" />
+                <stop offset="100%" stop-color="#D4AF37" />
+            </linearGradient>
+        </defs>
+        <circle cx="50" cy="50" r="46" stroke="url(#floreaGoldFooter)" stroke-width="1.5" stroke-dasharray="4 2" opacity="0.6"/>
+        <circle cx="50" cy="50" r="42" stroke="url(#floreaGoldFooter)" stroke-width="1"/>
+        <g transform="translate(50, 50)">
+            <path d="M 0 0 C -12 -18 -16 -34 0 -40 C 16 -34 12 -18 0 0 Z" fill="url(#floreaGoldFooter)" opacity="0.9"/>
+            <path d="M 0 0 C -12 -18 -16 -34 0 -40 C 16 -34 12 -18 0 0 Z" fill="url(#floreaGoldFooter)" opacity="0.9" transform="rotate(45)"/>
+            <path d="M 0 0 C -12 -18 -16 -34 0 -40 C 16 -34 12 -18 0 0 Z" fill="url(#floreaGoldFooter)" opacity="0.9" transform="rotate(90)"/>
+            <path d="M 0 0 C -12 -18 -16 -34 0 -40 C 16 -34 12 -18 0 0 Z" fill="url(#floreaGoldFooter)" opacity="0.9" transform="rotate(135)"/>
+            <path d="M 0 0 C -12 -18 -16 -34 0 -40 C 16 -34 12 -18 0 0 Z" fill="url(#floreaGoldFooter)" opacity="0.9" transform="rotate(180)"/>
+            <path d="M 0 0 C -12 -18 -16 -34 0 -40 C 16 -34 12 -18 0 0 Z" fill="url(#floreaGoldFooter)" opacity="0.9" transform="rotate(225)"/>
+            <path d="M 0 0 C -12 -18 -16 -34 0 -40 C 16 -34 12 -18 0 0 Z" fill="url(#floreaGoldFooter)" opacity="0.9" transform="rotate(270)"/>
+            <path d="M 0 0 C -12 -18 -16 -34 0 -40 C 16 -34 12 -18 0 0 Z" fill="url(#floreaGoldFooter)" opacity="0.9" transform="rotate(315)"/>
+            <path d="M 0 0 C -8 -12 -10 -24 0 -28 C 10 -24 8 -12 0 0 Z" fill="url(#floreaGoldLightFooter)" opacity="0.95" transform="rotate(22.5)"/>
+            <path d="M 0 0 C -8 -12 -10 -24 0 -28 C 10 -24 8 -12 0 0 Z" fill="url(#floreaGoldLightFooter)" opacity="0.95" transform="rotate(67.5)"/>
+            <path d="M 0 0 C -8 -12 -10 -24 0 -28 C 10 -24 8 -12 0 0 Z" fill="url(#floreaGoldLightFooter)" opacity="0.95" transform="rotate(112.5)"/>
+            <path d="M 0 0 C -8 -12 -10 -24 0 -28 C 10 -24 8 -12 0 0 Z" fill="url(#floreaGoldLightFooter)" opacity="0.95" transform="rotate(157.5)"/>
+            <path d="M 0 0 C -8 -12 -10 -24 0 -28 C 10 -24 8 -12 0 0 Z" fill="url(#floreaGoldLightFooter)" opacity="0.95" transform="rotate(202.5)"/>
+            <path d="M 0 0 C -8 -12 -10 -24 0 -28 C 10 -24 8 -12 0 0 Z" fill="url(#floreaGoldLightFooter)" opacity="0.95" transform="rotate(247.5)"/>
+            <path d="M 0 0 C -8 -12 -10 -24 0 -28 C 10 -24 8 -12 0 0 Z" fill="url(#floreaGoldLightFooter)" opacity="0.95" transform="rotate(292.5)"/>
+            <path d="M 0 0 C -8 -12 -10 -24 0 -28 C 10 -24 8 -12 0 0 Z" fill="url(#floreaGoldLightFooter)" opacity="0.95" transform="rotate(337.5)"/>
+            <circle cx="0" cy="0" r="7" fill="#0B2013" stroke="url(#floreaGoldFooter)" stroke-width="1.5"/>
+            <circle cx="0" cy="0" r="3.5" fill="url(#floreaGoldFooter)"/>
+        </g>
+    </svg>
+    <span>Floréa</span>
+</a>
                 <p class="font-body-sm text-[#b4cdb8] max-w-xs font-light leading-relaxed">
                     A boutique floral design studio specializing in editorial, romantically undone aesthetics for weddings of distinction.
                 </p>

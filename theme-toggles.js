@@ -50,7 +50,46 @@ document.addEventListener('DOMContentLoaded', () => {
 
         mobileMenu.innerHTML = `
             <div class="flex items-center justify-between border-b border-[#d4af37]/30 pb-6">
-                <a href="index.html" class="font-display-lg text-2xl text-[#d4af37] tracking-widest uppercase">Floréa</a>
+                <a href="index.html" class="flex items-center gap-3 font-display-lg text-2xl text-[#d4af37] tracking-widest uppercase">
+                    <svg class="w-7 h-7 shrink-0" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <defs>
+                            <linearGradient id="floreaGoldMob" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" stop-color="#F3E5AB" />
+                                <stop offset="30%" stop-color="#D4AF37" />
+                                <stop offset="70%" stop-color="#AA7C11" />
+                                <stop offset="100%" stop-color="#735C00" />
+                            </linearGradient>
+                            <linearGradient id="floreaGoldLightMob" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" stop-color="#FFF3C4" />
+                                <stop offset="50%" stop-color="#E9C349" />
+                                <stop offset="100%" stop-color="#D4AF37" />
+                            </linearGradient>
+                        </defs>
+                        <circle cx="50" cy="50" r="46" stroke="url(#floreaGoldMob)" stroke-width="1.5" stroke-dasharray="4 2" opacity="0.6"/>
+                        <circle cx="50" cy="50" r="42" stroke="url(#floreaGoldMob)" stroke-width="1"/>
+                        <g transform="translate(50, 50)">
+                            <path d="M 0 0 C -12 -18 -16 -34 0 -40 C 16 -34 12 -18 0 0 Z" fill="url(#floreaGoldMob)" opacity="0.9"/>
+                            <path d="M 0 0 C -12 -18 -16 -34 0 -40 C 16 -34 12 -18 0 0 Z" fill="url(#floreaGoldMob)" opacity="0.9" transform="rotate(45)"/>
+                            <path d="M 0 0 C -12 -18 -16 -34 0 -40 C 16 -34 12 -18 0 0 Z" fill="url(#floreaGoldMob)" opacity="0.9" transform="rotate(90)"/>
+                            <path d="M 0 0 C -12 -18 -16 -34 0 -40 C 16 -34 12 -18 0 0 Z" fill="url(#floreaGoldMob)" opacity="0.9" transform="rotate(135)"/>
+                            <path d="M 0 0 C -12 -18 -16 -34 0 -40 C 16 -34 12 -18 0 0 Z" fill="url(#floreaGoldMob)" opacity="0.9" transform="rotate(180)"/>
+                            <path d="M 0 0 C -12 -18 -16 -34 0 -40 C 16 -34 12 -18 0 0 Z" fill="url(#floreaGoldMob)" opacity="0.9" transform="rotate(225)"/>
+                            <path d="M 0 0 C -12 -18 -16 -34 0 -40 C 16 -34 12 -18 0 0 Z" fill="url(#floreaGoldMob)" opacity="0.9" transform="rotate(270)"/>
+                            <path d="M 0 0 C -12 -18 -16 -34 0 -40 C 16 -34 12 -18 0 0 Z" fill="url(#floreaGoldMob)" opacity="0.9" transform="rotate(315)"/>
+                            <path d="M 0 0 C -8 -12 -10 -24 0 -28 C 10 -24 8 -12 0 0 Z" fill="url(#floreaGoldLightMob)" opacity="0.95" transform="rotate(22.5)"/>
+                            <path d="M 0 0 C -8 -12 -10 -24 0 -28 C 10 -24 8 -12 0 0 Z" fill="url(#floreaGoldLightMob)" opacity="0.95" transform="rotate(67.5)"/>
+                            <path d="M 0 0 C -8 -12 -10 -24 0 -28 C 10 -24 8 -12 0 0 Z" fill="url(#floreaGoldLightMob)" opacity="0.95" transform="rotate(112.5)"/>
+                            <path d="M 0 0 C -8 -12 -10 -24 0 -28 C 10 -24 8 -12 0 0 Z" fill="url(#floreaGoldLightMob)" opacity="0.95" transform="rotate(157.5)"/>
+                            <path d="M 0 0 C -8 -12 -10 -24 0 -28 C 10 -24 8 -12 0 0 Z" fill="url(#floreaGoldLightMob)" opacity="0.95" transform="rotate(202.5)"/>
+                            <path d="M 0 0 C -8 -12 -10 -24 0 -28 C 10 -24 8 -12 0 0 Z" fill="url(#floreaGoldLightMob)" opacity="0.95" transform="rotate(247.5)"/>
+                            <path d="M 0 0 C -8 -12 -10 -24 0 -28 C 10 -24 8 -12 0 0 Z" fill="url(#floreaGoldLightMob)" opacity="0.95" transform="rotate(292.5)"/>
+                            <path d="M 0 0 C -8 -12 -10 -24 0 -28 C 10 -24 8 -12 0 0 Z" fill="url(#floreaGoldLightMob)" opacity="0.95" transform="rotate(337.5)"/>
+                            <circle cx="0" cy="0" r="7" fill="#0B2013" stroke="url(#floreaGoldMob)" stroke-width="1.5"/>
+                            <circle cx="0" cy="0" r="3.5" fill="url(#floreaGoldMob)"/>
+                        </g>
+                    </svg>
+                    <span>Floréa</span>
+                </a>
                 <button id="close-mobile-menu" class="text-white hover:text-[#d4af37] p-2 focus:outline-none transition-colors" aria-label="Close Navigation Menu">
                     <span class="material-symbols-outlined text-3xl">close</span>
                 </button>
